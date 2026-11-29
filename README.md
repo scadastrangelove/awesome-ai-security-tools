@@ -73,6 +73,9 @@ AI/LLM tools that triage, deduplicate, prioritize, or validate the output of sca
 
 ---
 
+- **[dialectic-agent-kit](https://github.com/Tomsabay/dialectic-agent-kit)** 🟢 — Zero-dependency deterministic verification layer + `SKILL.md` for multi-agent bug/security triage: verbatim `±4`-line source-citation verifier (eliminates hallucinated file/line claims), consensus fast-path router, and Git ancestry leakage linter. **Caveat:** citation and routing guardrail only; depends on upstream agents for vulnerability discovery. *(★ 0 · updated 2026-11-29)*
+  - **Related:** [Metis](https://github.com/arm/metis) · [honeyslop](https://github.com/gadievron/honeyslop)
+
 ## AI Agent & Coding-Agent Security
 
 Securing the AI agents themselves — auditing coding agents (Claude Code, Codex, OpenClaw), scanning skills / plugins / MCP manifests, and governance for agentic development. A fast-moving 2026 category, split below by role.
@@ -506,6 +509,9 @@ Static analysis and secure code review enhanced with LLMs.
   - **Sources:** [Telemetry defaults](https://github.com/alibaba/open-code-review/blob/0e9060da66af36a96a15516e76a001953095318b/internal/telemetry/config.go)
 
 ---
+
+- **[vibe-security-guard](https://github.com/Tomsabay/vibe-security-guard)** 🟢 — Zero-dependency offline Python static pre-launch security scanner + `SKILL.md` for AI-generated (Cursor/Bolt/Lovable/Claude Code) codebases covering 14 high-impact risks (leaked secrets, SQLi, SSRF, wildcard CORS + credentials, missing RLS/JWT auth, unsafe `eval`). **Caveat:** deterministic regex/AST static preflight only; does not replace runtime DAST or full manual threat modeling. *(★ 0 · updated 2026-11-29)*
+  - **Related:** [agent-audit](https://github.com/scadastrangelove/agent-audit) · [lintlang](https://github.com/hermes-labs-ai/lintlang)
 
 ## AI-Powered Threat Modeling
 
