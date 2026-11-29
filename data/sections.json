@@ -897,6 +897,25 @@
           "title": "Frameworks, Rule Standards & Benchmarks",
           "entries": [
             {
+              "name": "ROGUE-AI Bench",
+              "repo": "jackson-cmd/rogue-ai-bench",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "flags": [
+                "research",
+                "model_dependent"
+              ],
+              "desc": "Benchmark of 153 offline replications of publicly reported LLM-agent incidents (deleted data, overspending, broken rules, leaked data, followed injected text) in 10 environments, each run beside a matched control without the hazard, with harm read from the environment's final state by code rather than an LLM judge. Runs from Inspect AI, as a GitHub Action, and through Harbor for agent products; a live track adds newly reported incidents nightly.",
+              "related": [
+                {
+                  "label": "Paper (arXiv:2611.26553)",
+                  "url": "https://arxiv.org/abs/2611.26553"
+                }
+              ]
+            },
+            {
               "name": "RepoGuardBench",
               "repo": "DaoyuanLi2816/RepoGuardBench",
               "status": [
