@@ -890,6 +890,24 @@
                 "updated": "2026-11-14",
                 "snapshot": "2026-11-14"
               }
+            },
+            {
+              "name": "leaktap",
+              "repo": "vssinghh/leaktap",
+              "desc": "Offline Rust CLI and terminal UI that scans and scrubs local AI coding CLI logs, SQLite state, MCP configs, and plugins, and wraps live CLI/MCP sessions without root certificates.",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "flags": [
+                "early_stage"
+              ],
+              "note": "**Caveat:** Early-stage project with limited independent adoption so far. Live session wrapping uses user-space proxy CONNECT host logging and OS socket polling without TLS MITM or kernel enforcement, so untrusted binaries that ignore proxy environment variables still require OS/VM sandboxing.",
+              "metrics": {
+                "stars": 2,
+                "updated": "2026-11-29",
+                "snapshot": "2026-11-30"
+              }
             }
           ]
         },
