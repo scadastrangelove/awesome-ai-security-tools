@@ -890,6 +890,25 @@
                 "updated": "2026-11-14",
                 "snapshot": "2026-11-14"
               }
+            },
+            {
+              "name": "IdentaBar",
+              "repo": "idevsec/identaBar",
+              "org": "IDevSec",
+              "desc": "Local, zero-telemetry browser and VS Code security inspector that detects hidden DOM/CSS/Unicode prompt-injection vectors (including SKILL.md, AGENTS.md, and .mcp.json), discovers A2A/MCP/creduent.json manifests, and verifies Ed25519 agent identities.",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "flags": [
+                "early_stage"
+              ],
+              "note": "— **note:** early-stage project with low independent GitHub star adoption; DOM/IDE prompt-injection heuristics and strict task-gating depend on local workspace/browser rules rather than OS-level sandboxing.",
+              "metrics": {
+                "stars": 2,
+                "updated": "2026-11-30",
+                "snapshot": "2026-12-01"
+              }
             }
           ]
         },
@@ -1343,6 +1362,25 @@
                 "stars": 55,
                 "updated": "2026-07-27",
                 "snapshot": "2026-10-13"
+              }
+            },
+            {
+              "name": "Creduent",
+              "repo": "idevsec/creduent",
+              "org": "IDevSec",
+              "desc": "Open cryptographic identity and attestation protocol (creduent://) with Ed25519/RFC 8785 JCS verification, DNS TXT discovery, Python/JS SDKs, and a FastMCP verification server.",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "flags": [
+                "early_stage"
+              ],
+              "note": "— **note:** early-stage protocol and reference registry with low independent adoption; identity verification assumes trusted DNS/registry public keys and does not itself enforce runtime tool sandboxing.",
+              "metrics": {
+                "stars": 7,
+                "updated": "2026-11-29",
+                "snapshot": "2026-12-01"
               }
             }
           ]
