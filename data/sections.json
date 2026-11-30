@@ -4873,6 +4873,24 @@
       "intro": "Static analysis and secure code review enhanced with LLMs.",
       "entries": [
         {
+          "name": "secfoo",
+          "repo": "secfoo-com/secfoo",
+          "status": [
+            "open_source"
+          ],
+          "license": "MIT",
+          "flags": [
+            "model_dependent"
+          ],
+          "desc": "Security-review CLI that runs the coding agent you already use (Claude Code, Codex, Copilot, Cursor, Gemini CLI) or an API-key agent through SAST, SCA reachability, secret scanning, threat modeling and architecture review, with Confluence and Jira design docs as MCP context and SARIF output for CI.",
+          "metrics": {
+            "stars": 1082,
+            "updated": "2026-11-30",
+            "snapshot": "2026-11-30"
+          },
+          "note": "**Caveat:** findings are model judgments, not confirmed exploitation, and quality varies by agent and model. The chosen agent or LLM provider receives repository source and any linked docs; read-only behaviour relies on each agent's tool permissions, not an OS sandbox. Runs and findings stay local unless `secfoo cloud login` is used."
+        },
+        {
           "name": "Symfony Security Auditor",
           "repo": "vinceAmstoutz/symfony-security-auditor",
           "status": [
