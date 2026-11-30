@@ -9,7 +9,7 @@
 
 **Type legend:** 🟢 public source / open-source · 🔬 research (paper / benchmark / dataset / framework) · 🟠 commercial with open components · ⚠️ restrictive, non-commercial, or unclear/no license — check before use.
 
-GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-11-24. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
+GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-01. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
 
 ---
 
@@ -131,6 +131,7 @@ Securing the AI agents themselves — auditing coding agents (Claude Code, Codex
   - **Related:** [Sandlock](https://github.com/multikernel/sandlock) · [AIO Sandbox](https://github.com/agent-infra/sandbox)
 - **[cfgaudit](https://github.com/cfgaudit/cfgaudit)** 🟢 — Local deterministic CLI auditing coding-agent permissions, hooks, MCP configuration, instruction files and skills, with JSON/SARIF findings. **Caveat:** Early-stage static configuration analysis, not runtime enforcement or complete prompt-injection detection. A scanned repository's `.cfgaudit.yml` can suppress rules; use operator-controlled configuration when reviewing untrusted projects. Optional ShellCheck adds an external analysis dependency. *(★ 26 · updated 2026-11-14)*
   - **Sources:** [Agent-run threat model](https://github.com/cfgaudit/cfgaudit/blob/203205862bfc44f8a5dca23449eb4c1d3ae65fe6/docs/agent-run-threat-model.md)
+- **[IdentaBar](https://github.com/idevsec/identaBar)** 🟢 — Local, zero-telemetry browser and VS Code security inspector that detects hidden DOM/CSS/Unicode prompt-injection vectors (including SKILL.md, AGENTS.md, and .mcp.json), discovers A2A/MCP/creduent.json manifests, and verifies Ed25519 agent identities. *(IDevSec)* — **note:** early-stage project with low independent GitHub star adoption; DOM/IDE prompt-injection heuristics and strict task-gating depend on local workspace/browser rules rather than OS-level sandboxing. *(★ 2 · updated 2026-11-30)*
 
 ### Frameworks, Rule Standards & Benchmarks
 
@@ -165,6 +166,7 @@ Securing the AI agents themselves — auditing coding agents (Claude Code, Codex
   - **Related:** [asamm](https://github.com/scadastrangelove/asamm) · [Agent Threat Rules](https://github.com/Agent-Threat-Rule/agent-threat-rules) · [GenAI data-security guidance (CC BY-SA 4.0; separate scanner not included)](https://github.com/GenAI-Security-Project/GenAI-Data-Security-Initiative) · [OWASP LLMSVS (distinct documentation project; CC BY-SA 4.0)](https://github.com/OWASP/www-project-llm-verification-standard)
 - **[OWASP Agent Security Regression Harness](https://github.com/OWASP/Agent-Security-Regression-Harness)** 🟢 — Vendor-neutral harness for running repeatable agent and MCP abuse scenarios, evaluating policy assertions over execution traces, and emitting machine-readable regression results for local development and CI. *(OWASP)* — **note:** early OWASP Incubator project; it is a regression harness for known abuse cases, not a scanner, leaderboard, general benchmark, or guarantee of agent security. *(★ 55 · updated 2026-07-27)*
   - **Related:** [Agent Security Bench (ASB)](https://github.com/agiresearch/ASB) · [AgentDojo](https://github.com/ethz-spylab/agentdojo)
+- **[Creduent](https://github.com/idevsec/creduent)** 🟢 — Open cryptographic identity and attestation protocol (creduent://) with Ed25519/RFC 8785 JCS verification, DNS TXT discovery, Python/JS SDKs, and a FastMCP verification server. *(IDevSec)* — **note:** early-stage protocol and reference registry with low independent adoption; identity verification assumes trusted DNS/registry public keys and does not itself enforce runtime tool sandboxing. *(★ 7 · updated 2026-11-29)*
 
 ### Runtime Protection & Enforcement
 
