@@ -890,6 +890,19 @@
                 "updated": "2026-11-14",
                 "snapshot": "2026-11-14"
               }
+            },
+            {
+              "name": "Blastdrum",
+              "repo": "blastdrum/blastdrum",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "flags": [
+                "early_stage"
+              ],
+              "desc": "Offline prompt-injection data-leak analyzer, Acorn JS and Python Code-node AST scanner, and mocked-tool drill runner for n8n multi-workflow JSON bundles and Dify YAML DSL workspaces, with cross-workflow executeWorkflow tracing, 2-turn ai_memory sleeper simulation, opaque community-node flagging, and SARIF 2.1.0 output.",
+              "note": "**Caveat:** young project with limited independent adoption. Default `scan` and `drill --mode sim` modes run fully offline with zero credentials behind a hard-abort secret preflight gate; optional `--mode byo-llm` calls a user-supplied LLM API key with explicit `--allow-byo-llm` opt-in, and the core MIT CLI has no telemetry."
             }
           ]
         },
