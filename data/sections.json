@@ -890,6 +890,30 @@
                 "updated": "2026-11-14",
                 "snapshot": "2026-11-14"
               }
+            },
+            {
+              "name": "McpStamp Check",
+              "repo": "theluckystrike/mcpstamp-check",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "flags": [
+                "early_stage"
+              ],
+              "desc": "Open-source CLI, GitHub Action, and hosted MCP server that audits live MCP endpoints for protocol compliance, tool-description poisoning indicators, and schema drift.",
+              "note": "**Caveat:** early-stage scanner focused on endpoint metadata, protocol negotiation, and static schema checks; not a runtime firewall or sandbox.",
+              "metrics": {
+                "stars": 0,
+                "updated": "2026-11-02",
+                "snapshot": "2026-12-01"
+              },
+              "sources": [
+                {
+                  "label": "Repository and self-scan report",
+                  "url": "https://github.com/theluckystrike/mcpstamp-check/blob/main/self-scan.json"
+                }
+              ]
             }
           ]
         },
