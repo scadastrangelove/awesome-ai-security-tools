@@ -890,6 +890,59 @@
                 "updated": "2026-11-14",
                 "snapshot": "2026-11-14"
               }
+            },
+            {
+              "name": "Trustabl Analyzer",
+              "repo": "trustabl/agent-reliability-analyzer",
+              "desc": "Offline, deterministic static scanner that inventories the tools, agents, subagents, skills and MCP servers in AI-agent code (Claude Agent SDK, OpenAI Agents SDK, Google ADK, MCP, LangChain, CrewAI and others) and checks them against an open rule catalog, with SARIF/JSON output.",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "flags": [
+                "model_dependent"
+              ],
+              "note": "**Caveat:** static analysis, not runtime enforcement. Scanning needs no key and no network; the optional `trustabl enrich` and autofix steps send findings and code context to the user's own Anthropic, OpenAI or Gemini key.",
+              "related": [
+                {
+                  "label": "Rule catalog",
+                  "url": "https://github.com/trustabl/agent-reliability-rules"
+                },
+                {
+                  "label": "Trustabl Probe",
+                  "url": "https://github.com/trustabl/agent-network-access-probe"
+                }
+              ],
+              "metrics": {
+                "stars": 94,
+                "updated": "2026-11-30",
+                "snapshot": "2026-12-01"
+              }
+            },
+            {
+              "name": "Trustabl Probe",
+              "repo": "trustabl/agent-network-access-probe",
+              "desc": "Runs an agent tool in an isolated Docker or OpenShell sandbox, records the network destinations it actually reaches, and drafts a least-privilege OpenShell network policy from that evidence, alongside static checks for hardcoded credentials and missing timeouts.",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "flags": [
+                "heavy_runtime",
+                "model_dependent"
+              ],
+              "note": "**Caveat:** observed egress covers only the code paths exercised in the sandbox run; tools with write side effects are skipped unless `--allow-write-tools` is passed. Generated fixes need an OpenAI-compatible LLM endpoint chosen by the user; the policy and findings do not.",
+              "related": [
+                {
+                  "label": "Trustabl Analyzer",
+                  "url": "https://github.com/trustabl/agent-reliability-analyzer"
+                }
+              ],
+              "metrics": {
+                "stars": 69,
+                "updated": "2026-11-29",
+                "snapshot": "2026-12-01"
+              }
             }
           ]
         },
