@@ -3133,6 +3133,44 @@
                 "updated": "2026-11-09",
                 "snapshot": "2026-11-14"
               }
+            },
+            {
+              "name": "Scalekit",
+              "repo": "scalekit-inc/scalekit-sdk-python",
+              "org": "Scalekit",
+              "desc": "Python SDK for Scalekit's hosted AgentKit service: agents call third-party app tools on behalf of a specific end user, while Scalekit stores, refreshes and applies that user's OAuth tokens or API keys server-side.",
+              "status": [
+                "commercial_open"
+              ],
+              "license": "MIT",
+              "flags": [
+                "requires_api_key",
+                "commercial_features"
+              ],
+              "metrics": {
+                "stars": 75,
+                "updated": "2026-11-27",
+                "snapshot": "2026-12-01"
+              },
+              "note": "— **note:** the MIT SDK is a client only; the credential vault, token refresh, connector execution, tool scoping and per-call audit log run in Scalekit's closed-source hosted service, which requires a Scalekit account plus an environment URL, client ID and client secret. Tool names, parameters and results, end-user identifiers, and the end users' third-party credentials are processed and stored by that service. Credentials stay server-side when calls go through `execute_tool` or the proxy, but `get_connected_account` can return a user's access and refresh tokens to the calling backend. The SDK itself contains no analytics or telemetry code.",
+              "sources": [
+                {
+                  "label": "Reviewed tool execution",
+                  "url": "https://github.com/scalekit-inc/scalekit-sdk-python/blob/42dd50fd0efb0df66041b6565203c37f27ca7e20/scalekit/actions/actions.py#L168"
+                },
+                {
+                  "label": "Reviewed proxy calls",
+                  "url": "https://github.com/scalekit-inc/scalekit-sdk-python/blob/42dd50fd0efb0df66041b6565203c37f27ca7e20/scalekit/actions/actions.py#L897"
+                },
+                {
+                  "label": "Reviewed token retrieval",
+                  "url": "https://github.com/scalekit-inc/scalekit-sdk-python/blob/42dd50fd0efb0df66041b6565203c37f27ca7e20/scalekit/actions/actions.py#L767"
+                },
+                {
+                  "label": "Hosted service docs",
+                  "url": "https://docs.scalekit.com/agentkit/"
+                }
+              ]
             }
           ]
         }
