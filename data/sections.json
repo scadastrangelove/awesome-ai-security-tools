@@ -2056,6 +2056,29 @@
               }
             },
             {
+              "name": "Passlet",
+              "repo": "ParetoSecurity/passlet",
+              "desc": "Issues coding agents short-lived GitHub tokens scoped to the repositories and permissions a task requests, each grant approved with Touch ID on a Mac, while long-lived credentials stay in the Keychain.",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "flags": [
+                "early_stage"
+              ],
+              "metrics": {
+                "stars": 23,
+                "updated": "2026-11-30",
+                "snapshot": "2026-12-01"
+              },
+              "related": [
+                {
+                  "label": "onecli",
+                  "url": "https://github.com/onecli/onecli"
+                }
+              ]
+            },
+            {
               "name": "microsandbox",
               "repo": "superradcompany/microsandbox",
               "desc": "Local-first, microVM-backed programmable sandboxes for AI agents with SDKs, CLI, MCP support, and rootless hardware isolation.",
