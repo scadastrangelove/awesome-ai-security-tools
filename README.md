@@ -131,6 +131,8 @@ Securing the AI agents themselves — auditing coding agents (Claude Code, Codex
   - **Related:** [Sandlock](https://github.com/multikernel/sandlock) · [AIO Sandbox](https://github.com/agent-infra/sandbox)
 - **[cfgaudit](https://github.com/cfgaudit/cfgaudit)** 🟢 — Local deterministic CLI auditing coding-agent permissions, hooks, MCP configuration, instruction files and skills, with JSON/SARIF findings. **Caveat:** Early-stage static configuration analysis, not runtime enforcement or complete prompt-injection detection. A scanned repository's `.cfgaudit.yml` can suppress rules; use operator-controlled configuration when reviewing untrusted projects. Optional ShellCheck adds an external analysis dependency. *(★ 26 · updated 2026-11-14)*
   - **Sources:** [Agent-run threat model](https://github.com/cfgaudit/cfgaudit/blob/203205862bfc44f8a5dca23449eb4c1d3ae65fe6/docs/agent-run-threat-model.md)
+- **[Sandprobe](https://github.com/summationai/sandprobe)** 🟢 — Read-only Go probe that runs inside an AI-agent sandbox as the agent and reports which secrets, egress paths, privileges, cloud credentials and reset-surviving persistence a hijacked agent could reach, with a fix per gap. — **note:** young project (first commit 2026-11-21) with limited independent adoption signal. A check passes only on a negative proof; checks that fail quietly are reported as unknown. Egress checks send tagged test traffic to a hosted canary unless `-no-canary` is set (`run docker` starts a local one).
+  - **Related:** [Sandbox Probe](https://github.com/controlplaneio/sandbox-probe)
 
 ### Frameworks, Rule Standards & Benchmarks
 
