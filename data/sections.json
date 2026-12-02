@@ -895,7 +895,7 @@
               "name": "DevLab MCP Scanner",
               "repo": "devlab-group/mcp-scanner",
               "org": "DevLab",
-              "desc": "Scanner for MCP servers that reads source trees in Go, Python, JS/TS, Java and Rust, npm and PyPI packages, and live remote or stdio servers, traces tool inputs to command, file and network sinks, flags servers reachable without authentication and poisoned tool descriptions, checks dependencies, and reports coverage gaps so a SAFE verdict means the analysis ran, with JSON and SARIF output.",
+              "desc": "Scanner for MCP servers that traces tool inputs to command, file and network sinks in source trees (Go, Python, JS/TS, Java, Rust) and npm/PyPI packages, checks authentication on live remote servers, flags poisoned tool descriptions, checks dependencies, and reports coverage gaps so a SAFE verdict means the analysis ran, with JSON and SARIF output.",
               "status": [
                 "open_source"
               ],
