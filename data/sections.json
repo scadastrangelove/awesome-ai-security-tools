@@ -890,6 +890,24 @@
                 "updated": "2026-11-14",
                 "snapshot": "2026-11-14"
               }
+            },
+            {
+              "name": "AI Guard",
+              "repo": "ai-guard-dev/eslint-plugin-ai-guard",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "flags": [
+                "early_stage"
+              ],
+              "desc": "Deterministic ESLint plugin, CLI and coding-agent hooks that flag security and reliability bugs common in AI-written JavaScript and TypeScript, changes that weaken tests or checks, hidden text in agent instruction files, and hallucinated or typosquatted npm packages, with SARIF output.",
+              "note": "**Caveat:** AST pattern rules, not data-flow or taint analysis, so they miss issues that span files and can report false positives. The package check sends package names to the public npm registry; the other checks run locally. Agent hooks are provided for Claude Code, Cursor and Codex only.",
+              "metrics": {
+                "stars": 21,
+                "updated": "2026-12-01",
+                "snapshot": "2026-12-02"
+              }
             }
           ]
         },
