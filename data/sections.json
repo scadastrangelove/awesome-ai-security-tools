@@ -3133,6 +3133,26 @@
                 "updated": "2026-11-09",
                 "snapshot": "2026-11-14"
               }
+            },
+            {
+              "name": "NullClear",
+              "repo": "Nullclear-Protocol/nullclear",
+              "license": "MIT",
+              "desc": "Pre-execution transaction firewall, drop-in guarded JSON-RPC proxy, EIP-712 policy co-signer, and 14-tool MCP server screening autonomous agent transactions across 7 EVM and Solana chains.",
+              "status": [
+                "open_source",
+                "commercial_open"
+              ],
+              "flags": [
+                "early_stage",
+                "commercial_features"
+              ],
+              "note": "**Caveat:** young repository with limited independent adoption; guards only on-chain transactions routed through its guarded JSON-RPC, MCP, or SDK endpoints rather than providing host/OS sandboxing. Hosted endpoints (\u0007pi.nullclear.dev) offer a zero-key free tier (10 req/day/IP) with paid x402 USDC micro-settlement or prepaid API passes beyond free limits, and guarded RPC supports configurable \failMode=closed|open timeout policies.",
+              "metrics": {
+                "stars": 3,
+                "updated": "2026-11-27",
+                "snapshot": "2026-12-02"
+              }
             }
           ]
         }
