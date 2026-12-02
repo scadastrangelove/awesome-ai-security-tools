@@ -890,6 +890,26 @@
                 "updated": "2026-11-14",
                 "snapshot": "2026-11-14"
               }
+            },
+            {
+              "name": "DevLab MCP Scanner",
+              "repo": "devlab-group/mcp-scanner",
+              "org": "DevLab",
+              "desc": "Scanner for MCP servers that traces tool inputs to command, file and network sinks in source trees (Go, Python, JS/TS, Java, Rust) and npm/PyPI packages, checks authentication on live remote servers, flags poisoned tool descriptions, checks dependencies, and reports coverage gaps so a SAFE verdict means the analysis ran, with JSON and SARIF output.",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "related": [
+                {
+                  "label": "Cisco AI Defense – mcp-scanner",
+                  "url": "https://github.com/cisco-ai-defense/mcp-scanner"
+                },
+                {
+                  "label": "Snyk Agent Scan",
+                  "url": "https://github.com/snyk/agent-scan"
+                }
+              ]
             }
           ]
         },
