@@ -3133,6 +3133,29 @@
                 "updated": "2026-11-09",
                 "snapshot": "2026-11-14"
               }
+            },
+            {
+              "name": "taintd (agent-taint)",
+              "repo": "darkobas2/agent-taint",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT OR Apache-2.0",
+              "flags": [
+                "early_stage"
+              ],
+              "desc": "Deterministic <5ms Rust session taint-tracking and egress guard for AI coding agents (Claude Code, Cursor, VS Code Copilot, Antigravity, OpenCode) with optional strict allowlist mode and OS kernel sandboxing (bwrap / Seatbelt).",
+              "note": "**Caveat:** default hook mode is name-bound for shell commands; enable `strict_shell` or `agent-taint sandbox` for non-name-bound / kernel-enforced isolation.",
+              "related": [
+                {
+                  "label": "agent-gate (signed repo config gate)",
+                  "url": "https://github.com/darkobas2/agent-gate"
+                },
+                {
+                  "label": "Docs & threat model",
+                  "url": "https://taintd.dev/docs.html"
+                }
+              ]
             }
           ]
         }
