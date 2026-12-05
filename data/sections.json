@@ -890,6 +890,18 @@
                 "updated": "2026-11-14",
                 "snapshot": "2026-11-14"
               }
+            },
+            {
+              "name": "MCP Config Guard",
+              "repo": "CraftCamp1/mcp-config-guard",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "flags": [
+                "early_stage"
+              ],
+              "desc": "Zero-dependency CLI, GitHub Action (SARIF 2.1.0), and VS Code/Cursor extension that audits MCP client configurations and AI agent rule files against 16 security and reliability rules with safe auto-fix remediation."
             }
           ]
         },
