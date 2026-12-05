@@ -9,7 +9,7 @@
 
 **Type legend:** 🟢 public source / open-source · 🔬 research (paper / benchmark / dataset / framework) · 🟠 commercial with open components · ⚠️ restrictive, non-commercial, or unclear/no license — check before use.
 
-GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-11-24. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
+GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-05. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
 
 ---
 
@@ -131,6 +131,10 @@ Securing the AI agents themselves — auditing coding agents (Claude Code, Codex
   - **Related:** [Sandlock](https://github.com/multikernel/sandlock) · [AIO Sandbox](https://github.com/agent-infra/sandbox)
 - **[cfgaudit](https://github.com/cfgaudit/cfgaudit)** 🟢 — Local deterministic CLI auditing coding-agent permissions, hooks, MCP configuration, instruction files and skills, with JSON/SARIF findings. **Caveat:** Early-stage static configuration analysis, not runtime enforcement or complete prompt-injection detection. A scanned repository's `.cfgaudit.yml` can suppress rules; use operator-controlled configuration when reviewing untrusted projects. Optional ShellCheck adds an external analysis dependency. *(★ 26 · updated 2026-11-14)*
   - **Sources:** [Agent-run threat model](https://github.com/cfgaudit/cfgaudit/blob/203205862bfc44f8a5dca23449eb4c1d3ae65fe6/docs/agent-run-threat-model.md)
+- **[MCPGuard](https://github.com/dingrui19961202-web/mcpguard-vsx)** 🟠 — Local-first VS Code / Cursor / Windsurf (Open VSX) scanner for `mcp.json`, `.cursorrules`, `CLAUDE.md`, and `SKILL.md` that flags prompt injection, Unicode Tag / BiDi Trojan Source smuggling, risky shell commands, and hardcoded MCP secrets. Static file scanner inside the IDE, not runtime MCP call enforcement; core active-file scanning and invisible-Unicode stripping are free and offline, while full workspace SARIF/Markdown audit export and auto-sanitization require an optional license key. *(★ 0 · updated 2026-12-04)*
+  - **Sources:** [Open VSX](https://open-vsx.org/extension/tablesnap-studio/mcpguard-ai-security)
+- **[RulesGuard](https://github.com/dingrui19961202-web/rulesguard-vsx)** 🟠 — Zero-telemetry IDE security linter for AI coding-agent instruction files (`.cursorrules`, `.mdc`, `CLAUDE.md`, `AGENTS.md`, `SKILL.md`, `copilot-instructions.md`) with 1-click invisible Unicode Tag (`U+E0000-U+E007F`) and BiDi stripping. Heuristic static pattern and Unicode scanner for local editor buffers, not runtime sandboxing; active-file diagnostics and invisible-character sanitization are free offline, while workspace-wide Markdown compliance reports require an optional license key. *(★ 0 · updated 2026-12-05)*
+  - **Sources:** [Open VSX](https://open-vsx.org/extension/tablesnap-studio/rulesguard-ai-security)
 
 ### Frameworks, Rule Standards & Benchmarks
 

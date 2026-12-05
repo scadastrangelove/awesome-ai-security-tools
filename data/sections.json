@@ -890,6 +890,56 @@
                 "updated": "2026-11-14",
                 "snapshot": "2026-11-14"
               }
+            },
+            {
+              "name": "MCPGuard",
+              "repo": "dingrui19961202-web/mcpguard-vsx",
+              "desc": "Local-first VS Code / Cursor / Windsurf (Open VSX) scanner for `mcp.json`, `.cursorrules`, `CLAUDE.md`, and `SKILL.md` that flags prompt injection, Unicode Tag / BiDi Trojan Source smuggling, risky shell commands, and hardcoded MCP secrets.",
+              "status": [
+                "commercial_open"
+              ],
+              "flags": [
+                "commercial_features",
+                "early_stage"
+              ],
+              "license": "MIT",
+              "note": "Static file scanner inside the IDE, not runtime MCP call enforcement; core active-file scanning and invisible-Unicode stripping are free and offline, while full workspace SARIF/Markdown audit export and auto-sanitization require an optional license key.",
+              "metrics": {
+                "stars": 0,
+                "updated": "2026-12-04",
+                "snapshot": "2026-12-05"
+              },
+              "sources": [
+                {
+                  "label": "Open VSX",
+                  "url": "https://open-vsx.org/extension/tablesnap-studio/mcpguard-ai-security"
+                }
+              ]
+            },
+            {
+              "name": "RulesGuard",
+              "repo": "dingrui19961202-web/rulesguard-vsx",
+              "desc": "Zero-telemetry IDE security linter for AI coding-agent instruction files (`.cursorrules`, `.mdc`, `CLAUDE.md`, `AGENTS.md`, `SKILL.md`, `copilot-instructions.md`) with 1-click invisible Unicode Tag (`U+E0000-U+E007F`) and BiDi stripping.",
+              "status": [
+                "commercial_open"
+              ],
+              "flags": [
+                "commercial_features",
+                "early_stage"
+              ],
+              "license": "MIT",
+              "note": "Heuristic static pattern and Unicode scanner for local editor buffers, not runtime sandboxing; active-file diagnostics and invisible-character sanitization are free offline, while workspace-wide Markdown compliance reports require an optional license key.",
+              "metrics": {
+                "stars": 0,
+                "updated": "2026-12-05",
+                "snapshot": "2026-12-05"
+              },
+              "sources": [
+                {
+                  "label": "Open VSX",
+                  "url": "https://open-vsx.org/extension/tablesnap-studio/rulesguard-ai-security"
+                }
+              ]
             }
           ]
         },
