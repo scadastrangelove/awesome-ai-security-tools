@@ -750,6 +750,8 @@ Tools for attacking and defending LLM applications themselves.
 
 ### Prompt-Injection Classifier Models
 
+- **[Astera MCP Guard](https://huggingface.co/Astera-Labs/astera-mcp-guard-pro)** 🟢 — Ultra-compact (`10.4–81.8 MB`) zero-PyTorch CPU ONNX prompt-injection and MCP tool-poisoning classifier family (`Nano`, `Small`, `Pro`) with baked temperature scaling and a 6-file CycloneDX 1.5 compliance bundle. *(Astera Labs)* *license: Apache-2.0 · access: open · artifacts: ONNX.*
+  - **Related:** [GitHub SDK & Technical Report](https://github.com/Astera-Labs/astera-mcp-guard) · [Small (34.3 MB)](https://huggingface.co/Astera-Labs/astera-mcp-guard-small) · [Nano (10.4 MB)](https://huggingface.co/Astera-Labs/astera-mcp-guard-nano)
 - **[Wolf Defender Prompt Injection](https://huggingface.co/patronus-studio/wolf-defender-prompt-injection)** 🟢 — Hugging Face text-classification model for prompt-injection detection in agents, chatbots, and CI workflows. *(Patronus Studio / Casdo Labs)* *license: Apache-2.0 · access: open · artifacts: Safetensors, ONNX.*
 - **[DeBERTa v3 Prompt Injection v2](https://huggingface.co/protectai/deberta-v3-base-prompt-injection-v2)** 🟢 — Apache-licensed prompt-injection classifier usable via Transformers pipelines and ONNX. *(Protect AI)* *license: Apache-2.0 · access: open · artifacts: Safetensors, ONNX.*
 - **[PromptGuard](https://huggingface.co/codeintegrity-ai/promptguard)** 🟢⚠️ — ModernBERT-based prompt-injection and jailbreak classifier. *(CodeIntegrity AI)* *license: Apache-2.0 · access: gated auto · artifacts: Safetensors.*
