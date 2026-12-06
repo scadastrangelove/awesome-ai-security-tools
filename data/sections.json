@@ -3133,6 +3133,33 @@
                 "updated": "2026-11-09",
                 "snapshot": "2026-11-14"
               }
+            },
+            {
+              "name": "Cicada",
+              "repo": "feamine709-byte/cicada",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "flags": [
+                "early_stage"
+              ],
+              "desc": "Zero-dependency, pure safe Rust (`#![forbid(unsafe_code)]`, `0` external crates, MIT) execution firewall, universal `--mcp-proxy`, Claude Code `PreToolUse`/`PostToolUse` hook, and tamper-evident SHA-256 `audit.log` flight recorder; enforces workspace confinement, `.env_clear()` child isolation, `[REDACTED]` DLP scrubbing, dynamic `--prune-tools`, 3-strike loop circuit breaking, and silent `401`/`403` auth-drop normalization.",
+              "note": "**Caveat:** application-layer guard, not OS/kernel sandboxing (Docker/Firecracker/seccomp); default `agent-guard` allowlist permits `python` and `node` (tighten via `--allow-bin` for untrusted repos), and prefix-based DLP does not detect unprefixed or Base64-encoded secrets. Early-stage project with limited independent adoption; 72-test suite passes on Linux, macOS, and Windows CI with zero external crates or telemetry.",
+              "sources": [
+                {
+                  "label": "Threat Model and Non-Goals",
+                  "url": "https://github.com/feamine709-byte/cicada/blob/main/README.md#threat-model--non-goals"
+                },
+                {
+                  "label": "Security Policy",
+                  "url": "https://github.com/feamine709-byte/cicada/blob/main/SECURITY.md"
+                },
+                {
+                  "label": "Zero-dependency manifest",
+                  "url": "https://github.com/feamine709-byte/cicada/blob/main/Cargo.toml"
+                }
+              ]
             }
           ]
         }
