@@ -6218,7 +6218,7 @@
           "name": "Vigil SOC",
           "repo": "Vigil-SOC/vigil",
           "org": "Vigil SOC",
-          "desc": "Self-hosted, Apache-2.0 AI SOC whose specialist agents triage, investigate, and hunt through MCP integrations (SIEM, EDR/XDR, cloud, identity, threat intel) under Markdown WORKFLOW.md playbooks, holding response actions for analyst approval, recording each run in an append-only ledger, and serving its own MCP endpoint to headless clients; runs on a local or hosted LLM.",
+          "desc": "Self-hosted, Apache-2.0 AI SOC whose specialist agents triage, investigate, and hunt through MCP integrations (SIEM, EDR/XDR, cloud, identity, threat intel) under Markdown WORKFLOW.md playbooks, holding response actions for analyst approval, recording each run in an append-only ledger, and serving its own MCP endpoint to headless clients; it also declares an enterprise's AI agents in Git, judges their behavior from spans, gateway and identity telemetry, and blocks one at agentgateway with a Deny after a person approves; runs on a local or hosted LLM.",
           "status": [
             "open_source"
           ],
@@ -6233,7 +6233,18 @@
             "stars": 470,
             "updated": "2026-11-26",
             "snapshot": "2026-11-26"
-          }
+          },
+          "note": "**Caveat:** the block act has one gateway integration, agentgateway; any other gateway needs its own integration. A block waits for a person until an operator raises autonomy in INTENT.md.",
+          "sources": [
+            {
+              "label": "Agent-security write-up",
+              "url": "https://www.deeptempo.ai/blogs/agent-security-on-vigils-own-architecture"
+            },
+            {
+              "label": "agentgateway integration docs",
+              "url": "https://github.com/Vigil-SOC/vigil/blob/e7ed83c634431dd4a58b5c746cb73dd786823d99/docs/agentgateway.md"
+            }
+          ]
         },
         {
           "name": "agentic-soc-platform",
