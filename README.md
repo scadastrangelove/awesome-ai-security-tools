@@ -9,7 +9,7 @@
 
 **Type legend:** 🟢 public source / open-source · 🔬 research (paper / benchmark / dataset / framework) · 🟠 commercial with open components · ⚠️ restrictive, non-commercial, or unclear/no license — check before use.
 
-GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-11-24. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
+GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-07. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
 
 ---
 
@@ -504,6 +504,8 @@ Static analysis and secure code review enhanced with LLMs.
   - **Sources:** [Audit workflow](https://github.com/pashov/skills/blob/eacfc09b365d2697b83355909d0300607e596ffc/solidity-auditor/SKILL.md) · [Fuzzing workflow](https://github.com/pashov/skills/blob/eacfc09b365d2697b83355909d0300607e596ffc/fizz/SKILL.md)
 - **[OpenCodeReview](https://github.com/alibaba/open-code-review)** 🟢 — Code-review harness combining deterministic rule selection with tool-using LLM review of diffs or complete files, including security rules and structured line-level comments. *(Alibaba)* **Caveat:** General code-quality and security review, not a proof of vulnerability coverage. Selected source and context go to the configured model or delegated coding agent. OpenTelemetry is opt-in via `OCR_ENABLE_TELEMETRY` and disabled by default. *(★ 50,881 · updated 2026-11-14)*
   - **Sources:** [Telemetry defaults](https://github.com/alibaba/open-code-review/blob/0e9060da66af36a96a15516e76a001953095318b/internal/telemetry/config.go)
+- **[57blocks Security Plugin](https://github.com/57blocks/security-plugin)** 🟢 — Coding-agent plugin for Claude Code, Codex and Cursor that adds secure-coding rules, diff checks and full-project audits running per-domain scanners, with adversarial re-checks of P0/P1 findings and P0–P3 reports for web, smart contracts, LLM apps and mobile. *(57blocks)* **Caveat:** Agent workflow, not a standalone deterministic scanner; findings depend on the coding-agent model, and the audit sends source and context to that model. Audits run local scanners and PoC tests that execute target code, so run them only in authorized workspaces. The repository publishes benchmark grades against professional audits. *(★ 26 · updated 2026-12-04)*
+  - **Sources:** [Audit workflow](https://github.com/57blocks/security-plugin/blob/40d6ad5227762c61f50cd56e969c3fedd5d37f48/src/skills/sec-audit/SKILL.md) · [Benchmark results](https://github.com/57blocks/security-plugin/blob/40d6ad5227762c61f50cd56e969c3fedd5d37f48/bench/results/README.md)
 
 ---
 

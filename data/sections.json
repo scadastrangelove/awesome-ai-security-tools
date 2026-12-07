@@ -5490,6 +5490,36 @@
             "updated": "2026-11-14",
             "snapshot": "2026-11-14"
           }
+        },
+        {
+          "name": "57blocks Security Plugin",
+          "repo": "57blocks/security-plugin",
+          "org": "57blocks",
+          "desc": "Coding-agent plugin for Claude Code, Codex and Cursor that adds secure-coding rules, diff checks and full-project audits running per-domain scanners, with adversarial re-checks of P0/P1 findings and P0–P3 reports for web, smart contracts, LLM apps and mobile.",
+          "status": [
+            "open_source"
+          ],
+          "license": "Apache-2.0",
+          "flags": [
+            "model_dependent",
+            "authorized_testing_only"
+          ],
+          "note": "**Caveat:** Agent workflow, not a standalone deterministic scanner; findings depend on the coding-agent model, and the audit sends source and context to that model. Audits run local scanners and PoC tests that execute target code, so run them only in authorized workspaces. The repository publishes benchmark grades against professional audits.",
+          "sources": [
+            {
+              "label": "Audit workflow",
+              "url": "https://github.com/57blocks/security-plugin/blob/40d6ad5227762c61f50cd56e969c3fedd5d37f48/src/skills/sec-audit/SKILL.md"
+            },
+            {
+              "label": "Benchmark results",
+              "url": "https://github.com/57blocks/security-plugin/blob/40d6ad5227762c61f50cd56e969c3fedd5d37f48/bench/results/README.md"
+            }
+          ],
+          "metrics": {
+            "stars": 26,
+            "updated": "2026-12-04",
+            "snapshot": "2026-12-07"
+          }
         }
       ]
     },
