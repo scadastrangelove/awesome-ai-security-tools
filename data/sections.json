@@ -890,6 +890,34 @@
                 "updated": "2026-11-14",
                 "snapshot": "2026-11-14"
               }
+            },
+            {
+              "name": "mcp-tool-guard",
+              "repo": "khoap1220-hue/mcp-tool-guard",
+              "desc": "Offline zero-dependency Python CLI, GitHub Action, pre-commit hook and Agent Skill that scans MCP server configs and `tools/list` schemas for unpinned `npx`/`uvx` runners, leaked credentials, prompt-injection payloads and SHA-256 description drift, emitting SARIF 2.1.0 findings.",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "flags": [
+                "early_stage"
+              ],
+              "note": "**Caveat:** Early-stage project with limited independent adoption. Static rule, AST and schema-pin verification only; does not sandbox MCP server processes or intercept live OS/network syscalls at runtime.",
+              "sources": [
+                {
+                  "label": "500-MCP configuration study",
+                  "url": "https://github.com/khoap1220-hue/mcp-tool-guard/blob/77898c1fb5afa98f15e26293df474bff72d399b6/docs/mcp-500-empirical-security-study.md"
+                },
+                {
+                  "label": "Scanner rules and SARIF output",
+                  "url": "https://github.com/khoap1220-hue/mcp-tool-guard/blob/77898c1fb5afa98f15e26293df474bff72d399b6/README.md"
+                }
+              ],
+              "metrics": {
+                "stars": 0,
+                "updated": "2026-12-07",
+                "snapshot": "2026-12-07"
+              }
             }
           ]
         },

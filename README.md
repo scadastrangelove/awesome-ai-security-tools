@@ -9,7 +9,7 @@
 
 **Type legend:** 🟢 public source / open-source · 🔬 research (paper / benchmark / dataset / framework) · 🟠 commercial with open components · ⚠️ restrictive, non-commercial, or unclear/no license — check before use.
 
-GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-11-24. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
+GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-07. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
 
 ---
 
@@ -131,6 +131,8 @@ Securing the AI agents themselves — auditing coding agents (Claude Code, Codex
   - **Related:** [Sandlock](https://github.com/multikernel/sandlock) · [AIO Sandbox](https://github.com/agent-infra/sandbox)
 - **[cfgaudit](https://github.com/cfgaudit/cfgaudit)** 🟢 — Local deterministic CLI auditing coding-agent permissions, hooks, MCP configuration, instruction files and skills, with JSON/SARIF findings. **Caveat:** Early-stage static configuration analysis, not runtime enforcement or complete prompt-injection detection. A scanned repository's `.cfgaudit.yml` can suppress rules; use operator-controlled configuration when reviewing untrusted projects. Optional ShellCheck adds an external analysis dependency. *(★ 26 · updated 2026-11-14)*
   - **Sources:** [Agent-run threat model](https://github.com/cfgaudit/cfgaudit/blob/203205862bfc44f8a5dca23449eb4c1d3ae65fe6/docs/agent-run-threat-model.md)
+- **[mcp-tool-guard](https://github.com/khoap1220-hue/mcp-tool-guard)** 🟢 — Offline zero-dependency Python CLI, GitHub Action, pre-commit hook and Agent Skill that scans MCP server configs and `tools/list` schemas for unpinned `npx`/`uvx` runners, leaked credentials, prompt-injection payloads and SHA-256 description drift, emitting SARIF 2.1.0 findings. **Caveat:** Early-stage project with limited independent adoption. Static rule, AST and schema-pin verification only; does not sandbox MCP server processes or intercept live OS/network syscalls at runtime. *(★ 0 · updated 2026-12-07)*
+  - **Sources:** [500-MCP configuration study](https://github.com/khoap1220-hue/mcp-tool-guard/blob/77898c1fb5afa98f15e26293df474bff72d399b6/docs/mcp-500-empirical-security-study.md) · [Scanner rules and SARIF output](https://github.com/khoap1220-hue/mcp-tool-guard/blob/77898c1fb5afa98f15e26293df474bff72d399b6/README.md)
 
 ### Frameworks, Rule Standards & Benchmarks
 
