@@ -4428,6 +4428,35 @@
             "updated": "2026-11-13",
             "snapshot": "2026-11-14"
           }
+        },
+        {
+          "name": "Violin",
+          "repo": "Strategic-Automation/violin",
+          "status": [
+            "open_source"
+          ],
+          "license": "MIT",
+          "flags": [
+            "model_dependent",
+            "authorized_testing_only"
+          ],
+          "desc": "Hermes Agent profile that runs supervised penetration tests: an orchestrator routes 35 methodology playbooks behind a required guard that checks scope, engagement phase and task state before any target command runs, and findings must cite signed execution receipts.",
+          "note": "**Caveat:** the guard is an execution boundary, not containment - there is no network isolation or cgroup limit, so a command it fails to parse runs with the operator's privileges. Engagement state is filesystem JSON and Markdown without transactional guarantees, and concurrent sessions are not prevented. Requires Hermes Agent 0.21.5+ and a configured model provider; target context reaches that provider unless a local model is used.",
+          "sources": [
+            {
+              "label": "Execution guard",
+              "url": "https://github.com/Strategic-Automation/violin/blob/master/plugins/violin_guard/core/commands/bash_ast.py"
+            },
+            {
+              "label": "Security assumptions",
+              "url": "https://github.com/Strategic-Automation/violin/blob/master/SECURITY.md"
+            }
+          ],
+          "metrics": {
+            "stars": 168,
+            "updated": "2026-12-07",
+            "snapshot": "2026-12-07"
+          }
         }
       ]
     },
