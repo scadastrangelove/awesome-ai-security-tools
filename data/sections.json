@@ -8408,6 +8408,35 @@
             },
             {
               "kind": "hf_model",
+              "name": "Llama-Primus-Merged",
+              "model": "trendmicro-ailab/Llama-Primus-Merged",
+              "org": "Trend Micro AI Lab",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT (Trend Micro release); Llama 3.1 Community License (base model)",
+              "access": "open",
+              "artifacts": "Safetensors",
+              "flags": [
+                "license_caveat",
+                "model_dependent",
+                "heavy_runtime"
+              ],
+              "desc": "Llama-3.1-8B-derived cybersecurity model, further pre-trained on a 2.77B-token security corpus and instruction-tuned on curated security tasks, released together with its open Primus pre-training and instruction datasets.",
+              "note": "**Caveat:** the Hub lists the release as MIT, but it is built on Llama 3.1, so the base-model license still applies. Local inference needs a separate runtime and substantial memory. Security answers can hallucinate; this is not a verified scanner or guardrail.",
+              "related": [
+                {
+                  "label": "Primus paper",
+                  "url": "https://arxiv.org/abs/2502.11191"
+                },
+                {
+                  "label": "Primus datasets",
+                  "url": "https://huggingface.co/collections/trendmicro-ailab/primus-67b1fd27052b802b4af9d243"
+                }
+              ]
+            },
+            {
+              "kind": "hf_model",
               "name": "Trendyol Cybersecurity LLM v2 70B",
               "model": "Trendyol/Trendyol-Cybersecurity-LLM-v2-70B-Q4_K_M",
               "org": "Trendyol Group Security Team",
