@@ -3133,6 +3133,36 @@
                 "updated": "2026-11-09",
                 "snapshot": "2026-11-14"
               }
+            },
+            {
+              "name": "Opami Protect",
+              "repo": "opamiai/opami-protect-python",
+              "org": "Opami",
+              "desc": "API that finds private and sensitive data in text and swaps it for placeholders before an AI model reads it, with SDKs that put the real values back in the answer.",
+              "license": "MIT",
+              "status": [
+                "commercial_open"
+              ],
+              "flags": [
+                "early_stage",
+                "requires_api_key"
+              ],
+              "note": "— **note:** detection runs in Opami's hosted API (account and API key required); the MIT-licensed SDKs, MCP server and framework integrations are public. Opami keeps no text and no detections, and publishes how much it misses on OpamiBench.",
+              "related": [
+                {
+                  "label": "Opami Protect JavaScript SDK",
+                  "url": "https://github.com/opamiai/opami-protect-js"
+                },
+                {
+                  "label": "Opami Protect MCP server",
+                  "url": "https://github.com/opamiai/opami-protect-mcp"
+                }
+              ],
+              "metrics": {
+                "stars": 0,
+                "updated": "2026-12-04",
+                "snapshot": "2026-12-07"
+              }
             }
           ]
         }
