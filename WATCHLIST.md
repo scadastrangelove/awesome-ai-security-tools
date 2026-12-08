@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [Agrus Scanner](https://github.com/NYBaywatch/AgrusScanner) - MIT inventory tool for discovering AI services on networks the operator administers. The Windows desktop app is distinct from the headless MCP server. Visibility and fingerprinting depend on reachability and authentication; deployment exposes infrastructure metadata. [PR #304](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/304). *Metadata 2026-12-09: 42 stars · created 2026-02-10 · last commit 2026-12-08.*
+
 - [Secure AI Development Kit](https://github.com/michalarchitect/secure-ai-development-kit) - Apache-2.0 / CC BY 4.0 baseline instructions, skills and templates for secure AI-assisted development. Check the terms of the specific code or content being reused. Instructions can guide a coding agent but do not enforce its permissions. [PR #301](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/301). *Metadata 2026-12-09: 4 stars · created 2026-11-30 · last commit 2026-12-07.*
 
 - [steerscan](https://github.com/trevor050/steerscan) - Apache-2.0 research detector that scores images for signs of gradient-based optimization before VLM inference. Its optional activation probe needs access to a supported model's internals. Published calibration does not establish generalization across image sources. [PR #300](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/300). *Metadata 2026-12-09: 0 stars · created 2026-11-30 · last commit 2026-12-01.*
