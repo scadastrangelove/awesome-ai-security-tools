@@ -34,6 +34,10 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [dialectic-agent-kit](https://github.com/Tomsabay/dialectic-agent-kit) - MIT toolkit for checking quoted source lines, routing triage results and checking Git ancestry. A matching quotation verifies the citation, not the agent's security conclusion. [PR #297](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/297). *Metadata 2026-12-09: 1 stars · created 2026-11-28 · last commit 2026-11-29.*
+
+- [vibe-security-guard](https://github.com/Tomsabay/vibe-security-guard) - Static preflight checks for secrets and common configuration or code risks in AI-generated applications. The upstream LICENSE grants MIT-style permissions but omits the usual warranty disclaimer. Regex and AST findings do not establish runtime reachability. [PR #297](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/297). *Metadata 2026-12-09: 0 stars · created 2026-11-29 · last commit 2026-11-29.*
+
 - [ROGUE-AI Bench](https://github.com/jackson-cmd/rogue-ai-bench) - MIT research benchmark pairing simulations of reported agent incidents with control cases and scoring harm from environment state. A successful simulation is not an independent reproduction of the original incident; watch for external evaluations. [PR #296](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/296). *Metadata 2026-12-09: 0 stars · created 2026-11-28 · last commit 2026-12-06.*
 
 - [Arcezia Python SDK](https://github.com/Praveendante/arcezia-python) - MIT client and offline record verifier for a proprietary hosted service that allows, holds or refuses agent tool calls. The service requires credentials; checking a signed record locally does not reproduce the authorization decision. [PR #294](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/294). *Metadata 2026-12-09: 1 stars · created 2026-07-26 · last commit 2026-10-07.*
