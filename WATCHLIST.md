@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [leaktap](https://github.com/vssinghh/leaktap) - MIT Rust scanner and scrubber for coding-agent logs and MCP configuration, with an optional session wrapper. A user-space proxy sees only traffic it receives; retrospective inspection is not network-wide DLP. [PR #305](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/305). *Metadata 2026-12-09: 5 stars · created 2026-11-15 · last commit 2026-12-04.*
+
 - [Agrus Scanner](https://github.com/NYBaywatch/AgrusScanner) - MIT inventory tool for discovering AI services on networks the operator administers. The Windows desktop app is distinct from the headless MCP server. Visibility and fingerprinting depend on reachability and authentication; deployment exposes infrastructure metadata. [PR #304](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/304). *Metadata 2026-12-09: 42 stars · created 2026-02-10 · last commit 2026-12-08.*
 
 - [Secure AI Development Kit](https://github.com/michalarchitect/secure-ai-development-kit) - Apache-2.0 / CC BY 4.0 baseline instructions, skills and templates for secure AI-assisted development. Check the terms of the specific code or content being reused. Instructions can guide a coding agent but do not enforce its permissions. [PR #301](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/301). *Metadata 2026-12-09: 4 stars · created 2026-11-30 · last commit 2026-12-07.*
