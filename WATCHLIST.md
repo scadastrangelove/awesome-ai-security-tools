@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [llm-api-purity-check](https://github.com/yiios/llm-api-purity-check) - MIT CLI for comparing behavioral, streaming and accounting signals from LLM API relays. The evaluated endpoint receives the probes; a mismatch is a lead for investigation, not proof of model substitution. [PR #319](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/319). *Metadata 2026-12-09: 2 stars · created 2026-11-26 · last commit 2026-12-03.*
+
 - [Goalie](https://github.com/juw12/goalie) - MIT Python scanner for agent skills and MCP configuration, combining Unicode and pattern checks with file pinning. Drift detection identifies changes relative to a baseline, not the safety of that baseline. [PR #318](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/318). *Metadata 2026-12-09: 0 stars · created 2026-11-10 · last commit 2026-12-08.*
 
 - [AI Guard (eslint-plugin-ai-guard)](https://github.com/ai-guard-dev/eslint-plugin-ai-guard) - MIT ESLint plugin and coding-agent hooks for suspicious JS/TS changes, weakened tests and instruction-file patterns. AST checks are not interprocedural data-flow analysis; optional package verification discloses package names to npm. [PR #316](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/316). *Metadata 2026-12-09: 21 stars · created 2026-04-08 · last commit 2026-12-06.*
