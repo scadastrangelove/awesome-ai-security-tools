@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [tool-call-arg-guard](https://github.com/Qin-z-x/tool-call-arg-guard) - MIT Python validator for model-generated tool arguments using a JSON Schema subset and heuristic URL, shell and path checks. A passing argument is not authorization, network isolation or proof against SSRF. [PR #288](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/288). *Metadata 2026-12-09: 0 stars · created 2026-11-27 · last commit 2026-11-27.*
+
 - [ZTDS (ztds-mcp and ztds-audit)](https://github.com/moxno/ztds.ai) - Apache-2.0 reference MCP implementation and CLI for a draft data-sanitization protocol. The public baseline masks fixed PII and secret patterns; reverse masking can return plaintext to the caller. It is not a network-isolation layer, and commercial detection profiles are separate. [issue #287](https://github.com/scadastrangelove/awesome-ai-security-tools/issues/287). *Metadata 2026-12-09: 1 stars · created 2026-09-21 · last commit 2026-12-07.*
 
 - [Caelara Shield MCP](https://github.com/caelara-labs/shield-mcp) - MIT client for screening prompts, model output and URLs using Caelara's hosted API. Checks disclose the submitted content to the vendor; a hashed receipt is not independent validation. The [Open Edge Network MCP](https://github.com/caelara-labs/mcp) is a sibling client, not a second local engine. [PR #285](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/285). *Metadata 2026-12-09: 0 stars · created 2026-11-26 · last commit 2026-12-06.*
