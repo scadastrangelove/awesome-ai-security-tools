@@ -362,6 +362,30 @@
               }
             },
             {
+              "name": "Trustabl Analyzer",
+              "repo": "trustabl/agent-reliability-analyzer",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "flags": [
+                "telemetry"
+              ],
+              "desc": "Inventories agents, skills, tools and MCP servers in source and applies static rules, with JSON and SARIF output.",
+              "note": "**Caveat:** Rule updates can contact the network; offline scanning requires local or cached rules. Usage telemetry is optional. Optional model-assisted enrichment and fixes send findings or source context to the configured provider.",
+              "metrics": {
+                "stars": 94,
+                "updated": "2026-12-08",
+                "snapshot": "2026-12-09"
+              },
+              "sources": [
+                {
+                  "label": "Scanner and rule updates",
+                  "url": "https://github.com/trustabl/agent-reliability-analyzer/blob/5bbac39595bb49c4bf6776cd86768f8c5705b7e1/cmd/trustabl/scan.go"
+                }
+              ]
+            },
+            {
               "name": "Ramparts",
               "repo": "highflame-ai/ramparts",
               "desc": "Rust scanner for MCP servers and agent-skill bundles with YARA rules, optional LLM analysis, OSV/CVE lookups, OWASP MCP Top 10 mapping, and SARIF/JSON/Markdown reports.",
