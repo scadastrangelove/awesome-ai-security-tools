@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [Opami Protect](https://github.com/opamiai/opami-protect-python) - MIT SDK for a commercial hosted redaction API. Original text reaches Opami before the provider returns placeholders; an account and API key are required. No-retention statements are vendor claims, not properties that can be verified from the client. [PR #341](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/341). *Metadata 2026-12-09: 0 stars · created 2026-12-01 · last commit 2026-12-04.*
+
 - [mcp-tool-guard](https://github.com/khoap1220-hue/mcp-tool-guard) - MIT static CLI for MCP configurations and tool schemas, with pinning and SARIF output. A matching hash shows that a description is unchanged, not that the tool is safe or its process confined. [PR #339](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/339). *Metadata 2026-12-09: 0 stars · created 2026-11-29 · last commit 2026-12-07.*
 
 - [57blocks Security Plugin](https://github.com/57blocks/ai-security-audit) - Apache-2.0 coding-agent workflow for security review using domain-specific scanners and follow-up checks. Source context goes to the configured model; parts of an audit can execute target code. Published benchmark grades are the project's own. [PR #338](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/338). *Metadata 2026-12-09: 28 stars · created 2026-11-03 · last commit 2026-12-08.*
