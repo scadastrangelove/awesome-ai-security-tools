@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [owlwarden](https://github.com/suthat/owlwarden) - Static CLI for reviewing Node applications, agent instructions, MCP declarations and editor tasks, with SARIF and optional hooks. The repository ships MIT and Apache license files. Findings cover matched patterns, not runtime behavior; watch for independent evaluations. [PR #279](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/279). *Metadata 2026-12-09: 0 stars · created 2026-08-05 · last commit 2026-11-27.*
+
 - [Scalekit Python SDK](https://github.com/scalekit-inc/scalekit-sdk-python) - MIT client for commercial AgentKit: executes third-party tools on behalf of an end user. A Scalekit account and credentials are required; the hosted vault and connectors process third-party credentials, tool inputs and results. The trusted backend can retrieve user tokens through the connected-account API. Watch for independently documented use of the SDK's security controls. [PR #197](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/197). *Metadata 2026-12-09: 78 stars · created 2024-05-02 · last commit 2026-11-27.*
 
 - [GGUF Radar](https://github.com/Root0ne/gguf-radar) - Inspects GGUF container structure and compares embedded chat templates with a base model. The code is MIT; the YARA rules, docs and logo are CC BY 4.0. The project is three days old at this snapshot. Revisit after independent false-positive testing; rebuilding the container leaves its weights, including any learned backdoor, unchanged. [Asset licenses](https://github.com/Root0ne/gguf-radar/blob/main/LICENSE-ASSETS). *Metadata 2026-11-30: 480 stars · created 2026-11-27 · last commit 2026-11-30.*
