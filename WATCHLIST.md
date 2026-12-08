@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [57blocks Security Plugin](https://github.com/57blocks/ai-security-audit) - Apache-2.0 coding-agent workflow for security review using domain-specific scanners and follow-up checks. Source context goes to the configured model; parts of an audit can execute target code. Published benchmark grades are the project's own. [PR #338](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/338). *Metadata 2026-12-09: 28 stars · created 2026-11-03 · last commit 2026-12-08.*
+
 - [K-Shield AI Guardrail](https://github.com/OnTechnologyCo/kshield-ai-guardrail) - MIT Korean/English instruction-pattern and MCP-schema checks with checksum-based redaction for selected Asian identifiers. Separate the browser/local engine from optional hosted Worker endpoints; no independent retention or recall guarantee is implied. [PR #337](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/337). *Metadata 2026-12-09: 0 stars · created 2026-12-07 · last commit 2026-12-07.*
 
 - [Rollcage](https://github.com/frankTurtle/rollcage) - MIT Claude Code hooks and CI checks for secret access, repository changes and PR risk. Hooks cover a specific client; a local audit trail alone does not demonstrate completeness or resistance to changes by the same user. [PR #336](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/336). *Metadata 2026-12-09: 1 stars · created 2026-11-25 · last commit 2026-12-07.*
