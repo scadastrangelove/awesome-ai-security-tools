@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [mcp-audit (cybrxprt)](https://github.com/cybrxprt/mcp-audit) - MIT static MCP configuration linter, with SARIF output and editor integration. Flags exposed credentials, broad filesystem access and unpinned launch commands; it neither runs nor confines the configured server. Watch for independent coverage comparisons. [PR #291](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/291). *Metadata 2026-12-09: 0 stars · created 2026-11-28 · last commit 2026-11-28.*
+
 - [cage-mcp-server](https://github.com/draarivpatel-ui/cage-mcp-server) - MIT stdio server offering deterministic AppSec checks for paths, redirects, headers and repository policy. The agent must choose to call it: it does not mediate other tools or enforce policy on the host. [PR #290](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/290). *Metadata 2026-12-09: 0 stars · created 2026-11-27 · last commit 2026-11-27.*
 
 - [tool-call-arg-guard](https://github.com/Qin-z-x/tool-call-arg-guard) - MIT Python validator for model-generated tool arguments using a JSON Schema subset and heuristic URL, shell and path checks. A passing argument is not authorization, network isolation or proof against SSRF. [PR #288](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/288). *Metadata 2026-12-09: 0 stars · created 2026-11-27 · last commit 2026-11-27.*
