@@ -5379,6 +5379,34 @@
           }
         },
         {
+          "name": "secfoo",
+          "repo": "secfoo-com/secfoo",
+          "status": [
+            "open_source"
+          ],
+          "license": "MIT",
+          "flags": [
+            "model_dependent"
+          ],
+          "desc": "Runs a configured coding agent over source and optional design documents for security review and exports structured findings for CI.",
+          "note": "**Caveat:** Read-only behavior depends on the adapter: Codex requests a read-only sandbox, whereas Claude limits tool grants. Hosted models receive selected source and documents; findings require analyst review.",
+          "metrics": {
+            "stars": 1098,
+            "updated": "2026-12-07",
+            "snapshot": "2026-12-09"
+          },
+          "sources": [
+            {
+              "label": "Codex adapter",
+              "url": "https://github.com/secfoo-com/secfoo/blob/4dd02412e5d5abbee4e836ff09bbbb4a8c7f95e7/src/secfoo/agents/codex.py"
+            },
+            {
+              "label": "Claude adapter",
+              "url": "https://github.com/secfoo-com/secfoo/blob/4dd02412e5d5abbee4e836ff09bbbb4a8c7f95e7/src/secfoo/agents/claude.py"
+            }
+          ]
+        },
+        {
           "name": "claude-code-security-review",
           "repo": "anthropics/claude-code-security-review",
           "org": "Anthropic",
