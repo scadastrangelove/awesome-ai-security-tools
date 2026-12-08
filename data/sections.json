@@ -32,6 +32,31 @@
           }
         },
         {
+          "name": "cvENGINE (AI finding triage)",
+          "repo": "hevnsnt/CVEngine",
+          "status": [
+            "open_source"
+          ],
+          "license": "GPL-3.0",
+          "flags": [
+            "copyleft",
+            "model_dependent"
+          ],
+          "desc": "An optional AI reviewer helps analysts prioritize collected CVE findings using evidence about their own assets.",
+          "note": "**Caveat:** AI triage is off by default. Hosted providers receive selected findings; local models are supported. A model verdict is not verification, and the wider platform also performs active checks.",
+          "metrics": {
+            "stars": 845,
+            "updated": "2026-12-07",
+            "snapshot": "2026-12-09"
+          },
+          "sources": [
+            {
+              "label": "AI reviewer and provider options",
+              "url": "https://github.com/hevnsnt/CVEngine/blob/9dd7ac2300405e6c6d7abf4c161a3d44aeb62542/README.md"
+            }
+          ]
+        },
+        {
           "name": "Metis",
           "repo": "arm/metis",
           "org": "Arm",
