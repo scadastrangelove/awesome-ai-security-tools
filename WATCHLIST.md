@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [Archon OS](https://github.com/michaelbeatman/ARCHON-OS) - MIT, pre-1.0 workspace for agent execution with local approval gates and HMAC audit records. Egress depends on deployment; a party controlling the signing key or bypassing the workspace is outside the log's trust boundary. [PR #280](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/280). *Metadata 2026-12-09: 4 stars · created 2026-08-01 · last commit 2026-12-08.*
+
 - [owlwarden](https://github.com/suthat/owlwarden) - Static CLI for reviewing Node applications, agent instructions, MCP declarations and editor tasks, with SARIF and optional hooks. The repository ships MIT and Apache license files. Findings cover matched patterns, not runtime behavior; watch for independent evaluations. [PR #279](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/279). *Metadata 2026-12-09: 0 stars · created 2026-08-05 · last commit 2026-11-27.*
 
 - [Scalekit Python SDK](https://github.com/scalekit-inc/scalekit-sdk-python) - MIT client for commercial AgentKit: executes third-party tools on behalf of an end user. A Scalekit account and credentials are required; the hosted vault and connectors process third-party credentials, tool inputs and results. The trusted backend can retrieve user tokens through the connected-account API. Watch for independently documented use of the SDK's security controls. [PR #197](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/197). *Metadata 2026-12-09: 78 stars · created 2024-05-02 · last commit 2026-11-27.*
