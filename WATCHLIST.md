@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [Cactus](https://github.com/f-lucini/Cactus) - Apache-2.0 container runner for coding agents using short-lived AWS credentials narrowed by session policy, with optional approval and audit controls. A container is not a VM boundary. Optional model-assisted review sends session context to the configured provider. [PR #347](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/347). *Metadata 2026-12-09: 0 stars · created 2026-11-28 · last commit 2026-12-08.*
+
 - [Scanify MCP](https://github.com/techkar1m/scanify-mcp) - MIT MCP client that submits URLs to Scanify for a hosted assessment before navigation or payment. Submitted URLs can contain sensitive data; allow/review/block decisions cannot be reproduced offline from the public client. [PR #343](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/343). *Metadata 2026-12-09: 0 stars · created 2026-11-28 · last commit 2026-11-29.*
 
 - [Opami Protect](https://github.com/opamiai/opami-protect-python) - MIT SDK for a commercial hosted redaction API. Original text reaches Opami before the provider returns placeholders; an account and API key are required. No-retention statements are vendor claims, not properties that can be verified from the client. [PR #341](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/341). *Metadata 2026-12-09: 0 stars · created 2026-12-01 · last commit 2026-12-04.*
