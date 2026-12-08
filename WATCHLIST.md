@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [MCPGuard](https://github.com/dingrui19961202-web/mcpguard-vsx) - IDE scanner for MCP configuration and coding-agent rule files. Free local checks cover active files; some workspace reporting and modification features require a license key. The sibling [RulesGuard](https://github.com/dingrui19961202-web/rulesguard-vsx) checks instruction files. Neither extension mediates live tool calls. [PR #324](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/324). *Metadata 2026-12-09: 0 stars · created 2026-12-04 · last commit 2026-12-06.*
+
 - [Spellwarden](https://github.com/spellwarden-ai/spellwarden) - Apache-2.0 static scanner for skills, agent configuration and MCP declarations, with SARIF and CI integrations. Local scanning does not execute reviewed tools; the optional probe makes network requests. A clean scan is not runtime enforcement. [PR #323](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/323). *Metadata 2026-12-09: 4 stars · created 2026-10-16 · last commit 2026-12-08.*
 
 - [taintd (agent-taint)](https://github.com/darkobas2/agent-taint) - MIT OR Apache-2.0 Rust tool for tracking sensitive agent sessions and gating outbound actions. Distinguish the default hook's command matching from opt-in strict-shell rules and OS-level sandboxing. Check coverage per host and agent. [PR #322](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/322). *Metadata 2026-12-09: 0 stars · created 2026-11-29 · last commit 2026-12-08.*
