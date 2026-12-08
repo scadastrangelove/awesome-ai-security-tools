@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [agent-check](https://github.com/daviderez4/nodatachat-core) - Apache-2.0 retrospective audit of local Claude Code and Codex session histories for sensitive accesses and secret-like values in context. Counts-only output still requires reading sensitive transcripts and does not prevent the underlying operation. [PR #284](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/284). *Metadata 2026-12-09: 15 stars · created 2026-03-07 · last commit 2026-12-04.*
+
 - [GrindFree Agent Security](https://github.com/ronin93/grindfree-agent-security) - MIT MCP client for hosted pre-tool-call and data-leak checks. The provider receives submitted content and meters calls; the published client does not reproduce the detection engine offline. Watch for evidence beyond the vendor's own use. [PR #283](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/283). *Metadata 2026-12-09: 0 stars · created 2026-11-09 · last commit 2026-12-07.*
 
 - [Archon OS](https://github.com/michaelbeatman/ARCHON-OS) - MIT, pre-1.0 workspace for agent execution with local approval gates and HMAC audit records. Egress depends on deployment; a party controlling the signing key or bypassing the workspace is outside the log's trust boundary. [PR #280](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/280). *Metadata 2026-12-09: 4 stars · created 2026-08-01 · last commit 2026-12-08.*
