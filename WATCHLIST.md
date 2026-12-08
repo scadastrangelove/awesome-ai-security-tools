@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [GrindFree Agent Security](https://github.com/ronin93/grindfree-agent-security) - MIT MCP client for hosted pre-tool-call and data-leak checks. The provider receives submitted content and meters calls; the published client does not reproduce the detection engine offline. Watch for evidence beyond the vendor's own use. [PR #283](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/283). *Metadata 2026-12-09: 0 stars · created 2026-11-09 · last commit 2026-12-07.*
+
 - [Archon OS](https://github.com/michaelbeatman/ARCHON-OS) - MIT, pre-1.0 workspace for agent execution with local approval gates and HMAC audit records. Egress depends on deployment; a party controlling the signing key or bypassing the workspace is outside the log's trust boundary. [PR #280](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/280). *Metadata 2026-12-09: 4 stars · created 2026-08-01 · last commit 2026-12-08.*
 
 - [owlwarden](https://github.com/suthat/owlwarden) - Static CLI for reviewing Node applications, agent instructions, MCP declarations and editor tasks, with SARIF and optional hooks. The repository ships MIT and Apache license files. Findings cover matched patterns, not runtime behavior; watch for independent evaluations. [PR #279](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/279). *Metadata 2026-12-09: 0 stars · created 2026-08-05 · last commit 2026-11-27.*
