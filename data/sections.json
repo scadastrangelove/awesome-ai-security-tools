@@ -8742,6 +8742,23 @@
           "entries": [
             {
               "kind": "hf_model",
+              "name": "Llama-Primus-Merged",
+              "model": "trendmicro-ailab/Llama-Primus-Merged",
+              "access": "open weights",
+              "artifacts": "Safetensors (BF16)",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT release subject to the Llama 3.1 Community License",
+              "flags": [
+                "license_caveat",
+                "research"
+              ],
+              "desc": "Llama 3.1 8B model further pretrained on cybersecurity text and instruction-tuned on security question-answer data by Trend Micro AI Lab.",
+              "note": "**Caveat:** The ungated weights remain subject to the base-model terms. Dataset licenses are separate; generated security answers are not verified findings."
+            },
+            {
+              "kind": "hf_model",
               "name": "Foundation-Sec-8B-Reasoning",
               "model": "fdtn-ai/Foundation-Sec-8B-Reasoning",
               "org": "Cisco Foundation AI",
