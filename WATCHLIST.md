@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [Cicada](https://github.com/feamine709-byte/cicada) - MIT Rust guard for selected command and MCP paths, with local filtering and a hash-chained log. Allowing an interpreter does not confine what it runs, and a same-host log chain is not independent attestation. [PR #334](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/334). *Metadata 2026-12-09: 1 stars · created 2026-12-01 · last commit 2026-12-06.*
+
 - [Astera MCP Guard](https://huggingface.co/Astera-Labs/astera-mcp-guard-pro) - Apache-2.0 prompt-injection and MCP tool-description classifier published under the Astera-Labs Hugging Face namespace with ONNX and Safetensors artifacts. Calibration and packaging do not establish recall on independent traffic. [PR #332](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/332).
 
 - [nivoryn](https://github.com/nivoryn/nivoryn-scanner) - Apache-2.0 static CLI for reviewing Claude/MCP settings and exported n8n workflows, including approval steps and unauthenticated triggers. It inspects configuration rather than observing whether deployed controls are enforced. [PR #331](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/331). *Metadata 2026-12-09: 0 stars · created 2026-12-01 · last commit 2026-12-08.*
