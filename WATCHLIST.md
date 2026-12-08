@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [Goalie](https://github.com/juw12/goalie) - MIT Python scanner for agent skills and MCP configuration, combining Unicode and pattern checks with file pinning. Drift detection identifies changes relative to a baseline, not the safety of that baseline. [PR #318](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/318). *Metadata 2026-12-09: 0 stars · created 2026-11-10 · last commit 2026-12-08.*
+
 - [AI Guard (eslint-plugin-ai-guard)](https://github.com/ai-guard-dev/eslint-plugin-ai-guard) - MIT ESLint plugin and coding-agent hooks for suspicious JS/TS changes, weakened tests and instruction-file patterns. AST checks are not interprocedural data-flow analysis; optional package verification discloses package names to npm. [PR #316](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/316). *Metadata 2026-12-09: 21 stars · created 2026-04-08 · last commit 2026-12-06.*
 
 - [DevLab MCP Scanner](https://github.com/devlab-group/mcp-scanner) - Apache-2.0 scanner for MCP source, dependencies, tool descriptions and remote endpoint configuration. Distinguish static checks from active network checks; a clean verdict applies only to supported languages, checks and inspected paths. Separate upstream from Cisco's MCP Scanner. [PR #313](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/313). *Metadata 2026-12-09: 44 stars · created 2026-09-26 · last commit 2026-11-30.*
