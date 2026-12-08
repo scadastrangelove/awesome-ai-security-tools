@@ -1450,6 +1450,30 @@
           "title": "Runtime Protection & Enforcement",
           "entries": [
             {
+              "name": "Vestige",
+              "repo": "samvallad33/vestige",
+              "status": [
+                "open_source"
+              ],
+              "license": "AGPL-3.0-only",
+              "flags": [
+                "copyleft"
+              ],
+              "desc": "Local Rust guard for coding-agent tool calls with audit records and cross-session memory.",
+              "note": "**Caveat:** Hooks only observe actions routed through them. Signatures can authenticate available records; they do not prove that the log captured every action or that an unmediated process was blocked.",
+              "metrics": {
+                "stars": 666,
+                "updated": "2026-12-08",
+                "snapshot": "2026-12-09"
+              },
+              "sources": [
+                {
+                  "label": "Cargo manifest",
+                  "url": "https://github.com/samvallad33/vestige/blob/b28e523d9bdb1cdb4d455d51f41a4239c41818a9/Cargo.toml"
+                }
+              ]
+            },
+            {
               "name": "OpenAPPA",
               "repo": "archestra-ai/OpenAPPA",
               "org": "Archestra",
