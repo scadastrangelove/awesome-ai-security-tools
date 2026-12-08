@@ -5493,7 +5493,7 @@
         },
         {
           "name": "57blocks Security Plugin",
-          "repo": "57blocks/security-plugin",
+          "repo": "57blocks/ai-security-audit",
           "org": "57blocks",
           "desc": "Coding-agent plugin for Claude Code, Codex and Cursor that adds secure-coding rules, diff checks and full-project audits running per-domain scanners, with adversarial re-checks of P0/P1 findings and P0–P3 reports for web, smart contracts, LLM apps and mobile.",
           "status": [
@@ -5508,11 +5508,11 @@
           "sources": [
             {
               "label": "Audit workflow",
-              "url": "https://github.com/57blocks/security-plugin/blob/40d6ad5227762c61f50cd56e969c3fedd5d37f48/src/skills/sec-audit/SKILL.md"
+              "url": "https://github.com/57blocks/ai-security-audit/blob/40d6ad5227762c61f50cd56e969c3fedd5d37f48/src/skills/sec-audit/SKILL.md"
             },
             {
               "label": "Benchmark results",
-              "url": "https://github.com/57blocks/security-plugin/blob/40d6ad5227762c61f50cd56e969c3fedd5d37f48/bench/results/README.md"
+              "url": "https://github.com/57blocks/ai-security-audit/blob/40d6ad5227762c61f50cd56e969c3fedd5d37f48/bench/results/README.md"
             }
           ],
           "metrics": {
