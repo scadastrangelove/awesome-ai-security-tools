@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [Spellwarden](https://github.com/spellwarden-ai/spellwarden) - Apache-2.0 static scanner for skills, agent configuration and MCP declarations, with SARIF and CI integrations. Local scanning does not execute reviewed tools; the optional probe makes network requests. A clean scan is not runtime enforcement. [PR #323](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/323). *Metadata 2026-12-09: 4 stars · created 2026-10-16 · last commit 2026-12-08.*
+
 - [taintd (agent-taint)](https://github.com/darkobas2/agent-taint) - MIT OR Apache-2.0 Rust tool for tracking sensitive agent sessions and gating outbound actions. Distinguish the default hook's command matching from opt-in strict-shell rules and OS-level sandboxing. Check coverage per host and agent. [PR #322](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/322). *Metadata 2026-12-09: 0 stars · created 2026-11-29 · last commit 2026-12-08.*
 
 - [llm-api-purity-check](https://github.com/yiios/llm-api-purity-check) - MIT CLI for comparing behavioral, streaming and accounting signals from LLM API relays. The evaluated endpoint receives the probes; a mismatch is a lead for investigation, not proof of model substitution. [PR #319](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/319). *Metadata 2026-12-09: 2 stars · created 2026-11-26 · last commit 2026-12-03.*
