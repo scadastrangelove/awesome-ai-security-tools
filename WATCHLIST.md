@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [Agent Cop](https://github.com/agent-cop/cop) - Apache-2.0 relay for auditing model calls through a proprietary hosted judge. Prompts, answers and tool traffic are forwarded to a second service and can be retained; audit-only operation does not block requests. [PR #326](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/326). *Metadata 2026-12-09: 0 stars · created 2026-11-30 · last commit 2026-12-06.*
+
 - [MCP Config Guard](https://github.com/CraftCamp1/mcp-config-guard) - MIT CLI, Action and editor extension for static checks on MCP configurations and agent rules. Its optional autofix edits files; review the diff rather than assuming remediation is safe in every workspace. [PR #325](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/325). *Metadata 2026-12-09: 0 stars · created 2026-12-05 · last commit 2026-12-06.*
 
 - [MCPGuard](https://github.com/dingrui19961202-web/mcpguard-vsx) - IDE scanner for MCP configuration and coding-agent rule files. Free local checks cover active files; some workspace reporting and modification features require a license key. The sibling [RulesGuard](https://github.com/dingrui19961202-web/rulesguard-vsx) checks instruction files. Neither extension mediates live tool calls. [PR #324](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/324). *Metadata 2026-12-09: 0 stars · created 2026-12-04 · last commit 2026-12-06.*
