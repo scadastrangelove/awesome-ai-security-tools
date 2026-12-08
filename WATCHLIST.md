@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [Soloknuckle](https://github.com/z99wE/soloknuckle) - ISC local hygiene checks for coding-agent changes, including secret scans and an optional shell guard. Ordinary CLI checks do not intercept shell commands; watch for use beyond the originating project. [PR #298](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/298). *Metadata 2026-12-09: 0 stars · created 2026-08-08 · last commit 2026-12-08.*
+
 - [dialectic-agent-kit](https://github.com/Tomsabay/dialectic-agent-kit) - MIT toolkit for checking quoted source lines, routing triage results and checking Git ancestry. A matching quotation verifies the citation, not the agent's security conclusion. [PR #297](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/297). *Metadata 2026-12-09: 1 stars · created 2026-11-28 · last commit 2026-11-29.*
 
 - [vibe-security-guard](https://github.com/Tomsabay/vibe-security-guard) - Static preflight checks for secrets and common configuration or code risks in AI-generated applications. The upstream LICENSE grants MIT-style permissions but omits the usual warranty disclaimer. Regex and AST findings do not establish runtime reachability. [PR #297](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/297). *Metadata 2026-12-09: 0 stars · created 2026-11-29 · last commit 2026-11-29.*
