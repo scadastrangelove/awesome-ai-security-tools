@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [ZTDS (ztds-mcp and ztds-audit)](https://github.com/moxno/ztds.ai) - Apache-2.0 reference MCP implementation and CLI for a draft data-sanitization protocol. The public baseline masks fixed PII and secret patterns; reverse masking can return plaintext to the caller. It is not a network-isolation layer, and commercial detection profiles are separate. [issue #287](https://github.com/scadastrangelove/awesome-ai-security-tools/issues/287). *Metadata 2026-12-09: 1 stars · created 2026-09-21 · last commit 2026-12-07.*
+
 - [Caelara Shield MCP](https://github.com/caelara-labs/shield-mcp) - MIT client for screening prompts, model output and URLs using Caelara's hosted API. Checks disclose the submitted content to the vendor; a hashed receipt is not independent validation. The [Open Edge Network MCP](https://github.com/caelara-labs/mcp) is a sibling client, not a second local engine. [PR #285](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/285). *Metadata 2026-12-09: 0 stars · created 2026-11-26 · last commit 2026-12-06.*
 
 - [agent-check](https://github.com/daviderez4/nodatachat-core) - Apache-2.0 retrospective audit of local Claude Code and Codex session histories for sensitive accesses and secret-like values in context. Counts-only output still requires reading sensitive transcripts and does not prevent the underlying operation. [PR #284](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/284). *Metadata 2026-12-09: 15 stars · created 2026-03-07 · last commit 2026-12-04.*
