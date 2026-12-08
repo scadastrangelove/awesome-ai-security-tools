@@ -4577,6 +4577,27 @@
             "updated": "2026-11-13",
             "snapshot": "2026-11-14"
           }
+        },
+        {
+          "name": "RiskVoid Security Agent Kit",
+          "repo": "RiskVoid/Security-Agent-Kit",
+          "desc": "Self-hosted AI security agent for authorised pentesting and code review that runs Kali tools behind a per-engagement network scope firewall, with tiered single-use human approvals, SHA-256-hashed evidence, an audit log outside the agent's containers and client reports (Apache-2.0).",
+          "license": "Apache-2.0",
+          "status": [
+            "open_source"
+          ],
+          "flags": [
+            "early_stage",
+            "authorized_testing_only",
+            "heavy_runtime",
+            "model_dependent"
+          ],
+          "note": "— **note:** young project, public since 2026-11-11, with limited independent adoption signal. Run it only against systems you are authorized to test. It deploys as a multi-container Docker Compose stack (OpenHands, LiteLLM, SearXNG, a Kali sandbox). Behaviour depends on the configured planner and worker models: a hosted planner receives task descriptions, redacted summaries and any file it chooses to open, while the worker can run on local hardware. Published benchmark results are single runs.",
+          "metrics": {
+            "stars": 5,
+            "updated": "2026-11-25",
+            "snapshot": "2026-11-30"
+          }
         }
       ]
     },
