@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [PII Shield](https://github.com/zidliu11-ops/zidliu11-ops.github.io/tree/main/pii-shield) - MIT browser utility for redacting and restoring identifiers when copying text to and from an LLM. Regexes and checksums miss contextual PII; the local restoration mapping remains sensitive. [PR #328](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/328). *Metadata 2026-12-09: 0 stars · created 2026-12-05 · last commit 2026-12-06.*
+
 - [Open Agentic Guard](https://github.com/xgbtxy/open-agentic-guard) - MIT verifier for agent-network metadata and untrusted text using deterministic Unicode and pattern checks. A passing verdict means no configured signal matched, not that an instruction is safe. [PR #327](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/327). *Metadata 2026-12-09: 0 stars · created 2026-12-05 · last commit 2026-12-06.*
 
 - [Agent Cop](https://github.com/agent-cop/cop) - Apache-2.0 relay for auditing model calls through a proprietary hosted judge. Prompts, answers and tool traffic are forwarded to a second service and can be retained; audit-only operation does not block requests. [PR #326](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/326). *Metadata 2026-12-09: 0 stars · created 2026-11-30 · last commit 2026-12-06.*
