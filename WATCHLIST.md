@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [Rollcage](https://github.com/frankTurtle/rollcage) - MIT Claude Code hooks and CI checks for secret access, repository changes and PR risk. Hooks cover a specific client; a local audit trail alone does not demonstrate completeness or resistance to changes by the same user. [PR #336](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/336). *Metadata 2026-12-09: 1 stars · created 2026-11-25 · last commit 2026-12-07.*
+
 - [agent-guardrails (Ethan-da-Tech-Wizard)](https://github.com/Ethan-da-Tech-Wizard/agent-guardrails) - MIT Python guard suite with a persistent stop latch, path-scoped writes and deterministic secret checks. Controls apply only on the mediated path and do not isolate other processes running as the same user. [PR #335](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/335). *Metadata 2026-12-09: 0 stars · created 2026-11-21 · last commit 2026-12-07.*
 
 - [ashr](https://github.com/Ethan-da-Tech-Wizard/ashr) - MIT OR Apache-2.0 supervisor for approving agent actions from a phone. The approval device, pairing and auto-allow rules are part of the trust boundary; actions outside the supervisor are not covered. [PR #335](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/335). *Metadata 2026-12-09: 0 stars · created 2026-11-18 · last commit 2026-12-05.*
