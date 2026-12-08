@@ -9,7 +9,7 @@
 
 **Type legend:** 🟢 public source / open-source · 🔬 research (paper / benchmark / dataset / framework) · 🟠 commercial with open components · ⚠️ restrictive, non-commercial, or unclear/no license — check before use.
 
-GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-11-30. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
+GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-09. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
 
 ---
 
@@ -701,6 +701,8 @@ Tools for attacking and defending LLM applications themselves.
 - **[Giskard](https://github.com/Giskard-AI/giskard-oss)** 🟢 — Open-source evaluation, testing, and red-teaming framework for LLM agents, including agent vulnerability scanning and RAG evaluation workflows. *(Giskard AI)* *(★ 5,892 · updated 2026-10-09)*
   - **Related:** [Moonshot](https://github.com/aiverify-foundation/moonshot) · [promptfoo](https://github.com/promptfoo/promptfoo)
 - **[LangKit](https://github.com/whylabs/langkit)** 🟢 — LLM monitoring toolkit extracting safety/security signals such as jailbreak similarity, prompt-injection similarity, hallucination checks, PII patterns, toxicity, and refusal metrics. *(WhyLabs)* *(★ 999 · updated 2024-11-22)*
+- **[newmean-pii](https://github.com/newmean-ai/pii)** 🟢 — Detects and masks spans of personal information on-device or in the browser, with SDKs for redacting text before model calls. **Caveat:** Model assets are downloaded before local inference. Coverage varies by language and entity type, and reversible mappings must be protected; masking does not guarantee anonymity. *(★ 209 · updated 2026-11-26)*
+  - **Sources:** [SDK and model license](https://github.com/newmean-ai/pii/blob/6e0d1376dbced7f1173eadd1cda3cbdeb5468a46/README.md)
 - **[LLM Guard](https://github.com/protectai/llm-guard)** 🟢 — Suite of input/output scanners (PII, prompt injection, etc.). *(Protect AI)* — **note:** archived by the maintainer; retained as a historical reference for local input/output guardrails. *(★ 3,218 · updated 2026-07-08)*
   - **Related:** [Rebuff](https://github.com/protectai/rebuff) · [Pytector prompt-injection classifier integration](https://github.com/MaxMLang/pytector)
 - **[Rebuff](https://github.com/protectai/rebuff)** 🟢 — Archived prompt-injection detector (heuristics + LLM + vector DB + canary tokens). *(Protect AI)* — **note:** archived by the maintainer; retained as a historical prompt-injection defense reference. *(★ 1,529 · updated 2024-01-25)*

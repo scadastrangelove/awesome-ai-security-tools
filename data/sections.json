@@ -7563,6 +7563,30 @@
               }
             },
             {
+              "name": "newmean-pii",
+              "repo": "newmean-ai/pii",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "flags": [
+                "model_dependent"
+              ],
+              "desc": "Detects and masks spans of personal information on-device or in the browser, with SDKs for redacting text before model calls.",
+              "note": "**Caveat:** Model assets are downloaded before local inference. Coverage varies by language and entity type, and reversible mappings must be protected; masking does not guarantee anonymity.",
+              "metrics": {
+                "stars": 209,
+                "updated": "2026-11-26",
+                "snapshot": "2026-12-09"
+              },
+              "sources": [
+                {
+                  "label": "SDK and model license",
+                  "url": "https://github.com/newmean-ai/pii/blob/6e0d1376dbced7f1173eadd1cda3cbdeb5468a46/README.md"
+                }
+              ]
+            },
+            {
               "name": "LLM Guard",
               "repo": "protectai/llm-guard",
               "org": "Protect AI",
