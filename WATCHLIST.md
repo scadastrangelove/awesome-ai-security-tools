@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [taintd (agent-taint)](https://github.com/darkobas2/agent-taint) - MIT OR Apache-2.0 Rust tool for tracking sensitive agent sessions and gating outbound actions. Distinguish the default hook's command matching from opt-in strict-shell rules and OS-level sandboxing. Check coverage per host and agent. [PR #322](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/322). *Metadata 2026-12-09: 0 stars · created 2026-11-29 · last commit 2026-12-08.*
+
 - [llm-api-purity-check](https://github.com/yiios/llm-api-purity-check) - MIT CLI for comparing behavioral, streaming and accounting signals from LLM API relays. The evaluated endpoint receives the probes; a mismatch is a lead for investigation, not proof of model substitution. [PR #319](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/319). *Metadata 2026-12-09: 2 stars · created 2026-11-26 · last commit 2026-12-03.*
 
 - [Goalie](https://github.com/juw12/goalie) - MIT Python scanner for agent skills and MCP configuration, combining Unicode and pattern checks with file pinning. Drift detection identifies changes relative to a baseline, not the safety of that baseline. [PR #318](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/318). *Metadata 2026-12-09: 0 stars · created 2026-11-10 · last commit 2026-12-08.*
