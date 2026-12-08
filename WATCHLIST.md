@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [AI Guard (eslint-plugin-ai-guard)](https://github.com/ai-guard-dev/eslint-plugin-ai-guard) - MIT ESLint plugin and coding-agent hooks for suspicious JS/TS changes, weakened tests and instruction-file patterns. AST checks are not interprocedural data-flow analysis; optional package verification discloses package names to npm. [PR #316](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/316). *Metadata 2026-12-09: 21 stars · created 2026-04-08 · last commit 2026-12-06.*
+
 - [DevLab MCP Scanner](https://github.com/devlab-group/mcp-scanner) - Apache-2.0 scanner for MCP source, dependencies, tool descriptions and remote endpoint configuration. Distinguish static checks from active network checks; a clean verdict applies only to supported languages, checks and inspected paths. Separate upstream from Cisco's MCP Scanner. [PR #313](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/313). *Metadata 2026-12-09: 44 stars · created 2026-09-26 · last commit 2026-11-30.*
 
 - [Passlet](https://github.com/ParetoSecurity/passlet) - MIT GitHub credential broker for coding agents; a macOS approver authorizes a time-limited, scoped grant using Touch ID. Approval limits the token issued, not every subsequent action possible with it. Watch for independent deployment experience. [PR #312](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/312). *Metadata 2026-12-09: 23 stars · created 2026-10-30 · last commit 2026-12-07.*
