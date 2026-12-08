@@ -803,6 +803,8 @@ Tools for attacking and defending LLM applications themselves.
 
 Honeypots and deception that use LLMs to simulate convincing systems.
 
+- **[Krawl](https://github.com/BlessedRebuS/Krawl)** 🟢 — Web honeypot that optionally generates decoy pages from incoming request paths using a configured language model. **Caveat:** LLM generation is off by default; ordinary crawler traps do not use AI. A hosted provider receives the request context selected for page generation. *(★ 857 · updated 2026-12-05)*
+  - **Sources:** [Default configuration](https://github.com/BlessedRebuS/Krawl/blob/13e01efe86062afda63e06cab4d30725ffb8110a/config.yaml)
 - **[Beelzebub](https://github.com/beelzebub-labs/beelzebub)** 🟢⚠️ — Low-code honeypot using LLMs to simulate SSH/HTTP/MCP services (Go). — **note:** GPL-3.0 licensed. *(★ 2,194 · updated 2026-10-01)*
 - **[DECEIVE](https://github.com/Cisco-Talos/DECEIVE)** 🟢🔬 — Proof-of-concept LLM-powered SSH honeypot that evaluates sessions as benign, suspicious, or malicious. *(Cisco Talos / originally Splunk SURGe)* *(★ 296 · updated 2026-05-13)*
 - **[TRAP](https://github.com/parameterlab/trap)** 🟢🔬 — Research code for Targeted Random Adversarial Prompt honeypots that identify black-box LLM usage through model-specific prompt suffixes (ACL 2024 Findings). *(★ 15 · updated 2024-11-20)*

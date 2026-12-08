@@ -8815,6 +8815,27 @@
       "intro": "Honeypots and deception that use LLMs to simulate convincing systems.",
       "entries": [
         {
+          "name": "Krawl",
+          "repo": "BlessedRebuS/Krawl",
+          "status": [
+            "open_source"
+          ],
+          "license": "MIT",
+          "desc": "Web honeypot that optionally generates decoy pages from incoming request paths using a configured language model.",
+          "note": "**Caveat:** LLM generation is off by default; ordinary crawler traps do not use AI. A hosted provider receives the request context selected for page generation.",
+          "metrics": {
+            "stars": 857,
+            "updated": "2026-12-05",
+            "snapshot": "2026-12-09"
+          },
+          "sources": [
+            {
+              "label": "Default configuration",
+              "url": "https://github.com/BlessedRebuS/Krawl/blob/13e01efe86062afda63e06cab4d30725ffb8110a/config.yaml"
+            }
+          ]
+        },
+        {
           "name": "Beelzebub",
           "repo": "beelzebub-labs/beelzebub",
           "desc": "Low-code honeypot using LLMs to simulate SSH/HTTP/MCP services (Go).",
