@@ -34,6 +34,10 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [IdentaBar](https://github.com/idevsec/identaBar) - Apache-2.0 browser and editor inspector for hidden text, agent manifests and identity metadata. DOM and workspace heuristics flag signals rather than proving prompt injection or containing an agent. [PR #307](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/307). *Metadata 2026-12-09: 2 stars · created 2026-06-27 · last commit 2026-12-01.*
+
+- [Creduent](https://github.com/idevsec/creduent) - Apache-2.0 identity protocol and reference implementation for verifying signed agent records. Verification depends on trusted discovery and public keys; a valid signature does not establish that the agent is safe. [PR #307](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/307). *Metadata 2026-12-09: 8 stars · created 2026-05-29 · last commit 2026-12-08.*
+
 - [leaktap](https://github.com/vssinghh/leaktap) - MIT Rust scanner and scrubber for coding-agent logs and MCP configuration, with an optional session wrapper. A user-space proxy sees only traffic it receives; retrospective inspection is not network-wide DLP. [PR #305](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/305). *Metadata 2026-12-09: 5 stars · created 2026-11-15 · last commit 2026-12-04.*
 
 - [Agrus Scanner](https://github.com/NYBaywatch/AgrusScanner) - MIT inventory tool for discovering AI services on networks the operator administers. The Windows desktop app is distinct from the headless MCP server. Visibility and fingerprinting depend on reachability and authentication; deployment exposes infrastructure metadata. [PR #304](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/304). *Metadata 2026-12-09: 42 stars · created 2026-02-10 · last commit 2026-12-08.*
