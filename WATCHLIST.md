@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [Passlet](https://github.com/ParetoSecurity/passlet) - MIT GitHub credential broker for coding agents; a macOS approver authorizes a time-limited, scoped grant using Touch ID. Approval limits the token issued, not every subsequent action possible with it. Watch for independent deployment experience. [PR #312](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/312). *Metadata 2026-12-09: 23 stars · created 2026-10-30 · last commit 2026-12-07.*
+
 - [Firebreak](https://github.com/basartuncay/firebreak) - MIT stdio MCP proxy that tracks values introduced by tool output and can block or seek approval for a later call using them. Value matching is not semantic information-flow tracking; the published scenario results are maintainer evaluations. [PR #311](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/311). *Metadata 2026-12-09: 1 stars · created 2026-11-09 · last commit 2026-12-08.*
 
 - [Sandprobe (Summation)](https://github.com/summationai/sandprobe) - MIT probe for examining the boundary visible from within an agent sandbox. Some egress checks contact a hosted canary unless disabled or configured locally. This is a separate project from ControlPlane's Sandbox Probe. [PR #309](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/309). *Metadata 2026-12-09: 2 stars · created 2026-11-21 · last commit 2026-12-02.*
