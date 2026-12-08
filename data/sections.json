@@ -7,6 +7,31 @@
       "intro": "AI/LLM tools that triage, deduplicate, prioritize, or validate the output of scanners and finding sources.",
       "entries": [
         {
+          "name": "Vulnerability Analysis Blueprint",
+          "repo": "NVIDIA-AI-Blueprints/vulnerability-analysis",
+          "org": "NVIDIA",
+          "status": [
+            "open_source"
+          ],
+          "license": "Apache-2.0",
+          "flags": [
+            "model_dependent"
+          ],
+          "desc": "Assesses whether a known CVE or GHSA affects a specific container image and produces a VEX assessment with evidence for analyst review.",
+          "note": "**Caveat:** Hosted models receive selected analysis context; model licenses are separate from the blueprint. The small reference evaluation does not justify automatically suppressing findings.",
+          "sources": [
+            {
+              "label": "3.0 workflow and evaluation",
+              "url": "https://github.com/NVIDIA-AI-Blueprints/vulnerability-analysis/releases/tag/3.0.0"
+            }
+          ],
+          "metrics": {
+            "stars": 259,
+            "updated": "2026-09-09",
+            "snapshot": "2026-11-30"
+          }
+        },
+        {
           "name": "Metis",
           "repo": "arm/metis",
           "org": "Arm",
@@ -1020,6 +1045,31 @@
               }
             },
             {
+              "name": "Project Quarry",
+              "repo": "cisco-ai-defense/project-quarry",
+              "org": "Cisco AI Defense",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "flags": [
+                "early_stage"
+              ],
+              "desc": "Compiles detection rules over agent messages, tool calls and results, and identifies the events that matched a sequence.",
+              "note": "**Caveat:** The rule language is in alpha; trace matches are evidence for investigation, not enforcement. Model-backed checks are optional.",
+              "sources": [
+                {
+                  "label": "ATR rule export",
+                  "url": "https://agentthreatrule.org/en/changelog"
+                }
+              ],
+              "metrics": {
+                "stars": 112,
+                "updated": "2026-11-26",
+                "snapshot": "2026-11-30"
+              }
+            },
+            {
               "name": "Agent Governance Toolkit",
               "repo": "microsoft/agent-governance-toolkit",
               "org": "Microsoft",
@@ -1519,6 +1569,32 @@
                 "stars": 2104,
                 "updated": "2026-09-30",
                 "snapshot": "2026-10-13"
+              }
+            },
+            {
+              "name": "GitHub Agentic Workflows",
+              "repo": "github/gh-aw",
+              "org": "GitHub",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "desc": "Runs an agent with read-only repository permissions by default and delegates permitted writes to separate GitHub Actions jobs through declared safe outputs.",
+              "note": "**Caveat:** An allowed write can still publish sensitive text; a safe output is not human approval. Review job permissions, allowed outputs and the configured model provider.",
+              "sources": [
+                {
+                  "label": "General availability",
+                  "url": "https://github.blog/changelog/2026-10-28-github-agentic-workflows-generally-available/"
+                },
+                {
+                  "label": "Security model",
+                  "url": "https://github.github.com/gh-aw/introduction/ai-transparency/"
+                }
+              ],
+              "metrics": {
+                "stars": 5740,
+                "updated": "2026-11-30",
+                "snapshot": "2026-11-30"
               }
             },
             {
@@ -4789,6 +4865,31 @@
           "title": "Defensive Trained-Model Detectors",
           "entries": [
             {
+              "name": "Rspamd neural module",
+              "repo": "rspamd/rspamd",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "desc": "Learns spam and legitimate-mail patterns from combinations of a mail gateway's existing filter signals rather than classifying message text alone.",
+              "note": "**Caveat:** Requires Redis and representative local training examples. This entry covers the neural module, not the entire mail filter.",
+              "sources": [
+                {
+                  "label": "Neural module",
+                  "url": "https://docs.rspamd.com/modules/neural/"
+                },
+                {
+                  "label": "License",
+                  "url": "https://github.com/rspamd/rspamd/blob/master/LICENSE.md"
+                }
+              ],
+              "metrics": {
+                "stars": 2582,
+                "updated": "2026-11-27",
+                "snapshot": "2026-11-30"
+              }
+            },
+            {
               "name": "open-appsec",
               "repo": "openappsec/openappsec",
               "status": [
@@ -4872,6 +4973,37 @@
       "anchor": "ai-powered-sast--secure-code-review",
       "intro": "Static analysis and secure code review enhanced with LLMs.",
       "entries": [
+        {
+          "name": "OWASP AGHAST",
+          "repo": "owasp-aghast/aghast",
+          "org": "OWASP",
+          "status": [
+            "open_source"
+          ],
+          "license": "AGPL-3.0",
+          "flags": [
+            "copyleft",
+            "early_stage",
+            "model_dependent"
+          ],
+          "desc": "Combines static search with LLM review to check project-specific security requirements in source code and report findings as JSON or SARIF.",
+          "note": "**Caveat:** Beta configuration and output formats may change. Hosted model providers receive selected code; findings depend on the model and the project's rules.",
+          "sources": [
+            {
+              "label": "Release 0.10.4",
+              "url": "https://github.com/owasp-aghast/aghast/releases/tag/v0.10.4"
+            },
+            {
+              "label": "OWASP project",
+              "url": "https://aghast.owasp.org/"
+            }
+          ],
+          "metrics": {
+            "stars": 98,
+            "updated": "2026-11-25",
+            "snapshot": "2026-11-30"
+          }
+        },
         {
           "name": "Symfony Security Auditor",
           "repo": "vinceAmstoutz/symfony-security-auditor",
@@ -5498,6 +5630,35 @@
       "anchor": "ai-powered-threat-modeling",
       "intro": "Architecture-level threat model generation and design-phase risk analysis driven by LLM reasoning.",
       "entries": [
+        {
+          "name": "AWS Threat Designer",
+          "repo": "awslabs/threat-designer",
+          "org": "AWS Labs",
+          "status": [
+            "open_source"
+          ],
+          "license": "Apache-2.0",
+          "flags": [
+            "model_dependent"
+          ],
+          "desc": "Compares architecture revisions and updates the affected assets, data flows, trust boundaries and threats in an existing threat model.",
+          "note": "**Caveat:** The CLI is not offline inference: architecture details are sent to the configured Bedrock or OpenAI provider. The TUI case study describes an adapted deployment.",
+          "sources": [
+            {
+              "label": "Versioning threat models",
+              "url": "https://github.com/awslabs/threat-designer/blob/main/quick-start-guide/versioning-threat-models.md"
+            },
+            {
+              "label": "TUI case study",
+              "url": "https://aws.amazon.com/blogs/architecture/how-tui-scales-threat-modeling-for-100-teams-with-amazon-bedrock/"
+            }
+          ],
+          "metrics": {
+            "stars": 299,
+            "updated": "2026-11-06",
+            "snapshot": "2026-11-30"
+          }
+        },
         {
           "name": "ThreatForest",
           "repo": "aws-samples/sample-agentic-attack-tree-generator",
@@ -6133,6 +6294,32 @@
           }
         },
         {
+          "name": "MITRE ATLAS Data",
+          "repo": "mitre-atlas/atlas-data",
+          "org": "MITRE",
+          "status": [
+            "open_source"
+          ],
+          "license": "Apache-2.0",
+          "desc": "Distributes versioned AI threat techniques, mitigations and case studies as machine-readable YAML with validation tooling and STIX export.",
+          "note": "**Caveat:** A reference knowledge base, not a detection feed: case studies include controlled demonstrations as well as observed incidents.",
+          "sources": [
+            {
+              "label": "November 2026 release",
+              "url": "https://github.com/mitre-atlas/atlas-data/releases/tag/v2026.11"
+            },
+            {
+              "label": "License",
+              "url": "https://github.com/mitre-atlas/atlas-data/blob/main/LICENSE"
+            }
+          ],
+          "metrics": {
+            "stars": 211,
+            "updated": "2026-11-27",
+            "snapshot": "2026-11-30"
+          }
+        },
+        {
           "name": "CTIBench",
           "repo": "maveryn/cti-bench",
           "desc": "NeurIPS 2024 Spotlight benchmark with 4,610 examples across CTI knowledge, CWE root-cause mapping, CVSS prediction, ATT&CK technique extraction, and threat-actor attribution.",
@@ -6194,6 +6381,23 @@
             "updated": "2026-09-30",
             "snapshot": "2026-10-13"
           }
+        },
+        {
+          "kind": "hf_model",
+          "name": "Cribl Decision 2 4B",
+          "model": "cribl-ai/cribl-decision-2-4B",
+          "org": "Cribl",
+          "status": [
+            "open_source"
+          ],
+          "license": "Apache-2.0",
+          "flags": [
+            "model_dependent"
+          ],
+          "desc": "Scores predefined choices for short English telemetry records, such as assigning an alert to a severity level.",
+          "access": "open weights",
+          "artifacts": "Safetensors; custom Transformers code",
+          "note": "**Caveat:** Does not explain its choice. The model-card example enables `trust_remote_code=True`; review the loader and pin its revision before use. A score alone is not grounds to close an alert."
         },
         {
           "name": "soctalk",
@@ -6431,6 +6635,27 @@
             "stars": 739,
             "updated": "2026-09-10",
             "snapshot": "2026-10-13"
+          }
+        },
+        {
+          "name": "DecompilerServer",
+          "repo": "pardeike/DecompilerServer",
+          "status": [
+            "open_source"
+          ],
+          "license": "MIT",
+          "desc": "Exposes ILSpy through MCP so an analyst can compare types, symbols and method bodies across versions of a managed .NET assembly.",
+          "note": "**Caveat:** Handles managed assemblies, not arbitrary native DLLs. Decompiled code is visible to the connected MCP client and its configured model provider.",
+          "sources": [
+            {
+              "label": "Version 1.5.0",
+              "url": "https://github.com/pardeike/DecompilerServer/releases/tag/v1.5.0"
+            }
+          ],
+          "metrics": {
+            "stars": 133,
+            "updated": "2026-11-22",
+            "snapshot": "2026-11-30"
           }
         },
         {
@@ -7848,6 +8073,35 @@
               }
             },
             {
+              "name": "OpenAI Privacy Filter",
+              "repo": "openai/privacy-filter",
+              "org": "OpenAI",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "flags": [
+                "model_dependent"
+              ],
+              "desc": "Labels spans of identifying information in text for local redaction of logs and documents before indexing or sharing.",
+              "note": "**Caveat:** Code and weights are Apache-2.0. Missed identifiers and contextual clues can still identify people; redaction does not guarantee anonymity.",
+              "sources": [
+                {
+                  "label": "Model card and weights",
+                  "url": "https://huggingface.co/openai/privacy-filter"
+                },
+                {
+                  "label": "Independent PII evaluation",
+                  "url": "https://aclanthology.org/2026.emnlp-industry.204/"
+                }
+              ],
+              "metrics": {
+                "stars": 2823,
+                "updated": "2026-04-22",
+                "snapshot": "2026-11-30"
+              }
+            },
+            {
               "name": "Kiji Privacy Proxy",
               "repo": "Dataiku/kiji-proxy",
               "org": "Dataiku 575 Lab",
@@ -8761,6 +9015,34 @@
             "stars": 20542,
             "updated": "2026-07-16",
             "snapshot": "2026-10-13"
+          }
+        },
+        {
+          "name": "AutoDFBench",
+          "repo": "akila-UCD/AutoDFBench",
+          "status": [
+            "open_source"
+          ],
+          "license": "Apache-2.0",
+          "flags": [
+            "research"
+          ],
+          "desc": "Compares the digital evidence recovered by forensic tools or AI-generated scripts against reference results, including missed artifacts and false positives.",
+          "note": "**Caveat:** Some forensic images must be obtained separately under their own terms. The SQLite evaluation added after v1.1.1 is not part of that release.",
+          "sources": [
+            {
+              "label": "Research paper",
+              "url": "https://markscanlon.co/publications/AutoDFBenchDigitalForensicCodeTesting.pdf"
+            },
+            {
+              "label": "SQLite evaluation update",
+              "url": "https://github.com/akila-UCD/AutoDFBench/commit/edb8bc9d8bb8cae2bc161042ebd8ce21ca7bdf7a"
+            }
+          ],
+          "metrics": {
+            "stars": 9,
+            "updated": "2026-10-13",
+            "snapshot": "2026-11-30"
           }
         },
         {
