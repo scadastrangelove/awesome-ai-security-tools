@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [ROGUE-AI Bench](https://github.com/jackson-cmd/rogue-ai-bench) - MIT research benchmark pairing simulations of reported agent incidents with control cases and scoring harm from environment state. A successful simulation is not an independent reproduction of the original incident; watch for external evaluations. [PR #296](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/296). *Metadata 2026-12-09: 0 stars · created 2026-11-28 · last commit 2026-12-06.*
+
 - [Arcezia Python SDK](https://github.com/Praveendante/arcezia-python) - MIT client and offline record verifier for a proprietary hosted service that allows, holds or refuses agent tool calls. The service requires credentials; checking a signed record locally does not reproduce the authorization decision. [PR #294](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/294). *Metadata 2026-12-09: 1 stars · created 2026-07-26 · last commit 2026-10-07.*
 
 - [Casama egress proxy](https://github.com/casama-ai/casama/tree/main/infra/egress-proxy) - AGPL-3.0 outbound proxy that resolves destinations and rejects private or reserved addresses on proxied routes. The broader Casama service includes closed components; the documented E2B and Daytona paths do not use this proxy. [PR #292](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/292). *Metadata 2026-12-09: 7 stars · created 2026-11-25 · last commit 2026-12-08.*
