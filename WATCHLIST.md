@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [agent-scrub](https://github.com/rm-rf-enjoyer163/agent-scrub) - MIT Rust tool for detecting and optionally redacting secrets left in agent transcripts and MCP configuration. Applying edits is opt-in; backups may retain the original secrets. Redaction does not revoke a credential or undo a disclosure. [PR #329](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/329). *Metadata 2026-12-09: 0 stars · created 2026-12-06 · last commit 2026-12-06.*
+
 - [PII Shield](https://github.com/zidliu11-ops/zidliu11-ops.github.io/tree/main/pii-shield) - MIT browser utility for redacting and restoring identifiers when copying text to and from an LLM. Regexes and checksums miss contextual PII; the local restoration mapping remains sensitive. [PR #328](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/328). *Metadata 2026-12-09: 0 stars · created 2026-12-05 · last commit 2026-12-06.*
 
 - [Open Agentic Guard](https://github.com/xgbtxy/open-agentic-guard) - MIT verifier for agent-network metadata and untrusted text using deterministic Unicode and pattern checks. A passing verdict means no configured signal matched, not that an instruction is safe. [PR #327](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/327). *Metadata 2026-12-09: 0 stars · created 2026-12-05 · last commit 2026-12-06.*
