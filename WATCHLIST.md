@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [Caelara Shield MCP](https://github.com/caelara-labs/shield-mcp) - MIT client for screening prompts, model output and URLs using Caelara's hosted API. Checks disclose the submitted content to the vendor; a hashed receipt is not independent validation. The [Open Edge Network MCP](https://github.com/caelara-labs/mcp) is a sibling client, not a second local engine. [PR #285](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/285). *Metadata 2026-12-09: 0 stars · created 2026-11-26 · last commit 2026-12-06.*
+
 - [agent-check](https://github.com/daviderez4/nodatachat-core) - Apache-2.0 retrospective audit of local Claude Code and Codex session histories for sensitive accesses and secret-like values in context. Counts-only output still requires reading sensitive transcripts and does not prevent the underlying operation. [PR #284](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/284). *Metadata 2026-12-09: 15 stars · created 2026-03-07 · last commit 2026-12-04.*
 
 - [GrindFree Agent Security](https://github.com/ronin93/grindfree-agent-security) - MIT MCP client for hosted pre-tool-call and data-leak checks. The provider receives submitted content and meters calls; the published client does not reproduce the detection engine offline. Watch for evidence beyond the vendor's own use. [PR #283](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/283). *Metadata 2026-12-09: 0 stars · created 2026-11-09 · last commit 2026-12-07.*
