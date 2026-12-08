@@ -6422,7 +6422,7 @@
           "name": "Vigil SOC",
           "repo": "Vigil-SOC/vigil",
           "org": "Vigil SOC",
-          "desc": "Open-source AI SOC with readable Python agents, Markdown playbooks, and MCP integrations for triage, investigation, hunting, response, reporting, and forensics.",
+          "desc": "Self-hosted SOC assistant that triages findings with MCP integrations and can apply an identity-specific deny policy through agentgateway.",
           "status": [
             "open_source"
           ],
@@ -6433,10 +6433,21 @@
             }
           ],
           "metrics": {
-            "stars": 365,
-            "updated": "2026-10-12",
-            "snapshot": "2026-10-13"
-          }
+            "stars": 561,
+            "updated": "2026-12-08",
+            "snapshot": "2026-12-09"
+          },
+          "license": "Apache-2.0",
+          "flags": [
+            "model_dependent"
+          ],
+          "note": "**Caveat:** Response depends on the configured approval and autonomy policy; the documented deny integration targets agentgateway with verified JWT identity, not arbitrary gateways. Hosted models receive selected investigation context.",
+          "sources": [
+            {
+              "label": "Agentgateway integration",
+              "url": "https://github.com/Vigil-SOC/vigil/blob/c1866f684db53fa1ef828d1e1d8e9e8aee30cf02/core/integrations/agentgateway/tool.py"
+            }
+          ]
         },
         {
           "name": "agentic-soc-platform",
