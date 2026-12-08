@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [Sandprobe (Summation)](https://github.com/summationai/sandprobe) - MIT probe for examining the boundary visible from within an agent sandbox. Some egress checks contact a hosted canary unless disabled or configured locally. This is a separate project from ControlPlane's Sandbox Probe. [PR #309](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/309). *Metadata 2026-12-09: 2 stars · created 2026-11-21 · last commit 2026-12-02.*
+
 - [Trustabl Probe](https://github.com/trustabl/agent-network-access-probe) - Apache-2.0 network behavior profiler that executes a selected tool in a sandbox. The Docker backend separates dependency preparation from its network-isolated observation stage; observations describe that run, not every behavior the tool can exhibit. Revisit after independent comparisons. [PR #308](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/308). *Metadata 2026-12-09: 70 stars · created 2026-09-10 · last commit 2026-12-06.*
 
 - [IdentaBar](https://github.com/idevsec/identaBar) - Apache-2.0 browser and editor inspector for hidden text, agent manifests and identity metadata. DOM and workspace heuristics flag signals rather than proving prompt injection or containing an agent. [PR #307](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/307). *Metadata 2026-12-09: 2 stars · created 2026-06-27 · last commit 2026-12-01.*
