@@ -553,6 +553,7 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 - [Agent Role Contracts](https://github.com/suirindo/agent-role-contracts) - MIT offline checker for declared agent roles, task scopes, review separation and handoffs. Watch as a young project with limited independent adoption. Checks declaration consistency only: a passing result does not authenticate identity, grant execution authority or enforce runtime permissions; those remain the integrator's responsibility. *Metadata 2026-11-01: 4 stars · created 2026-09-30 · last commit 2026-11-01.*
 
 - [agent-leash](https://github.com/tonydzi/agent-leash) - MIT reference repository defining the LEASH-8 delegated-agent control scorecard, approval-design checklist and plan-versus-authorize pattern. Watch as a reference resource pending broader independent adoption, not an installable enforcement tool or an established industry standard. Its examples document the maintainer's own operating patterns. *Metadata 2026-11-05: 5 stars · created 2026-07-04 · last commit 2026-10-11.*
+- [ProdSeal](https://github.com/0xheycat/prodseal) - MIT zero-dependency Node.js CLI (`npx prodseal scan .`), deterministic 5-pillar readiness scorer, headless CDP DOM probe, and portable `SKILL.md` package with 66 static preflight rules (pre-bucket secret redaction, gate-bypass detection, SARIF 2.1.0 output). Watch as a newly launched repository pending broader independent adoption. *Metadata 2026-12-09: created 2026-12-08; last commit 2026-12-09.*
 
 ## Unavailable at Last Check
 
