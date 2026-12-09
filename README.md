@@ -83,6 +83,8 @@ Securing the AI agents themselves — auditing coding agents (Claude Code, Codex
 
 ### Scanners & Auditors
 
+- **[OLEG x402 Audit Tools](https://x402.fored.id/)** 🟢 — Remote Streamable HTTP MCP server (`https://x402.fored.id/mcp`, 173 tools) and 90 pay-per-call x402 Base USDC security auditors (13+ FiatDock services) covering MCP server manifests, AI tool-schema poisoning, prompt injection, A2A agent cards, `llms.txt`, and instant web TLS/headers audits at [fored.id/audit](https://fored.id/audit).
+
 - **[Geiger](https://github.com/Atomburstofficial/geiger)** 🟢 — Local CLI that inventories AI-agent installations, MCP configurations, hooks, and extensions, and reports credential-shaped values and configuration drift. **Caveat:** configuration inventory, not runtime monitoring or enforcement; exposure labels are heuristics, and coverage depends on known locations and readable files. Detector errors can leave gaps even when the strict-mode exit code is clean; explicit report options write local files. *(★ 163 · updated 2026-09-21)*
   - **Sources:** [Reviewed scan engine](https://github.com/Atomburstofficial/geiger/blob/f8b8edbdbd18c3714022a2f5f84707f78a03006f/src/engine.js)
 - **[Guardana](https://github.com/guardana/guardana)** 🟢 — Verifies AI artifacts, live-system checks, and recorded agent traces, including evidence of unapproved side effects, outside the request path. **Caveat:** beta; trace checks depend on complete, trustworthy evidence and do not enforce tool calls. Built-in artifact checks are local, while active probes contact configured targets and optional collectors receive reports. Not a general SAST scanner or compliance certification. *(★ 272 · updated 2026-10-13)*
