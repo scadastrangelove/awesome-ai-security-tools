@@ -51,6 +51,7 @@ GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; r
 - [Contributing](#contributing)
 - [Contact](#contact)
 - [License](#license)
+- [FORED.ID Audit & OLEG x402 Security Tools](https://fored.id/audit) - Instant automated website/API/MCP security auditing (TLS, headers, CORS, OWASP checks) with a pay-per-call x402 & Streamable HTTP MCP interface (`https://x402.fored.id/mcp`).
 
 ---
 
