@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [nib (bug-bounty plugin)](https://github.com/getnib/nib/tree/main/plugins/bug-bounty) - MIT single-file Rust CLI agent harness (`getnib/nib`) paired with an 11-skill bash-first bug-bounty and vulnerability verification plugin covering scope pinning, attack-surface mapping, swarm triage, adversarial refutation, git design-history checks, caller-impact tracing, and mandatory failing-PoC plus honest-control validation gates. Watch as a new project prior to broad independent adoption; verification rigor depends on the underlying model executing local test harnesses inside sandboxes. *Metadata 2026-12-09: 0 stars · last commit 2026-12-09.*
+
 - [Cactus](https://github.com/f-lucini/Cactus) - Apache-2.0 container runner for coding agents using short-lived AWS credentials narrowed by session policy, with optional approval and audit controls. A container is not a VM boundary. Optional model-assisted review sends session context to the configured provider. [PR #347](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/347). *Metadata 2026-12-09: 0 stars · created 2026-11-28 · last commit 2026-12-08.*
 
 - [Scanify MCP](https://github.com/techkar1m/scanify-mcp) - MIT MCP client that submits URLs to Scanify for a hosted assessment before navigation or payment. Submitted URLs can contain sensitive data; allow/review/block decisions cannot be reproduced offline from the public client. [PR #343](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/343). *Metadata 2026-12-09: 0 stars · created 2026-11-28 · last commit 2026-11-29.*
