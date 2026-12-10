@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [AI Code Security Gate](https://github.com/mohedwa1234-rgb/ai-code-security-gate) - MIT pre-merge security gate for AI-generated code: scans files and pull requests for leaked secrets and injections, returns PASS/WARN/FAIL verdicts, and exposes 41 security tools and 5 pipelines plus a live MCP firewall over a remote MCP server. Hosted scans are metered; the core scanner is open source. *Metadata 2026-12-10: 0 stars · created 2026-12-03 · last commit 2026-12-10.*
+
 - [Cactus](https://github.com/f-lucini/Cactus) - Apache-2.0 container runner for coding agents using short-lived AWS credentials narrowed by session policy, with optional approval and audit controls. A container is not a VM boundary. Optional model-assisted review sends session context to the configured provider. [PR #347](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/347). *Metadata 2026-12-09: 0 stars · created 2026-11-28 · last commit 2026-12-08.*
 
 - [Scanify MCP](https://github.com/techkar1m/scanify-mcp) - MIT MCP client that submits URLs to Scanify for a hosted assessment before navigation or payment. Submitted URLs can contain sensitive data; allow/review/block decisions cannot be reproduced offline from the public client. [PR #343](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/343). *Metadata 2026-12-09: 0 stars · created 2026-11-28 · last commit 2026-11-29.*
