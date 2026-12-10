@@ -1450,6 +1450,34 @@
           "title": "Runtime Protection & Enforcement",
           "entries": [
             {
+              "name": "Voidwall",
+              "repo": "adaqus/voidwall",
+              "desc": "Self-hosted Rust proxy and HTTP API that blocks prompt injection, personal data and secrets in LLM requests and responses with rules and local ONNX classifiers, decoding base64, hex, percent-encoding, and HTML entities before the prompt-injection check.",
+              "license": "Apache-2.0",
+              "status": [
+                "open_source"
+              ],
+              "flags": [
+                "early_stage"
+              ],
+              "note": "— **note:** alpha, blocks only, with no redact or warn mode, and fails closed by default. Model guards read message bodies only, and responses get only percent and HTML entity decoding.",
+              "related": [
+                {
+                  "label": "LLM Guard",
+                  "url": "https://github.com/protectai/llm-guard"
+                },
+                {
+                  "label": "Kiji Privacy Proxy",
+                  "url": "https://github.com/Dataiku/kiji-proxy"
+                }
+              ],
+              "metrics": {
+                "stars": 4,
+                "updated": "2026-12-09",
+                "snapshot": "2026-12-10"
+              }
+            },
+            {
               "name": "Vestige",
               "repo": "samvallad33/vestige",
               "status": [
