@@ -554,6 +554,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 - [agent-leash](https://github.com/tonydzi/agent-leash) - MIT reference repository defining the LEASH-8 delegated-agent control scorecard, approval-design checklist and plan-versus-authorize pattern. Watch as a reference resource pending broader independent adoption, not an installable enforcement tool or an established industry standard. Its examples document the maintainer's own operating patterns. *Metadata 2026-11-05: 5 stars · created 2026-07-04 · last commit 2026-10-11.*
 
+- [Agent Safety Arena](https://github.com/finogeeks/agent-safety-arena) - Public Windows AI-agent safety evaluations comparing built-in Agent sandboxes with FinShield across privacy, desktop interaction, system and data scenarios, with recorded execution conditions, results and selected videos. Watch as a publisher-run evaluation resource: the maintaining team also develops FinShield, and the results apply to each recorded version and configuration rather than an independent product certification. The repository has no declared root license as checked on 2026-12-10; public access alone does not establish redistribution rights for its code or recordings. [Evaluation website](https://safety.finaios.ai/).
+
 ## Unavailable at Last Check
 
 - [claude-security-audit](https://github.com/TobiasVeiga00/claude-security-audit) — previously tracked Claude Code security-review skill bundle. The public repository URL still returned 404 on 2026-10-22, and no replacement upstream was confirmed. This does not establish whether it was deleted, renamed, or made private; recheck availability and license before reconsidering.
