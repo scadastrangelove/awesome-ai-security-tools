@@ -964,6 +964,24 @@
                 "updated": "2026-11-14",
                 "snapshot": "2026-11-14"
               }
+            },
+            {
+              "name": "Dexmond MCP Server",
+              "repo": "Dexmond-Technologies/dexmond-sdk",
+              "status": [
+                "commercial_open"
+              ],
+              "license": "MIT",
+              "flags": [
+                "early_stage"
+              ],
+              "desc": "Zero-dependency Node.js MCP server (`@dexmond/mcp-server`) exposing 34 annotated tools including MCP tool-poisoning audit (`dexmond_mcp_audit`), 62-detector DLP/PII redaction, OWASP LLM01 prompt guard, 17-CWE static review, PostgreSQL/Supabase RLS auditing, and static malware/APK inspection.",
+              "metrics": {
+                "stars": 0,
+                "updated": "2026-12-10",
+                "snapshot": "2026-12-10"
+              },
+              "note": "— **note:** open-source MIT stdio MCP wrapper and SDKs backed by EU-hosted Dexmond commercial APIs (free starter credits; `dexmond_discover_modules` requires no key); young project with limited independent adoption signal."
             }
           ]
         },
