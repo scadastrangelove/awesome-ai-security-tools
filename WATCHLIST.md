@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [stop-authority](https://github.com/mylessaulibio/stop-authority) - MIT Python package with a post-stop audit that lists actions seen on connected sources (for example a mailbox opened read-only) after a recorded stop time, a fail-closed `guard()` with a named stop owner, and a blast radius scan of an MCP tool list. Beta: it detects and records, does not guarantee that an agent stops, and a clean report means nothing was seen on the connected sources. On PyPI since 2026-12-07 with no independent adoption signal yet. *Metadata 2026-12-09: 0 stars · created 2026-12-05 · last commit 2026-12-09.*
+
 - [Cactus](https://github.com/f-lucini/Cactus) - Apache-2.0 container runner for coding agents using short-lived AWS credentials narrowed by session policy, with optional approval and audit controls. A container is not a VM boundary. Optional model-assisted review sends session context to the configured provider. [PR #347](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/347). *Metadata 2026-12-09: 0 stars · created 2026-11-28 · last commit 2026-12-08.*
 
 - [Scanify MCP](https://github.com/techkar1m/scanify-mcp) - MIT MCP client that submits URLs to Scanify for a hosted assessment before navigation or payment. Submitted URLs can contain sensitive data; allow/review/block decisions cannot be reproduced offline from the public client. [PR #343](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/343). *Metadata 2026-12-09: 0 stars · created 2026-11-28 · last commit 2026-11-29.*
