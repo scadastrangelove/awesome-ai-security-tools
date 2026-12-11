@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [contract-gate](https://github.com/Lyrapower/contract-gate) - MIT single-file Python checker that replays a recorded agent tool-call trace against per-tool contracts: input and output schemas, confirmation before irreversible side effects, idempotency keys on retries, inputs declared read-only, and verification of each written artifact before it is overwritten. It checks traces after the fact, not live calls, and compares paths as strings, so it does not prove filesystem identity or the truth of a verifier's verdict. *Metadata 2026-12-11: 0 stars · created 2026-12-08 · last commit 2026-12-11.*
+
 - [Cactus](https://github.com/f-lucini/Cactus) - Apache-2.0 container runner for coding agents using short-lived AWS credentials narrowed by session policy, with optional approval and audit controls. A container is not a VM boundary. Optional model-assisted review sends session context to the configured provider. [PR #347](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/347). *Metadata 2026-12-09: 0 stars · created 2026-11-28 · last commit 2026-12-08.*
 
 - [Scanify MCP](https://github.com/techkar1m/scanify-mcp) - MIT MCP client that submits URLs to Scanify for a hosted assessment before navigation or payment. Submitted URLs can contain sensitive data; allow/review/block decisions cannot be reproduced offline from the public client. [PR #343](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/343). *Metadata 2026-12-09: 0 stars · created 2026-11-28 · last commit 2026-11-29.*
