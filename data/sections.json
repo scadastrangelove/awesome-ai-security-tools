@@ -964,6 +964,25 @@
                 "updated": "2026-11-14",
                 "snapshot": "2026-11-14"
               }
+            },
+            {
+              "name": "AgentShield MCP",
+              "repo": "233333hi/agentshield-mcp",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "flags": [
+                "early_stage"
+              ],
+              "desc": "Pure-stdlib Python MCP server and CLI for local prompt-injection scanning, tool-poisoning detection, and reversible PII redaction without external model calls.",
+              "note": "**Caveat:** deterministic rule and pattern engine rather than an ML classifier; catches known injection, credential, and tool-shadowing signatures locally without outbound network calls.",
+              "sources": [
+                {
+                  "label": "Repository",
+                  "url": "https://github.com/233333hi/agentshield-mcp"
+                }
+              ]
             }
           ]
         },
@@ -3282,6 +3301,25 @@
                 "updated": "2026-11-09",
                 "snapshot": "2026-11-14"
               }
+            },
+            {
+              "name": "AgentOps Guard",
+              "repo": "233333hi/agentops-guard",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "flags": [
+                "early_stage"
+              ],
+              "desc": "Zero-dependency local JSON-RPC 2.0 MCP tool-call policy proxy enforcing path-jail rules, shell-command blocks, and runaway loop caps.",
+              "note": "**Caveat:** wraps stdio MCP tool calls via deterministic allowlist/denylist rules; does not provide OS kernel sandboxing on its own.",
+              "sources": [
+                {
+                  "label": "Repository",
+                  "url": "https://github.com/233333hi/agentops-guard"
+                }
+              ]
             }
           ]
         }
