@@ -683,6 +683,24 @@
               }
             },
             {
+              "name": "mcprism",
+              "repo": "HUA503/mcprism",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "flags": [
+                "early_stage"
+              ],
+              "desc": "A Go CLI that audits MCP client configs, supported server source, tool and prompt metadata, and public Registry entries; local config/source scans run offline, live inspection is opt-in, and JSON/SARIF/HTML reports support CI gates.",
+              "note": "— **note:** actively maintained but early-stage, with limited independent adoption; static checks are heuristic and coverage varies by language and framework.",
+              "metrics": {
+                "stars": 4,
+                "updated": "2026-12-11",
+                "snapshot": "2026-12-11"
+              }
+            },
+            {
               "name": "MCP Observatory",
               "repo": "KryptosAI/mcp-observatory",
               "org": "KryptosAI",

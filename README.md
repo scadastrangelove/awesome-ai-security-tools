@@ -9,7 +9,7 @@
 
 **Type legend:** 🟢 public source / open-source · 🔬 research (paper / benchmark / dataset / framework) · 🟠 commercial with open components · ⚠️ restrictive, non-commercial, or unclear/no license — check before use.
 
-GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-09. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
+GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-11. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
 
 ---
 
@@ -117,6 +117,7 @@ Securing the AI agents themselves — auditing coding agents (Claude Code, Codex
   - **Related:** [Cisco AI Defense – skill-scanner](https://github.com/cisco-ai-defense/skill-scanner) · [Snyk Agent Scan](https://github.com/snyk/agent-scan) · [aguara](https://github.com/garagon/aguara)
 - **[mcp-guardian](https://github.com/alexandriashai/mcp-guardian)** 🟢 — JS/TS library and CLI for detecting prompt injection in MCP tool descriptions and pinning tool definitions. *(★ 6 · updated 2026-07-29)*
   - **Related:** [Cisco AI Defense – mcp-scanner](https://github.com/cisco-ai-defense/mcp-scanner) · [Snyk Agent Scan](https://github.com/snyk/agent-scan)
+- **[mcprism](https://github.com/HUA503/mcprism)** 🟢 — A Go CLI that audits MCP client configs, supported server source, tool and prompt metadata, and public Registry entries; local config/source scans run offline, live inspection is opt-in, and JSON/SARIF/HTML reports support CI gates. — **note:** actively maintained but early-stage, with limited independent adoption; static checks are heuristic and coverage varies by language and framework. *(★ 4 · updated 2026-12-11)*
 - **[MCP Observatory](https://github.com/KryptosAI/mcp-observatory)** 🟢🟠 — CI-native MCP-server testing tool for schema drift, safe attack simulation, record/replay verification, health scoring, and SARIF evidence before agents depend on a server. *(KryptosAI)* — **note:** the local evidence engine is open source; hosted telemetry intelligence, fleet workflows, and commercial ranking remain outside the package. *(★ 142 · updated 2026-10-01)*
   - **Related:** [Cisco AI Defense – mcp-scanner](https://github.com/cisco-ai-defense/mcp-scanner) · [skilltotal](https://github.com/pezhik/skilltotal)
 - **[agentic-radar](https://github.com/splx-ai/agentic-radar)** 🟠 — CLI security scanner for agentic workflows (LangGraph, CrewAI, n8n, etc.) — maps tools/data flows and flags risks. *(SplxAI)* *(★ 1,059 · updated 2025-11-27)*
