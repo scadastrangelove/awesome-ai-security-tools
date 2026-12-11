@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [Agent Trap](https://github.com/Bishu00102/agent-trap) - MIT public test page for AI browser agents. A fake airline page hides five prompt-injection traps (secret-key exfiltration, fake login, unrequested booking, links hidden in an HTML comment and in JSON-LD); the server records which of those actions the visiting agent performed and reports an A-F grade. Measures one fixed page, so a clean result is not a general safety claim; leaderboard agent names are self-reported and unverified. Typed form values and pasted answers are not stored. *Metadata 2026-12-11: 0 stars · created 2026-12-11 · last commit 2026-12-11.*
+
 - [Cactus](https://github.com/f-lucini/Cactus) - Apache-2.0 container runner for coding agents using short-lived AWS credentials narrowed by session policy, with optional approval and audit controls. A container is not a VM boundary. Optional model-assisted review sends session context to the configured provider. [PR #347](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/347). *Metadata 2026-12-09: 0 stars · created 2026-11-28 · last commit 2026-12-08.*
 
 - [Scanify MCP](https://github.com/techkar1m/scanify-mcp) - MIT MCP client that submits URLs to Scanify for a hosted assessment before navigation or payment. Submitted URLs can contain sensitive data; allow/review/block decisions cannot be reproduced offline from the public client. [PR #343](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/343). *Metadata 2026-12-09: 0 stars · created 2026-11-28 · last commit 2026-11-29.*
