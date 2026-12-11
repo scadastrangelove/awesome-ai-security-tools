@@ -524,6 +524,8 @@ Static analysis and secure code review enhanced with LLMs.
   - **Sources:** [Telemetry defaults](https://github.com/alibaba/open-code-review/blob/0e9060da66af36a96a15516e76a001953095318b/internal/telemetry/config.go)
 
 ---
+- **[AuditRadar MCP](https://github.com/compserver66/auditradar-mcp)** 🟢 — Zero-dependency Python MCP server for Cursor, Claude Desktop, and Windsurf that scans live websites (TLS, CSP/HSTS, JS secret leaks, Supabase/Firebase exposure, DNS SPF/DMARC), audits public GitHub/GitLab repos for SAST/secrets/vibe-code bugs, and queries live CISA KEV + FIRST EPSS + FSTEC BDU exploited vulnerabilities. **Caveat:** MCP server is MIT open-source; scans call the hosted AuditRadar API (free express tier requires no API key; uploaded snapshots are deleted immediately after scanning).
+  - **Sources:** [AuditRadar MCP docs](https://auditradar.io/mcp) · [Glama listing](https://glama.ai/mcp/servers/compserver66/auditradar-mcp)
 
 ## AI-Powered Threat Modeling
 
