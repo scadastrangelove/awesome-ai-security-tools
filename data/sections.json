@@ -3282,6 +3282,26 @@
                 "updated": "2026-11-09",
                 "snapshot": "2026-11-14"
               }
+            },
+            {
+              "name": "NoFly",
+              "repo": "nofly-org/agent",
+              "org": "NoFly",
+              "desc": "Local-first firewall for AI coding agents that checks a repository's MCP configs, skills, slash commands, hooks, and rules files before an agent loads them, and screens tool calls, tool results, and prompts through the hooks of Claude Code, Cursor, Codex, and 16 more agents.",
+              "license": "Apache-2.0",
+              "status": [
+                "open_source"
+              ],
+              "flags": [
+                "early_stage",
+                "commercial_features"
+              ],
+              "note": "**Caveat:** young project with limited independent adoption signal. Hooks are cooperative, not OS isolation, and cover only the calls and results each agent routes through them; the guard fails open by default, and `NOFLY_GUARD_STRICT=1` makes it fail closed. Local checks need no account and send no telemetry, apart from an osv.dev lookup of pinned MCP package names and versions that `--offline` disables. Org policy, AI fixes, and deep scans use the optional NoFly backend, which receives same-shape stand-ins instead of secret values.",
+              "metrics": {
+                "stars": 6,
+                "updated": "2026-12-11",
+                "snapshot": "2026-12-11"
+              }
             }
           ]
         }
