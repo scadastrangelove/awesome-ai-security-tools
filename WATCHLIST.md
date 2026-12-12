@@ -554,6 +554,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 - [agent-leash](https://github.com/tonydzi/agent-leash) - MIT reference repository defining the LEASH-8 delegated-agent control scorecard, approval-design checklist and plan-versus-authorize pattern. Watch as a reference resource pending broader independent adoption, not an installable enforcement tool or an established industry standard. Its examples document the maintainer's own operating patterns. *Metadata 2026-11-05: 5 stars · created 2026-07-04 · last commit 2026-10-11.*
 
+- [AgentShield Local AI Config Scanner](https://github.com/Aa8601213213/offline-pro-tools) - Pure client-side HTML/JS browser utility ([live tool](https://aa8601213213.github.io/offline-pro-tools/agentshield-scanner.html)) for offline static auditing of MCP configs, AI agent instruction files, prompt-injection patterns, and hardcoded secrets without uploading data. Watch pending clear root license file and independent adoption. *Metadata 2026-12-12: 0 stars · pure client-side browser scanner.*
+
 ## Unavailable at Last Check
 
 - [claude-security-audit](https://github.com/TobiasVeiga00/claude-security-audit) — previously tracked Claude Code security-review skill bundle. The public repository URL still returned 404 on 2026-10-22, and no replacement upstream was confirmed. This does not establish whether it was deleted, renamed, or made private; recheck availability and license before reconsidering.
