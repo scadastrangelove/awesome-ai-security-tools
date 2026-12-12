@@ -3282,6 +3282,24 @@
                 "updated": "2026-11-09",
                 "snapshot": "2026-11-14"
               }
+            },
+            {
+              "name": "money-agent-guard-mcp",
+              "repo": "mheci/money-agent-guard-mcp",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "flags": [
+                "early_stage"
+              ],
+              "desc": "Zero-dependency stdio MCP server and Cloudflare Workers API for prompt-injection/jailbreak/unicode-smuggling scanning, SSRF and DNS-rebinding URL guarding, and vault-safe secret redaction.",
+              "sources": [
+                {
+                  "label": "Live Cloudflare Worker",
+                  "url": "https://money-agent-guard-api.cf-fc2.workers.dev"
+                }
+              ]
             }
           ]
         }
