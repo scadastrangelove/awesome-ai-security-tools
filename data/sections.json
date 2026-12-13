@@ -964,6 +964,18 @@
                 "updated": "2026-11-14",
                 "snapshot": "2026-11-14"
               }
+            },
+            {
+              "name": "MCP Guard",
+              "repo": "rxlee123/mcp-guard-mcp-server",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "flags": [
+                "early_stage"
+              ],
+              "desc": "Offline MCP security checks for agent hosts: lints tool manifests and mcp.json for risky shell, filesystem and network capabilities plus prompt-injection text, flags breaking schema drift, scans for leaked credentials and evaluates a least-privilege policy before deployment."
             }
           ]
         },
