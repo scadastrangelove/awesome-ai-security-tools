@@ -3282,6 +3282,28 @@
                 "updated": "2026-11-09",
                 "snapshot": "2026-11-14"
               }
+            },
+            {
+              "name": "WithHuman",
+              "repo": "BobWithHuman/withhuman-core",
+              "org": "BobWithHuman",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "flags": [
+                "early_stage",
+                "heavy_runtime",
+                "model_dependent",
+                "requires_api_key"
+              ],
+              "desc": "Fail-closed Rust runtime guard for coding-agent tool calls that traces each call to turn intent or prior tool output to block indirect prompt injection.",
+              "note": "**Caveat:** early-stage (`0.1.0`) stack requiring Docker Compose, PostgreSQL, and Redis; starts in `shadow` mode until `WITHHUMAN_MODE=enforce` is set. Hooks only observe routed actions and do not replace an OS sandbox. Causal judging depends on an external model (Jev or JevStyle) with `JEV_API_KEY`; egress masking is partial/best-effort (recognized patterns and length limits apply, and JevStyle truncates cause/call text to 3,000/600 chars).",
+              "metrics": {
+                "stars": 15,
+                "updated": "2026-12-09",
+                "snapshot": "2026-12-13"
+              }
             }
           ]
         }
