@@ -9,7 +9,7 @@
 
 **Type legend:** 🟢 public source / open-source · 🔬 research (paper / benchmark / dataset / framework) · 🟠 commercial with open components · ⚠️ restrictive, non-commercial, or unclear/no license — check before use.
 
-GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-09. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
+GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-14. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
 
 ---
 
@@ -176,6 +176,8 @@ Securing the AI agents themselves — auditing coding agents (Claude Code, Codex
 
 ### Runtime Protection & Enforcement
 
+- **[cordon](https://github.com/ProjectMorrow/cordon)** 🟢 — Policy layer for coding agents that enforces file, network and secret limits outside the agent, with host-approval prompts for unlisted destinations and an exit record for commits and pushes. *(ProjectMorrow)* **Caveat:** early prototype. macOS and Linux only; nothing has been run inside the boundary on Windows, and refused file operations on macOS do not always reach the block log. Enforcement relies on Anthropic Sandbox Runtime underneath. A safety net against mistakes, not a defense against a deliberately malicious program. *(★ 2 · updated 2026-12-14)*
+  - **Sources:** [Research notes](https://github.com/ProjectMorrow/cordon/blob/main/docs/RESEARCH.md)
 - **[Vestige](https://github.com/samvallad33/vestige)** 🟢⚠️ — Local Rust guard for coding-agent tool calls with audit records and cross-session memory. **Caveat:** Hooks only observe actions routed through them. Signatures can authenticate available records; they do not prove that the log captured every action or that an unmediated process was blocked. *(★ 666 · updated 2026-12-08)*
   - **Sources:** [Cargo manifest](https://github.com/samvallad33/vestige/blob/b28e523d9bdb1cdb4d455d51f41a4239c41818a9/Cargo.toml)
 - **[OpenAPPA](https://github.com/archestra-ai/OpenAPPA)** 🟢 — Rust information-flow policy engine and agent-tool runtime that tracks trajectory labels and effects and binds approvals to actions using recorded events. *(Archestra)* **Caveat:** preview/RFC with evolving interfaces. Policy evaluation is deterministic for fixed policy and recorded evidence, not for whole-agent behavior; protection requires correct tool contracts, trusted labels, and complete mediation. Configured annotation authorities may use LLMs, and project-run benchmarks do not establish universal prompt-injection or exfiltration prevention. *(★ 1,556 · updated 2026-10-13)*

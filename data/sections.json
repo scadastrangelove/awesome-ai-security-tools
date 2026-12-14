@@ -1450,6 +1450,31 @@
           "title": "Runtime Protection & Enforcement",
           "entries": [
             {
+              "name": "cordon",
+              "repo": "ProjectMorrow/cordon",
+              "org": "ProjectMorrow",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "flags": [
+                "early_stage"
+              ],
+              "desc": "Policy layer for coding agents that enforces file, network and secret limits outside the agent, with host-approval prompts for unlisted destinations and an exit record for commits and pushes.",
+              "note": "**Caveat:** early prototype. macOS and Linux only; nothing has been run inside the boundary on Windows, and refused file operations on macOS do not always reach the block log. Enforcement relies on Anthropic Sandbox Runtime underneath. A safety net against mistakes, not a defense against a deliberately malicious program.",
+              "metrics": {
+                "stars": 2,
+                "updated": "2026-12-14",
+                "snapshot": "2026-12-14"
+              },
+              "sources": [
+                {
+                  "label": "Research notes",
+                  "url": "https://github.com/ProjectMorrow/cordon/blob/main/docs/RESEARCH.md"
+                }
+              ]
+            },
+            {
               "name": "Vestige",
               "repo": "samvallad33/vestige",
               "status": [
