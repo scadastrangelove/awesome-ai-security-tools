@@ -3282,6 +3282,31 @@
                 "updated": "2026-11-09",
                 "snapshot": "2026-11-14"
               }
+            },
+            {
+              "name": "AgentSight",
+              "repo": "eunomia-bpf/agentsight",
+              "org": "eunomia-bpf",
+              "license": "MIT",
+              "status": [
+                "open_source"
+              ],
+              "flags": [
+                "research"
+              ],
+              "desc": "eBPF-based system-level observability and runtime tracing for AI agents that intercepts TLS LLM traffic and kernel/process/MCP events to correlate agent intent with OS actions without modifying agent code.",
+              "note": "**Caveat:** Requires Linux with eBPF privileges (`CAP_BPF`/`CAP_SYS_ADMIN` or root); focuses on runtime observability and correlation rather than kernel-enforced sandboxing.",
+              "related": [
+                {
+                  "label": "AgentSight paper (PACMI 2025)",
+                  "url": "https://arxiv.org/abs/2508.02736"
+                }
+              ],
+              "metrics": {
+                "stars": 829,
+                "updated": "2026-11-30",
+                "snapshot": "2026-12-14"
+              }
             }
           ]
         }
