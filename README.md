@@ -306,7 +306,6 @@ Securing the AI agents themselves — auditing coding agents (Claude Code, Codex
   - **Sources:** [Defaults, privacy and fail-open](https://github.com/gendigitalinc/sage/blob/263e023e88b7089f88a70a476846385594aa4370/docs/user-guide.md) · [Detection rule license](https://github.com/gendigitalinc/sage/blob/263e023e88b7089f88a70a476846385594aa4370/threats/LICENSE)
 - **[AgentTaint](https://github.com/Marouane2005/AgentTaint)** 🟢 — Stdio proxy for MCP that traces where each tool call's sensitive arguments (recipient, URL, path, command) came from and returns ALLOW, CONFIRM or BLOCK from a Cedar policy. **Caveat:** research release; benchmarks are synthetic or model-free replays, and it proxies stdio MCP servers only.
 
-
 ---
 
 ## AI/ML Supply Chain & Model Security
