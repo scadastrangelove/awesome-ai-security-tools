@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [hushout](https://github.com/Nivethan1/hushout) - MIT Claude Code plugin that redacts recognised secrets (values from local `.env` files and the environment, plus common key formats) from successful tool output, blocks prompts that contain a secret or attach a secret file with `@`, and asks before redaction markers are written back to files. Local-only, no network code, zero runtime dependencies. Hook-based: failed tool calls are not rewritten (Claude Code only allows added context there), unknown formats pass, and Claude Code's own telemetry and local history keep the originals. *Metadata 2026-12-14: 0 stars · created 2026-12-07 · last commit 2026-12-10.*
+
 - [Cactus](https://github.com/f-lucini/Cactus) - Apache-2.0 container runner for coding agents using short-lived AWS credentials narrowed by session policy, with optional approval and audit controls. A container is not a VM boundary. Optional model-assisted review sends session context to the configured provider. [PR #347](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/347). *Metadata 2026-12-09: 0 stars · created 2026-11-28 · last commit 2026-12-08.*
 
 - [Scanify MCP](https://github.com/techkar1m/scanify-mcp) - MIT MCP client that submits URLs to Scanify for a hosted assessment before navigation or payment. Submitted URLs can contain sensitive data; allow/review/block decisions cannot be reproduced offline from the public client. [PR #343](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/343). *Metadata 2026-12-09: 0 stars · created 2026-11-28 · last commit 2026-11-29.*
