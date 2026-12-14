@@ -3282,7 +3282,33 @@
                 "updated": "2026-11-09",
                 "snapshot": "2026-11-14"
               }
+            },
+            {
+              "name": "AgentTaint",
+              "repo": "Marouane2005/AgentTaint",
+              "license": "Apache-2.0",
+              "desc": "Stdio proxy for MCP that traces where each tool call's sensitive arguments (recipient, URL, path, command) came from and returns ALLOW, CONFIRM or BLOCK from a Cedar policy.",
+              "status": [
+                "open_source"
+              ],
+              "flags": [
+                "early_stage"
+              ],
+              "note": "**Caveat:** research release; benchmarks are synthetic or model-free replays, and it proxies stdio MCP servers only."
             }
+
+
+
+
+
+
+
+
+
+
+
+
+
           ]
         }
       ]
