@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [agent-undo](https://github.com/ridloabelian/agent-undo) - MIT transactional firewall, MCP proxy (stdio and Streamable HTTP), and rollback/grace-window layer in TypeScript on Node.js 22+ with YAML/JSON policies, spend/mutation caps, unified dry-run diffs, pre-execution snapshot rollbacks, a local Web Inspector, and a SHA-256 hash-chained SQLite audit log. Watch as an early zero-star project without independent adoption; enforcement applies only to calls routed through the proxy or SDK wrapper on the host, while sibling processes running outside it or under the same OS user remain outside its boundary. *Metadata 2026-12-15: 0 stars · created 2026-11-21 · last commit 2026-12-15.*
+
 - [Cactus](https://github.com/f-lucini/Cactus) - Apache-2.0 container runner for coding agents using short-lived AWS credentials narrowed by session policy, with optional approval and audit controls. A container is not a VM boundary. Optional model-assisted review sends session context to the configured provider. [PR #347](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/347). *Metadata 2026-12-09: 0 stars · created 2026-11-28 · last commit 2026-12-08.*
 
 - [Scanify MCP](https://github.com/techkar1m/scanify-mcp) - MIT MCP client that submits URLs to Scanify for a hosted assessment before navigation or payment. Submitted URLs can contain sensitive data; allow/review/block decisions cannot be reproduced offline from the public client. [PR #343](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/343). *Metadata 2026-12-09: 0 stars · created 2026-11-28 · last commit 2026-11-29.*
