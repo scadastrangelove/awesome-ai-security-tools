@@ -9,7 +9,7 @@
 
 **Type legend:** 🟢 public source / open-source · 🔬 research (paper / benchmark / dataset / framework) · 🟠 commercial with open components · ⚠️ restrictive, non-commercial, or unclear/no license — check before use.
 
-GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-09. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
+GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-15. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
 
 ---
 
@@ -409,6 +409,7 @@ Autonomous and semi-autonomous AI agents for penetration testing, exploitation, 
 - **[RedAmon](https://github.com/samugit83/redamon)** 🟢⚠️ — Self-hosted AI pentest framework combining reconnaissance, a Neo4j attack-surface graph, Kali-based tooling, configurable human approvals, and agent-assisted remediation pull requests, with MCP client and server interfaces. — **note:** authorized testing only, on a dedicated isolated host. The heavy Docker stack includes seccomp-unconfined components and services with Docker-socket access; approval gates are configurable, not an unavoidable boundary. Cloud LLMs receive target context; local inference avoids that provider transfer but does not disable external reconnaissance or other configured services. Bundled tools retain separate licenses, including copyleft and WPScan restrictions. *(★ 3,034 · updated 2026-10-08)*
 - **[Xalgorix](https://github.com/xalgorix/xalgorix)** 🟢🟠 — Go autonomous web/API pentesting framework with model-assisted exploration, a separate finding re-test stage and out-of-band checks. **Caveat:** Use isolated, authorized targets. Re-tests and model judgments are not independent proof that every finding is exploitable. Target context reaches configured model providers unless a local backend is used. The dashboard assumes a trusted single operator, not hostile multi-tenancy; provider URLs are trusted configuration. Hosted Cloud is a separate commercial service. *(★ 1,349 · updated 2026-11-13)*
   - **Sources:** [Finding verification](https://github.com/xalgorix/xalgorix/blob/5fed1aa1f74fb189815bd04b695e3912e7fffc74/internal/agent/verifier.go) · [Security assumptions](https://github.com/xalgorix/xalgorix/blob/5fed1aa1f74fb189815bd04b695e3912e7fffc74/SECURITY.md)
+- **[Ocellus](https://github.com/ccobcode/ocellus)** 🟢⚠️ — Self-hosted platform where multi-role LLM agents run black-box tests and source-code audits on a shared persistent blackboard, check each hypothesis against live evidence, re-review findings from a clean context, and pivot across network planes with captured credentials. **Caveat:** AGPL-3.0 and a first release (v1.0.0, 2026-12-15); use only against organizations you are authorized to test. Needs Docker, PostgreSQL and your own Anthropic or OpenAI-compatible API key, runs are token-heavy, and configured LLM providers receive target context. Built with heavy use of AI coding tools. *(★ 1 · updated 2026-12-15)*
 
 ---
 

@@ -4577,6 +4577,29 @@
             "updated": "2026-11-13",
             "snapshot": "2026-11-14"
           }
+        },
+        {
+          "name": "Ocellus",
+          "repo": "ccobcode/ocellus",
+          "desc": "Self-hosted platform where multi-role LLM agents run black-box tests and source-code audits on a shared persistent blackboard, check each hypothesis against live evidence, re-review findings from a clean context, and pivot across network planes with captured credentials.",
+          "status": [
+            "open_source"
+          ],
+          "license": "AGPL-3.0",
+          "flags": [
+            "copyleft",
+            "early_stage",
+            "heavy_runtime",
+            "requires_api_key",
+            "model_dependent",
+            "authorized_testing_only"
+          ],
+          "note": "**Caveat:** AGPL-3.0 and a first release (v1.0.0, 2026-12-15); use only against organizations you are authorized to test. Needs Docker, PostgreSQL and your own Anthropic or OpenAI-compatible API key, runs are token-heavy, and configured LLM providers receive target context. Built with heavy use of AI coding tools.",
+          "metrics": {
+            "stars": 1,
+            "updated": "2026-12-15",
+            "snapshot": "2026-12-15"
+          }
         }
       ]
     },
