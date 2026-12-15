@@ -758,6 +758,23 @@
               }
             },
             {
+              "name": "glance-scanner",
+              "repo": "glance-labs/glance-scanner",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "flags": [
+                "early_stage"
+              ],
+              "desc": "Local scanner for the skills, MCP configs and instruction files coding agents load; flags hidden instructions.",
+              "metrics": {
+                "stars": 2,
+                "updated": "2026-12-14",
+                "snapshot": "2026-12-15"
+              }
+            },
+            {
               "name": "Sunglasses",
               "repo": "sunglasses-dev/sunglasses",
               "desc": "Local input/content scanner for AI agents that checks prompts, files, media metadata, skills, and tool descriptions against pattern and mechanism-based prompt-injection, exfiltration, command-injection, and agent-threat rules.",
