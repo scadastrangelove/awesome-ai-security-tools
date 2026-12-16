@@ -10540,6 +10540,18 @@
             "updated": "2026-11-12",
             "snapshot": "2026-11-14"
           }
+        },
+        {
+          "kind": "awesome_list",
+          "name": "Awesome Agent Reliability",
+          "repo": "swarmproof/awesome-agent-reliability",
+          "license": "CC0-1.0",
+          "desc": "Curated map of AI agent reliability and security engineering covering failure taxonomies, prompt-injection defenses, execution sandboxes, eval harnesses, incident databases, and open standards (OWASP Agentic/MCP, OTel GenAI).",
+          "metrics": {
+            "stars": 2,
+            "updated": "2026-12-14",
+            "snapshot": "2026-12-16"
+          }
         }
       ]
     }

@@ -9,7 +9,7 @@
 
 **Type legend:** 🟢 public source / open-source · 🔬 research (paper / benchmark / dataset / framework) · 🟠 commercial with open components · ⚠️ restrictive, non-commercial, or unclear/no license — check before use.
 
-GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-09. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
+GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-16. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
 
 ---
 
@@ -955,6 +955,7 @@ AI tooling for cloud/IaC security, digital forensics, OSINT, and phishing detect
 - **[awesome-threat-modelling](https://github.com/hysnsec/awesome-threat-modelling)** — General-purpose threat modeling list — methodologies and non-AI tools (Threat Dragon, pytm, Threagile); dormant since 2023 but a solid reference. *(★ 1,828 · updated 2023-07-15)*
 - **[Awesome-LLMs-for-Vulnerability-Detection](https://github.com/huhusmang/Awesome-LLMs-for-Vulnerability-Detection)** — Focused, continuously updated index of LLM-based software-vulnerability detection research across function, repository, agentic, and smart-contract analysis, including datasets, benchmarks, and surveys. *(★ 1,485 · updated 2026-10-13)*
 - **[Awesome Reverse Engineer Anything](https://github.com/AIshihzong/awesome-reverse-engineer-anything)** — English/Chinese index of AI-assisted reverse-engineering cases, tools and writeups, distinguishing explicit REA usage from adjacent or unverified examples. Unofficial companion, not an endorsement by the REA project. *(★ 721 · updated 2026-11-12)*
+- **[Awesome Agent Reliability](https://github.com/swarmproof/awesome-agent-reliability)** — Curated map of AI agent reliability and security engineering covering failure taxonomies, prompt-injection defenses, execution sandboxes, eval harnesses, incident databases, and open standards (OWASP Agentic/MCP, OTel GenAI). *(★ 2 · updated 2026-12-14)*
 
 ---
 
