@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [OpenViking Cockpit](https://github.com/sovergarden-dev/openviking-cockpit) - MIT-licensed Rust/Tauri V2 operations cockpit and Python stdlib provider behavioral safety auditor (Taxonomy V3.1) for OpenViking, running 3-tier probes for TLS/no-redirect Bearer-token isolation, ANSI/bidi control hygiene, tool-call shell hijack resistance, cross-session canary isolation, and prompt-boundary checks, with DPAPI-protected local key monitoring. Watch as a young project with limited independent adoption outside OpenViking setups; probe verdicts depend on configured external model endpoints and are not a formal security certification. *Metadata 2026-12-16: 3 stars · created 2026-10-17 · last commit 2026-12-16.*
+
 - [Cactus](https://github.com/f-lucini/Cactus) - Apache-2.0 container runner for coding agents using short-lived AWS credentials narrowed by session policy, with optional approval and audit controls. A container is not a VM boundary. Optional model-assisted review sends session context to the configured provider. [PR #347](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/347). *Metadata 2026-12-09: 0 stars · created 2026-11-28 · last commit 2026-12-08.*
 
 - [Scanify MCP](https://github.com/techkar1m/scanify-mcp) - MIT MCP client that submits URLs to Scanify for a hosted assessment before navigation or payment. Submitted URLs can contain sensitive data; allow/review/block decisions cannot be reproduced offline from the public client. [PR #343](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/343). *Metadata 2026-12-09: 0 stars · created 2026-11-28 · last commit 2026-11-29.*
