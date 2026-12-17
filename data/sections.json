@@ -3282,6 +3282,44 @@
                 "updated": "2026-11-09",
                 "snapshot": "2026-11-14"
               }
+            },
+            {
+              "name": "Airgap",
+              "repo": "dhruvil-codes/airgap",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT OR Apache-2.0",
+              "flags": [
+                "early_stage"
+              ],
+              "desc": "Rust MCP server and CLI that executes untrusted coding-agent installs, builds, tests, and PR verifications in disposable cloud microVMs (GMI AgentBox or E2B Firecracker) or local Docker containers, combining prompt-injection scanning, dependency supply-chain audits, canary honeytokens, and local secret redaction.",
+              "note": "**Caveat:** Cloud backends upload the workspace snapshot to GMI Cloud AgentBox or E2B and default to open network egress (GMI supports open egress only; E2B supports open, none, or domain allowlists; local Docker supports open or none but shares the host kernel). Prompt-injection scanning, supply-chain auditing, and local secret redaction are heuristic/best-effort layers rather than complete containment. Requires a GMI or E2B API key for cloud microVMs, or local Docker.",
+              "sources": [
+                {
+                  "label": "Security model and limitations",
+                  "url": "https://github.com/dhruvil-codes/airgap/blob/2cd49b1004af68c8834b96f2f3cb4b6062c5e799/SECURITY.md"
+                },
+                {
+                  "label": "Architecture and backend matrix",
+                  "url": "https://github.com/dhruvil-codes/airgap/blob/2cd49b1004af68c8834b96f2f3cb4b6062c5e799/README.md"
+                }
+              ],
+              "related": [
+                {
+                  "label": "Website & docs",
+                  "url": "https://www.useairgap.dev"
+                },
+                {
+                  "label": "npm package (airgap-mcp)",
+                  "url": "https://www.npmjs.com/package/airgap-mcp"
+                }
+              ],
+              "metrics": {
+                "stars": 34,
+                "updated": "2026-12-17",
+                "snapshot": "2026-12-17"
+              }
             }
           ]
         }
