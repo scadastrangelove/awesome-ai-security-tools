@@ -9,7 +9,7 @@
 
 **Type legend:** 🟢 public source / open-source · 🔬 research (paper / benchmark / dataset / framework) · 🟠 commercial with open components · ⚠️ restrictive, non-commercial, or unclear/no license — check before use.
 
-GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-09. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
+GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-17. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
 
 ---
 
@@ -137,6 +137,8 @@ Securing the AI agents themselves — auditing coding agents (Claude Code, Codex
   - **Related:** [Sandlock](https://github.com/multikernel/sandlock) · [AIO Sandbox](https://github.com/agent-infra/sandbox)
 - **[cfgaudit](https://github.com/cfgaudit/cfgaudit)** 🟢 — Local deterministic CLI auditing coding-agent permissions, hooks, MCP configuration, instruction files and skills, with JSON/SARIF findings. **Caveat:** Early-stage static configuration analysis, not runtime enforcement or complete prompt-injection detection. A scanned repository's `.cfgaudit.yml` can suppress rules; use operator-controlled configuration when reviewing untrusted projects. Optional ShellCheck adds an external analysis dependency. *(★ 26 · updated 2026-11-14)*
   - **Sources:** [Agent-run threat model](https://github.com/cfgaudit/cfgaudit/blob/203205862bfc44f8a5dca23449eb4c1d3ae65fe6/docs/agent-run-threat-model.md)
+- **[Detonix](https://github.com/osaljehani/detonix)** 🟢 — Detonates an AI-agent skill or plugin in a Firecracker microVM with a real Claude Code, planted decoy credentials and a recording network gateway, then reports credential reads, exfiltration and persistence relative to a clean baseline run. **Caveat:** early-stage, single-maintainer project; Linux x86-64 with KVM only, and detonates Claude Code skills and plugins only. Live runs need an Anthropic API key, and the guest agent's model requests, which include artifact content, reach Anthropic through Detonix's gateway; recorded runs replay offline. Verdicts depend on the model and the scenarios run, so "no malicious behaviour observed" is not a safety claim. *(★ 0 · updated 2026-12-17)*
+  - **Sources:** [Threat model](https://github.com/osaljehani/detonix/blob/main/docs/threat-model.md)
 
 ### Frameworks, Rule Standards & Benchmarks
 

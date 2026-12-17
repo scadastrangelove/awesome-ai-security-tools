@@ -964,6 +964,33 @@
                 "updated": "2026-11-14",
                 "snapshot": "2026-11-14"
               }
+            },
+            {
+              "name": "Detonix",
+              "repo": "osaljehani/detonix",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "flags": [
+                "early_stage",
+                "model_dependent",
+                "requires_api_key",
+                "heavy_runtime"
+              ],
+              "desc": "Detonates an AI-agent skill or plugin in a Firecracker microVM with a real Claude Code, planted decoy credentials and a recording network gateway, then reports credential reads, exfiltration and persistence relative to a clean baseline run.",
+              "note": "**Caveat:** early-stage, single-maintainer project; Linux x86-64 with KVM only, and detonates Claude Code skills and plugins only. Live runs need an Anthropic API key, and the guest agent's model requests, which include artifact content, reach Anthropic through Detonix's gateway; recorded runs replay offline. Verdicts depend on the model and the scenarios run, so \"no malicious behaviour observed\" is not a safety claim.",
+              "metrics": {
+                "stars": 0,
+                "updated": "2026-12-17",
+                "snapshot": "2026-12-17"
+              },
+              "sources": [
+                {
+                  "label": "Threat model",
+                  "url": "https://github.com/osaljehani/detonix/blob/main/docs/threat-model.md"
+                }
+              ]
             }
           ]
         },
