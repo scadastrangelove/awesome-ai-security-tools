@@ -942,7 +942,20 @@
               }
             },
             {
-              "name": "cfgaudit",
+              "name": "calmer-skill-scanner",
+        "repo": "0xArios/calmer-internet",
+        "status": [
+          "open_source"
+        ],
+        "license": "MIT",
+        "flags": [
+          "early_stage"
+        ],
+        "desc": "Static scanner for AI agent skills (SKILL.md) that flags prompt injection, credential exfiltration, and dangerous shell commands; runs as an npx CLI, a GitHub Action, or fully in-browser with no upload.",
+        "note": "— **note:** young project with limited independent adoption signal."
+      },
+      {
+        "name": "cfgaudit",
               "repo": "cfgaudit/cfgaudit",
               "desc": "Local deterministic CLI auditing coding-agent permissions, hooks, MCP configuration, instruction files and skills, with JSON/SARIF findings.",
               "status": [
