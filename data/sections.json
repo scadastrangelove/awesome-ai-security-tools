@@ -3282,6 +3282,30 @@
                 "updated": "2026-11-09",
                 "snapshot": "2026-11-14"
               }
+            },
+            {
+              "name": "AgentWhy",
+              "repo": "karolkozer/agentwhy",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "flags": [
+                "early_stage"
+              ],
+              "desc": "Local TypeScript/Node.js CLI (`npx @agentwhy/cli check`) that performs a read-only audit of the last 7 days of local Claude Code sessions for accessed private files (`.env`, keys, configs), with optional hooks to refuse obvious secret reads in Claude Code, Codex, and GitHub Copilot.",
+              "note": "**Caveat:** Early-stage project with limited independent adoption so far. Hook enforcement only mediates tool calls routed through configured coding-agent hooks and is not an OS-level sandbox.",
+              "metrics": {
+                "stars": 2,
+                "updated": "2026-12-18",
+                "snapshot": "2026-12-18"
+              },
+              "related": [
+                {
+                  "label": "Homepage",
+                  "url": "https://www.agentwhy.dev/"
+                }
+              ]
             }
           ]
         }
