@@ -541,6 +541,8 @@ Static analysis and secure code review enhanced with LLMs.
 
 ---
 
+- **[PR Security Review MCP](https://github.com/qordjr2037-ctrl/pr-security-review-mcp)** 🟢 — Zero-dependency local stdio MCP server and browser diff scanner that detects 18 static OWASP/CWE patterns (SQLi, SSRF, XSS, secrets, unsafe deserialization, auth bypass) in unified Git diffs before PR merge. — **note:** static pattern-based triage; pair with full SAST/DAST for deep dataflow analysis. *(★ 1 · updated 2026-12-19)*
+
 ## AI-Powered Threat Modeling
 
 Architecture-level threat model generation and design-phase risk analysis driven by LLM reasoning.
