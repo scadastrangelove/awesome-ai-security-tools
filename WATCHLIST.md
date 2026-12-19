@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [MCP Guard (rxlee123)](https://github.com/rxlee123/mcp-guard-mcp-server) - MIT local checks for risky manifest permissions, schema drift and possible credentials. These inspect declared configuration and supplied text, not the behavior of a running MCP server. [PR #383](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/383). *Metadata 2026-12-19: 0 stars · created 2026-12-13 · last commit 2026-12-14.*
+
 - [WithHuman](https://github.com/BobWithHuman/withhuman-core) - MIT runtime for comparing routed tool calls with session intent. Compose starts in shadow mode without blocking. Decision options include a local model and hosted Jev; external inference can receive partially masked context. Personal mode can use rules alone without a key. [PR #382](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/382). *Metadata 2026-12-19: 21 stars · created 2026-09-30 · last commit 2026-12-13.*
 
 - [Webin AgentRules Guard](https://github.com/webinstudio-plugins/webin-agent-rules-guard) - MIT scanner for hidden Unicode, suspicious instructions and secrets in coding-agent rules and skills. Pattern checks can miss context; inspect SARIF snippets for residual sensitive text before sharing. [PR #381](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/381). *Metadata 2026-12-19: 0 stars · created 2026-12-13 · last commit 2026-12-15.*
