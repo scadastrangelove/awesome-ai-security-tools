@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [Raivana](https://github.com/michaelcgood/raivana) - Apache-2.0 analyzer for combinations of MCP capabilities that bring private data, untrusted input and outbound access into one session. Profiles and heuristics estimate possible flows; the generated hook uses tool identity and session history rather than inspecting every argument. [PR #409](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/409). *Metadata 2026-12-19: 0 stars · created 2026-11-18 · last commit 2026-12-19.*
+
 - [Detonix](https://github.com/osaljehani/detonix) - Apache-2.0 analyzer comparing Claude Code skill and plugin runs in Firecracker microVMs against a clean baseline. Live analysis requires Linux/KVM and an Anthropic key; inference requests leave the machine. A clean run describes the tested scenario only. [PR #408](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/408). *Metadata 2026-12-19: 0 stars · created 2026-12-16 · last commit 2026-12-18.*
 
 - [Mario Radar](https://github.com/SimplibotAI/mario-plugin) - MIT client connecting coding agents to commercial breach and dependency alerts. Hosted matching receives service and package inventory; the PR check also has an OSV-only mode without a Mario key. Alert coverage is vendor-dependent. [PR #407](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/407). *Metadata 2026-12-19: 29 stars · created 2026-12-01 · last commit 2026-12-18.*
