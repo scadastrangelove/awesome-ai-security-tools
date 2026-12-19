@@ -562,5 +562,13 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Unavailable at Last Check
 
+- [agentguard](https://github.com/GoPlusSecurity/agentguard) - Coding-agent security hooks. GitHub returned 404 on 2026-12-19; no canonical successor confirmed. [PR #353](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/353).
+
+- [Armorer Guard](https://github.com/ArmorerLabs/Armorer-Guard) - Local prompt and MCP tool-call scanner. GitHub returned 404 on 2026-12-19; no canonical successor confirmed. [PR #353](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/353).
+
+- [Vetto](https://github.com/shleder/vetto) - OS sandbox wrapper for coding agents. GitHub returned 404 on 2026-12-19; no canonical successor confirmed. [PR #353](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/353).
+
+- [MCP Security Hub](https://github.com/FuzzingLabs/mcp-security-hub) - Collection of containerized security MCP servers. GitHub returned 404 on 2026-12-19; no canonical successor confirmed. [PR #353](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/353).
+
 - [claude-security-audit](https://github.com/TobiasVeiga00/claude-security-audit) — previously tracked Claude Code security-review skill bundle. The public repository URL still returned 404 on 2026-10-22, and no replacement upstream was confirmed. This does not establish whether it was deleted, renamed, or made private; recheck availability and license before reconsidering.
 - [PasteGuard](https://github.com/ExtendedUser/pasteguard) — previously tracked browser-based secret/PII redaction utility. The public repository URL still returned 404 on 2026-10-22, and no replacement upstream was confirmed. Do not treat the earlier MIT or implementation description as verified for a currently available artifact.

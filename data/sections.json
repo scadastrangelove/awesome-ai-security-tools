@@ -279,10 +279,6 @@
                   "url": "https://github.com/garagon/aguara"
                 },
                 {
-                  "label": "agentguard",
-                  "url": "https://github.com/GoPlusSecurity/agentguard"
-                },
-                {
                   "label": "agentic-radar",
                   "url": "https://github.com/splx-ai/agentic-radar"
                 },
@@ -769,10 +765,6 @@
                 {
                   "label": "skilltotal",
                   "url": "https://github.com/pezhik/skilltotal"
-                },
-                {
-                  "label": "Armorer Guard",
-                  "url": "https://github.com/ArmorerLabs/Armorer-Guard"
                 }
               ],
               "note": "— **note:** early-stage project; published precision/recall benchmark is self-reported by the project.",
@@ -1504,35 +1496,6 @@
               ]
             },
             {
-              "name": "Vetto",
-              "repo": "shleder/vetto",
-              "status": [
-                "open_source"
-              ],
-              "license": "Apache-2.0",
-              "flags": [
-                "early_stage",
-                "telemetry"
-              ],
-              "desc": "Rust command wrapper that applies native OS containment to coding-agent subprocesses through Linux Landlock/namespaces and platform-specific sandbox backends.",
-              "note": "**Caveat:** repository returned HTTP 404 on 2026-10-13; availability is unconfirmed and metrics retain the 2026-10-05 snapshot. Guarantees vary by OS and selected tier: Linux FULL requires kernel support, while FS-ONLY lacks mount/PID/network namespaces and has descendant-cleanup limits. Allowed paths, environment values, and network destinations remain agent capabilities; this is not semantic prompt-injection protection. Optional telemetry is opt-in, and release binaries and escape resistance were not independently verified.",
-              "metrics": {
-                "stars": 45,
-                "updated": "2026-10-05",
-                "snapshot": "2026-10-05"
-              },
-              "sources": [
-                {
-                  "label": "Reviewed threat model",
-                  "url": "https://github.com/shleder/vetto/blob/0335a49d5b90507d4ce90f71e82a133b4d946d8a/docs/threat-model.md"
-                },
-                {
-                  "label": "Telemetry configuration",
-                  "url": "https://github.com/shleder/vetto/blob/0335a49d5b90507d4ce90f71e82a133b4d946d8a/docs/telemetry.md"
-                }
-              ]
-            },
-            {
               "name": "Spring MCP Security",
               "repo": "spring-ai-community/mcp-security",
               "org": "Spring AI Community",
@@ -2113,39 +2076,11 @@
                 {
                   "label": "Pipelock",
                   "url": "https://github.com/pipelab-org/pipelock"
-                },
-                {
-                  "label": "Armorer Guard",
-                  "url": "https://github.com/ArmorerLabs/Armorer-Guard"
                 }
               ],
               "metrics": {
                 "stars": 38,
                 "updated": "2026-06-05",
-                "snapshot": "2026-10-13"
-              }
-            },
-            {
-              "name": "Armorer Guard",
-              "repo": "ArmorerLabs/Armorer-Guard",
-              "desc": "Local Rust scanner and MCP proxy for AI-agent prompt injection, credential leakage, exfiltration, and risky tool-call arguments, with structured reasons and no scanner network calls.",
-              "note": "— **note:** young project with limited independent adoption signal.",
-              "status": [
-                "open_source"
-              ],
-              "related": [
-                {
-                  "label": "agentguard",
-                  "url": "https://github.com/GoPlusSecurity/agentguard"
-                },
-                {
-                  "label": "ATR – Agent Threat Rules",
-                  "url": "https://github.com/Agent-Threat-Rule/agent-threat-rules"
-                }
-              ],
-              "metrics": {
-                "stars": 44,
-                "updated": "2026-08-27",
                 "snapshot": "2026-10-13"
               }
             },
@@ -2157,10 +2092,6 @@
                 "open_source"
               ],
               "related": [
-                {
-                  "label": "agentguard",
-                  "url": "https://github.com/GoPlusSecurity/agentguard"
-                },
                 {
                   "label": "defenseclaw",
                   "url": "https://github.com/cisco-ai-defense/defenseclaw"
@@ -2213,10 +2144,6 @@
               ],
               "related": [
                 {
-                  "label": "agentguard",
-                  "url": "https://github.com/GoPlusSecurity/agentguard"
-                },
-                {
                   "label": "defenseclaw",
                   "url": "https://github.com/cisco-ai-defense/defenseclaw"
                 },
@@ -2227,29 +2154,6 @@
               ],
               "metrics": {
                 "stars": 8669,
-                "updated": "2026-10-12",
-                "snapshot": "2026-10-13"
-              }
-            },
-            {
-              "name": "agentguard",
-              "repo": "GoPlusSecurity/agentguard",
-              "desc": "Real-time security layer for coding agents: hooks scan every new skill, block dangerous actions before execution, run daily posture patrols, and track which skill triggered each action (incl. Web3-specific checks).",
-              "status": [
-                "open_source"
-              ],
-              "related": [
-                {
-                  "label": "agent-audit",
-                  "url": "https://github.com/scadastrangelove/agent-audit"
-                },
-                {
-                  "label": "defenseclaw",
-                  "url": "https://github.com/cisco-ai-defense/defenseclaw"
-                }
-              ],
-              "metrics": {
-                "stars": 467,
                 "updated": "2026-10-12",
                 "snapshot": "2026-10-13"
               }
@@ -2288,10 +2192,6 @@
                 {
                   "label": "Cisco AI Defense – skill-scanner",
                   "url": "https://github.com/cisco-ai-defense/skill-scanner"
-                },
-                {
-                  "label": "agentguard",
-                  "url": "https://github.com/GoPlusSecurity/agentguard"
                 }
               ],
               "metrics": {
@@ -2312,10 +2212,6 @@
                 "license_caveat"
               ],
               "related": [
-                {
-                  "label": "agentguard",
-                  "url": "https://github.com/GoPlusSecurity/agentguard"
-                },
                 {
                   "label": "Cisco AI Defense – skill-scanner",
                   "url": "https://github.com/cisco-ai-defense/skill-scanner"
@@ -2386,10 +2282,6 @@
                 {
                   "label": "Pipelock",
                   "url": "https://github.com/pipelab-org/pipelock"
-                },
-                {
-                  "label": "Armorer Guard",
-                  "url": "https://github.com/ArmorerLabs/Armorer-Guard"
                 }
               ],
               "metrics": {
@@ -2535,10 +2427,6 @@
               ],
               "related": [
                 {
-                  "label": "Armorer Guard",
-                  "url": "https://github.com/ArmorerLabs/Armorer-Guard"
-                },
-                {
                   "label": "AgentLock",
                   "url": "https://github.com/webpro255/agentlock"
                 }
@@ -2643,10 +2531,6 @@
               "note": "— **note:** early-stage in-process sensor, not an isolation boundary; monitor mode is the default and unexpected scan failures fail open while emitting degraded telemetry. Published detection and false-positive figures are project-reported on its committed corpus.",
               "related": [
                 {
-                  "label": "agentguard",
-                  "url": "https://github.com/GoPlusSecurity/agentguard"
-                },
-                {
                   "label": "defenseclaw",
                   "url": "https://github.com/cisco-ai-defense/defenseclaw"
                 }
@@ -2741,7 +2625,7 @@
               "related": [
                 {
                   "label": "emisar",
-                  "url": "https://github.com/MatteoColelli/emisar"
+                  "url": "https://github.com/AndrewDryga/emisar"
                 },
                 {
                   "label": "Prismor",
@@ -2918,10 +2802,6 @@
                 {
                   "label": "Agentic Radar",
                   "url": "https://github.com/splx-ai/agentic-radar"
-                },
-                {
-                  "label": "Armorer Guard",
-                  "url": "https://github.com/ArmorerLabs/Armorer-Guard"
                 }
               ],
               "metrics": {
@@ -3899,8 +3779,12 @@
           "note": "— **note:** unofficial and unsupported Google research-derived project; GPU execution is recommended, calibration covers a limited set of model families, and the documented method can miss modifications that preserve measured safety directions.",
           "related": [
             {
-              "label": "AASE research",
-              "url": "https://research.google/pubs/aase-activation-based-ai-safety-enforcement-via-lightweight-probes/"
+              "label": "AASE paper",
+              "url": "https://zenodo.org/records/19209689"
+            },
+            {
+              "label": "AASE research artifacts",
+              "url": "https://github.com/glenfmessenger/aase"
             },
             {
               "label": "model-provenance-kit",
@@ -4460,36 +4344,6 @@
           "metrics": {
             "stars": 13,
             "updated": "2026-08-28",
-            "snapshot": "2026-10-13"
-          }
-        },
-        {
-          "name": "MCP Security Hub",
-          "repo": "FuzzingLabs/mcp-security-hub",
-          "org": "FuzzingLabs",
-          "desc": "Collection of Dockerized MCP servers that expose offensive-security tools such as Nmap, Nuclei, SQLMap, Ghidra, Hashcat, and related assessment utilities to MCP-capable assistants.",
-          "license": "MIT",
-          "status": [
-            "open_source"
-          ],
-          "flags": [
-            "heavy_runtime",
-            "authorized_testing_only"
-          ],
-          "note": "— **note:** orchestration and wrapper collection rather than a security boundary; its containers invoke offensive tools and must be used only in isolated, explicitly authorized environments.",
-          "related": [
-            {
-              "label": "pentest-ai",
-              "url": "https://github.com/0xSteph/pentest-ai"
-            },
-            {
-              "label": "Burp Suite MCP Server",
-              "url": "https://github.com/PortSwigger/mcp-server"
-            }
-          ],
-          "metrics": {
-            "stars": 807,
-            "updated": "2026-04-08",
             "snapshot": "2026-10-13"
           }
         },
