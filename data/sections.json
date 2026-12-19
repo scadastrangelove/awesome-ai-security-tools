@@ -3594,6 +3594,20 @@
                 "updated": "2026-11-09",
                 "snapshot": "2026-11-14"
               }
+            },
+            {
+              "name": "mantrap",
+              "repo": "arynull/mantrap",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "desc": "Linux sandbox that runs AI-agent shell commands inside bubblewrap with a default-deny policy for filesystem, network, and environment access.",
+              "metrics": {
+                "stars": 16,
+                "updated": "2026-12-20",
+                "snapshot": "2026-12-20"
+              }
             }
           ]
         }
