@@ -8588,6 +8588,25 @@
               "access": "open",
               "artifacts": "Safetensors, custom Transformers modeling code",
               "note": "**Caveat:** the supplied implementation requires `trust_remote_code`; review and pin its Python code as well as the weights. Its 2,048-token window can truncate longer responses. `classify_stream` scores an already supplied response before yielding token verdicts; live buffering, stopping generation and windowing are the integrator's responsibility. Published accuracy and throughput are author-reported, not independently verified here. [Paper](https://arxiv.org/abs/2611.02134) / [Reviewed implementation](https://huggingface.co/astroware/HaloGuard2-Stream-0.8B/blob/4751772ad76762b86a8e097b960a4a746464b459/modeling_stream_guard.py)."
+            },
+            {
+              "kind": "hf_model",
+              "name": "HaloGuard 2.0 MultiStream 0.8B (multilingual output safety)",
+              "model": "astroware/HaloGuard2-MultiStream-0.8B",
+              "org": "Astroware",
+              "desc": "Output classifier that scores response tokens for harmful content across 17 languages.",
+              "status": [
+                "open_source",
+                "research"
+              ],
+              "flags": [
+                "early_stage",
+                "model_dependent"
+              ],
+              "license": "Apache-2.0 (model-card declaration)",
+              "access": "open",
+              "artifacts": "Safetensors, custom Transformers modeling code",
+              "note": "**Caveat:** review and pin the Python code required by `trust_remote_code`. The 2,048-token window can truncate responses. `classify_stream` scores a supplied response before yielding verdicts; applications must handle buffering and stopping generation. Reported recall varies by language. [Model card](https://huggingface.co/astroware/HaloGuard2-MultiStream-0.8B/blob/bdf9862f993230b2b0e16f094bc83a6b7c071f2a/README.md) / [Implementation](https://huggingface.co/astroware/HaloGuard2-MultiStream-0.8B/blob/bdf9862f993230b2b0e16f094bc83a6b7c071f2a/modeling_stream_guard.py#L223-L229) / [Paper](https://arxiv.org/abs/2611.02134)."
             }
           ]
         },
