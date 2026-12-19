@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [glance-scanner](https://github.com/glance-labs/glance-scanner) - MIT scanner for hidden instructions and unsafe agent configuration. Local inspection of supplied files is distinct from repository downloads and code-analysis modes that may fetch rules or send package metadata to external services. [PR #394](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/394). *Metadata 2026-12-19: 2 stars · created 2026-12-04 · last commit 2026-12-17.*
+
 - [camelguard](https://github.com/aniketatgithub/camelguard) - MIT independent implementation of CaMeL-style planning and information-flow controls for MCP agents. Fixes a plan before tool results arrive and tracks labels through execution. Demonstrations with a simulated extractor do not validate real-model behavior. [PR #393](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/393). *Metadata 2026-12-19: 0 stars · created 2026-12-15 · last commit 2026-12-19.*
 
 - [Ocellus](https://github.com/ccobcode/ocellus) - Early AGPL-3.0 security assessment platform with model-assisted evidence review. Requires a substantial containerized environment and provider configuration. Assessment context may reach external models. Authorized use only; reported accuracy is unverified. [PR #391](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/391). *Metadata 2026-12-19: 6 stars · created 2026-12-15 · last commit 2026-12-19.*
