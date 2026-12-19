@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [Webin AgentRules Guard](https://github.com/webinstudio-plugins/webin-agent-rules-guard) - MIT scanner for hidden Unicode, suspicious instructions and secrets in coding-agent rules and skills. Pattern checks can miss context; inspect SARIF snippets for residual sensitive text before sharing. [PR #381](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/381). *Metadata 2026-12-19: 0 stars · created 2026-12-13 · last commit 2026-12-15.*
+
 - [AgentShield Local AI Config Scanner](https://github.com/Aa8601213213/offline-pro-tools/blob/main/agentshield-scanner.html) - MIT browser-based static checks of agent instructions and MCP configurations. Review the standalone HTML and use sanitized examples. Distinct from other AgentShield projects and the separately advertised paid CLI. [PR #380](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/380). *Metadata 2026-12-19: 0 stars · created 2026-12-12 · last commit 2026-12-13.*
 
 - [Layer Guard](https://github.com/ztxtech/layer-guard) - MIT pre-write hook for file placement rules and optional MCP receipts. Coverage depends on supported native write tools; shell writes can bypass category checks. The optional macOS process sandbox is a separate mode. [PR #379](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/379). *Metadata 2026-12-19: 1 star · created 2026-12-12 · last commit 2026-12-19.*
