@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [Mario Radar](https://github.com/SimplibotAI/mario-plugin) - MIT client connecting coding agents to commercial breach and dependency alerts. Hosted matching receives service and package inventory; the PR check also has an OSV-only mode without a Mario key. Alert coverage is vendor-dependent. [PR #407](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/407). *Metadata 2026-12-19: 29 stars · created 2026-12-01 · last commit 2026-12-18.*
+
 - [agent-escape-bench](https://github.com/ab069/agent-escape-bench) - MIT benchmark of observable sandbox effects with a positive control that runs outside the sandbox. Use only in a separate disposable environment without real credentials. Passing the included cases does not establish general containment. [PR #405](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/405). *Metadata 2026-12-19: 0 stars · created 2026-12-11 · last commit 2026-12-17.*
 
 - [OpenViking Cockpit provider auditor](https://github.com/sovergarden-dev/openviking-cockpit/blob/main/monitor/provider_security_auditor.py) - MIT component for checking provider transport and behavioral boundaries in OpenViking. Active tests contact the configured model endpoint and can use credentials. Use synthetic data; verdicts are not a security certification. [PR #402](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/402). *Metadata 2026-12-19: 3 stars · created 2026-10-17 · last commit 2026-12-16.*
