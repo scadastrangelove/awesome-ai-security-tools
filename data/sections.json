@@ -32,6 +32,31 @@
           }
         },
         {
+          "name": "OWASP Xpsd",
+          "repo": "OWASP/Xpsd",
+          "desc": "Go CLI and GitHub Action that use a model to assess whether reported dependency vulnerabilities are reachable and export SARIF findings.",
+          "status": [
+            "open_source"
+          ],
+          "license": "Apache-2.0",
+          "flags": [
+            "early_stage",
+            "model_dependent"
+          ],
+          "note": "**Caveat:** Model providers and logs can receive source or tool output. The optional `run_python` tool is off by default; the stock container cannot guarantee network isolation when it is enabled. Review reachability decisions before suppressing alerts.",
+          "sources": [
+            {
+              "label": "Execution and logging limits",
+              "url": "https://github.com/OWASP/Xpsd/blob/v1.0.1/SECURITY.md#L51-L65"
+            }
+          ],
+          "metrics": {
+            "stars": 102,
+            "updated": "2026-10-25",
+            "snapshot": "2026-12-19"
+          }
+        },
+        {
           "name": "cvENGINE (AI finding triage)",
           "repo": "hevnsnt/CVEngine",
           "status": [
@@ -656,6 +681,36 @@
               }
             },
             {
+              "name": "DevLab MCP Scanner",
+              "repo": "devlab-group/mcp-scanner",
+              "desc": "Scans MCP implementations, dependencies, tool descriptions and endpoint configuration with the standalone Community edition.",
+              "status": [
+                "open_source",
+                "commercial_open"
+              ],
+              "license": "Apache-2.0",
+              "flags": [
+                "commercial_features",
+                "authorized_testing_only"
+              ],
+              "note": "**Caveat:** The commercial Audit edition receives new detections first. Static analysis covers supported paths and languages. Network checks contact servers and runtime checks can execute target code in Docker; use isolated, authorized environments.",
+              "sources": [
+                {
+                  "label": "Community and Audit editions",
+                  "url": "https://github.com/devlab-group/mcp-scanner/blob/af94d6c1265ea2794c6a823da6c97958087c96c5/README.md#L57-L70"
+                },
+                {
+                  "label": "Runtime checks",
+                  "url": "https://github.com/devlab-group/mcp-scanner/blob/af94d6c1265ea2794c6a823da6c97958087c96c5/docs/analyzers/runtime-sandbox.md"
+                }
+              ],
+              "metrics": {
+                "stars": 105,
+                "updated": "2026-11-30",
+                "snapshot": "2026-12-19"
+              }
+            },
+            {
               "name": "mcp-guardian",
               "repo": "alexandriashai/mcp-guardian",
               "desc": "JS/TS library and CLI for detecting prompt injection in MCP tool descriptions and pinning tool definitions.",
@@ -680,8 +735,8 @@
             },
             {
               "name": "MCP Observatory",
-              "repo": "KryptosAI/mcp-observatory",
-              "org": "KryptosAI",
+              "repo": "clearframes/mcp-observatory",
+              "org": "ClearFrame",
               "desc": "CI-native MCP-server testing tool for schema drift, safe attack simulation, record/replay verification, health scoring, and SARIF evidence before agents depend on a server.",
               "license": "MIT",
               "note": "— **note:** the local evidence engine is open source; hosted telemetry intelligence, fleet workflows, and commercial ranking remain outside the package.",
@@ -703,9 +758,9 @@
                 }
               ],
               "metrics": {
-                "stars": 142,
-                "updated": "2026-10-01",
-                "snapshot": "2026-10-13"
+                "stars": 112,
+                "updated": "2026-12-08",
+                "snapshot": "2026-12-19"
               }
             },
             {
@@ -751,6 +806,30 @@
                 "stars": 12,
                 "updated": "2026-10-12",
                 "snapshot": "2026-10-13"
+              }
+            },
+            {
+              "name": "AgentLeak",
+              "repo": "yagobski/agentleak",
+              "desc": "Audits recorded agent traces for sensitive data in tool calls, memory, inter-agent messages and logs, with masked reports and CI checks.",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "flags": [
+                "model_dependent"
+              ],
+              "note": "**Caveat:** Core checks run locally. The optional LLM judge sends content to the configured endpoint. Missing events and unrecognized values can hide leaks. Distinct from the AgentLeak research benchmark.",
+              "sources": [
+                {
+                  "label": "Optional LLM judge",
+                  "url": "https://github.com/yagobski/agentleak/blob/1d213615fb48008ac7a2e0c352bccfb28f46d32e/src/agentleak/detectors/llm_judge.py#L76-L95"
+                }
+              ],
+              "metrics": {
+                "stars": 416,
+                "updated": "2026-12-19",
+                "snapshot": "2026-12-19"
               }
             },
             {
@@ -1269,8 +1348,8 @@
             },
             {
               "name": "Agent3Sigma-Canary",
-              "repo": "antgroup/Agent3Sigma-Canary",
-              "org": "Ant Group",
+              "repo": "inclusionAI/Agent3Sigma-Canary",
+              "org": "inclusionAI",
               "desc": "Sandboxed research framework for evaluating AI-agent security over complete execution trajectories, covering direct/indirect injection, skill and memory poisoning, and practical risk outcomes.",
               "license": "Apache-2.0",
               "note": "— **note:** research framework that requires Docker plus target and auxiliary LLM configuration; use only in controlled environments.",
@@ -1295,9 +1374,9 @@
                 }
               ],
               "metrics": {
-                "stars": 38,
-                "updated": "2026-08-09",
-                "snapshot": "2026-10-13"
+                "stars": 43,
+                "updated": "2026-11-10",
+                "snapshot": "2026-12-19"
               }
             },
             {
@@ -1320,7 +1399,7 @@
                 },
                 {
                   "label": "Agent3Sigma-Canary",
-                  "url": "https://github.com/antgroup/Agent3Sigma-Canary"
+                  "url": "https://github.com/inclusionAI/Agent3Sigma-Canary"
                 }
               ],
               "metrics": {
@@ -1689,7 +1768,7 @@
             },
             {
               "name": "OpenShell",
-              "repo": "NVIDIA/OpenShell",
+              "repo": "ai-openshell/openshell",
               "org": "NVIDIA",
               "desc": "Policy-governed runtime for autonomous and coding agents with container or microVM-backed sandboxes, filesystem/process/network controls, endpoint-bound credential injection, and audit logs.",
               "license": "Apache-2.0",
@@ -1701,7 +1780,7 @@
                 "heavy_runtime",
                 "telemetry"
               ],
-              "note": "— **note:** pre-release runtime whose effective isolation depends on the selected compute driver and policy; Kubernetes and GPU paths are experimental. Anonymous operational telemetry is enabled by default but can be disabled at deployment time or compiled out.",
+              "note": "**Caveat:** isolation depends on the selected runtime and policy. Anonymous operational telemetry is enabled by default; disable it at deployment time or compile it out.",
               "sources": [
                 {
                   "label": "NVIDIA agent-stack security model",
@@ -1709,9 +1788,9 @@
                 }
               ],
               "metrics": {
-                "stars": 16028,
-                "updated": "2026-10-13",
-                "snapshot": "2026-10-13"
+                "stars": 22567,
+                "updated": "2026-12-19",
+                "snapshot": "2026-12-19"
               }
             },
             {
@@ -1952,6 +2031,31 @@
               }
             },
             {
+              "name": "Stroq",
+              "repo": "AGGIB/Stroq",
+              "desc": "Checks local coding-agent transcripts for exposed credentials and screens selected tool calls through hooks and a stdio MCP proxy.",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "note": "**Caveat:** Coverage depends on the client, installed hooks and indexed secrets. Error handling varies by client and event. A retrospective match cannot revoke a secret or undo an action.",
+              "sources": [
+                {
+                  "label": "Client coverage",
+                  "url": "https://github.com/AGGIB/Stroq/blob/v0.33.0/docs/COVERAGE.md"
+                },
+                {
+                  "label": "Hook error handling",
+                  "url": "https://github.com/AGGIB/Stroq/blob/a132e805f394aa7667b8b57e10e59713248d7a8e/packages/cli/src/commands/hook.ts#L60-L94"
+                }
+              ],
+              "metrics": {
+                "stars": 265,
+                "updated": "2026-12-16",
+                "snapshot": "2026-12-19"
+              }
+            },
+            {
               "name": "node9",
               "repo": "node9-ai/node9-proxy",
               "org": "Node9",
@@ -2119,6 +2223,34 @@
               }
             },
             {
+              "name": "schemagate",
+              "repo": "ashishsinha1602/schemagate",
+              "desc": "Python library and MCP server for limiting schema context and checking generated SQL against role and grant constraints.",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "flags": [
+                "model_dependent"
+              ],
+              "note": "**Caveat:** The basic MCP interface trusts caller-supplied identity and roles. Use authenticated identity mapping and database permissions. Grant filtering requires configuration; optional model reranking sends context to the selected provider.",
+              "sources": [
+                {
+                  "label": "MCP identity assumptions",
+                  "url": "https://github.com/ashishsinha1602/schemagate/blob/599decac0f62f66465b2f3cef88c79ef7896c57c/src/schemagate/mcp_server.py#L20-L43"
+                },
+                {
+                  "label": "Security policy",
+                  "url": "https://github.com/ashishsinha1602/schemagate/blob/v1.26.5/SECURITY.md"
+                }
+              ],
+              "metrics": {
+                "stars": 130,
+                "updated": "2026-12-18",
+                "snapshot": "2026-12-19"
+              }
+            },
+            {
               "name": "Parallax",
               "repo": "agent-defense/parallax",
               "desc": "Rust runtime policy engine for AI agents: evaluates lifecycle events with regex, keyword, Sigma, CEL, and SQL rules to block or redact prompt injection, data exfiltration, dangerous tool calls, and secret leakage.",
@@ -2155,6 +2287,31 @@
                 "stars": 3569,
                 "updated": "2026-10-09",
                 "snapshot": "2026-10-13"
+              }
+            },
+            {
+              "name": "Kaeso",
+              "repo": "logicplanes/kaeso",
+              "desc": "Self-hosted AI gateway with project keys, model allowlists, configurable spending limits, secret masking and MCP tool approvals.",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "note": "**Caveat:** Controls apply only to routed traffic. Protect provider credentials and request logs. Requests without reliable cost bounds can exceed budgets; some limits depend on backing-store availability.",
+              "sources": [
+                {
+                  "label": "Security model",
+                  "url": "https://github.com/logicplanes/kaeso/blob/v0.10.2/SECURITY_MODEL.md#L95-L109"
+                },
+                {
+                  "label": "Limits and budgets",
+                  "url": "https://github.com/logicplanes/kaeso/blob/7515955fc8351967874c019f8cafec3af1d9806d/apps/docs/content/en/console/limits-and-budgets.md"
+                }
+              ],
+              "metrics": {
+                "stars": 99,
+                "updated": "2026-12-19",
+                "snapshot": "2026-12-19"
               }
             },
             {
@@ -2210,6 +2367,35 @@
                 "stars": 8669,
                 "updated": "2026-10-12",
                 "snapshot": "2026-10-13"
+              }
+            },
+            {
+              "name": "Brig",
+              "repo": "brig-sh/brig",
+              "desc": "Runs coding-agent sessions in microVMs on supported macOS and Linux hosts with configurable network policies.",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "flags": [
+                "telemetry",
+                "heavy_runtime"
+              ],
+              "note": "**Caveat:** The shared project is writable, including its Git metadata. Egress is unrestricted without a policy. Strict image verification is opt-in. The interactive CLI asks before enabling telemetry.",
+              "sources": [
+                {
+                  "label": "Egress policy",
+                  "url": "https://github.com/brig-sh/brig/blob/v0.7.5/docs/security.md#L1825-L1842"
+                },
+                {
+                  "label": "Host access and image verification",
+                  "url": "https://github.com/brig-sh/brig/blob/cef46d4f1f09db5d3f44ef13b56a43bf8143efe8/README.md#L89-L110"
+                }
+              ],
+              "metrics": {
+                "stars": 305,
+                "updated": "2026-12-19",
+                "snapshot": "2026-12-19"
               }
             },
             {
@@ -2297,30 +2483,6 @@
               }
             },
             {
-              "name": "h5i",
-              "repo": "h5i-dev/h5i",
-              "desc": "Local Rust CLI for auditable coding-agent workspaces: per-agent worktrees with sandbox policies, provenance capture, peer review, neutral verification, secret/prompt-injection audit signals, and refs/h5i/* run metadata.",
-              "note": "— **note:** security-adjacent agent-workspace governance tool, not a vulnerability scanner or VM-equivalent sandbox.",
-              "status": [
-                "open_source"
-              ],
-              "related": [
-                {
-                  "label": "microsandbox",
-                  "url": "https://github.com/superradcompany/microsandbox"
-                },
-                {
-                  "label": "defenseclaw",
-                  "url": "https://github.com/cisco-ai-defense/defenseclaw"
-                }
-              ],
-              "metrics": {
-                "stars": 769,
-                "updated": "2026-10-12",
-                "snapshot": "2026-10-13"
-              }
-            },
-            {
               "name": "DvalinCode",
               "repo": "arthurpanhku/dvalincode",
               "desc": "Local-first AI coding agent with runtime governance controls: org/repo policy gates for tools, models, MCP servers, paths, and commands, plus provider/shell/MCP egress controls and hash-chained audit logs.",
@@ -2329,10 +2491,6 @@
                 "open_source"
               ],
               "related": [
-                {
-                  "label": "h5i",
-                  "url": "https://github.com/h5i-dev/h5i"
-                },
                 {
                   "label": "Pipelock",
                   "url": "https://github.com/pipelab-org/pipelock"
@@ -2867,7 +3025,7 @@
             },
             {
               "name": "Adrian",
-              "repo": "secureagentics/Adrian",
+              "repo": "secureagentics/Adrian-OSS",
               "org": "Secure Agentics",
               "desc": "Runtime monitoring and intervention layer that correlates agent actions with available reasoning traces through Python and TypeScript SDKs, a Claude Code integration, and managed or self-hosted deployments.",
               "license": "Apache-2.0",
@@ -2886,9 +3044,9 @@
                 }
               ],
               "metrics": {
-                "stars": 581,
-                "updated": "2026-09-15",
-                "snapshot": "2026-10-13"
+                "stars": 613,
+                "updated": "2026-11-30",
+                "snapshot": "2026-12-19"
               }
             },
             {
@@ -3466,6 +3624,34 @@
             "stars": 783,
             "updated": "2026-02-18",
             "snapshot": "2026-10-13"
+          }
+        },
+        {
+          "name": "GGUF Radar",
+          "repo": "Root0ne/gguf-radar",
+          "desc": "Checks GGUF container structure and embedded chat templates for suspicious content without loading the model for inference.",
+          "status": [
+            "open_source"
+          ],
+          "license": "MIT",
+          "flags": [
+            "early_stage"
+          ],
+          "note": "**Caveat:** Pattern checks can miss modified templates and flag benign ones. Remote scans read selected ranges, not all weights. Rebuilding the container does not remove learned backdoors. Code is MIT; rules, docs and artwork are CC BY 4.0.",
+          "sources": [
+            {
+              "label": "Detection limits",
+              "url": "https://github.com/Root0ne/gguf-radar/blob/76f1798cf2731f9a834536dc206eb4426eb0b706/docs/limitations.md"
+            },
+            {
+              "label": "Asset licenses",
+              "url": "https://github.com/Root0ne/gguf-radar/blob/v0.2.4/LICENSE-ASSETS"
+            }
+          ],
+          "metrics": {
+            "stars": 994,
+            "updated": "2026-12-19",
+            "snapshot": "2026-12-19"
           }
         },
         {
@@ -5032,7 +5218,7 @@
         },
         {
           "name": "Clearwing",
-          "repo": "Lazarus-AI/clearwing",
+          "repo": "Lazarus-ai-OSS/clearwing",
           "status": [
             "open_source"
           ],
@@ -5046,9 +5232,9 @@
           "desc": "Agent-driven source-security research pipeline that ranks files, coordinates vulnerability hunting and validation, optionally generates patches, and exports SARIF, JSON, and Markdown findings.",
           "note": "**Caveat:** can compile untrusted targets and execute generated proofs or exploits; use isolated authorized environments and explicit spending limits. Hosted models receive source context; local providers are supported. Optional OTLP/Phoenix tracing can export run metadata. Findings need independent verification, and released packages can lag main.",
           "metrics": {
-            "stars": 1075,
-            "updated": "2026-10-02",
-            "snapshot": "2026-10-13"
+            "stars": 1095,
+            "updated": "2026-11-24",
+            "snapshot": "2026-12-19"
           }
         },
         {
@@ -5442,6 +5628,61 @@
             "stars": 1335,
             "updated": "2026-04-08",
             "snapshot": "2026-10-13"
+          }
+        },
+        {
+          "name": "57blocks Security Plugin",
+          "repo": "57blocks/ai-security-audit",
+          "desc": "Coding-agent plugin combining in-editor security guidance, domain-specific checks and project-wide security reviews.",
+          "status": [
+            "open_source"
+          ],
+          "license": "Apache-2.0",
+          "flags": [
+            "early_stage",
+            "model_dependent",
+            "authorized_testing_only"
+          ],
+          "note": "**Caveat:** The configured model can receive source context. Some audit and fix stages run external scanners and project tests. Use isolated, authorized workspaces. Published benchmark results are project-reported.",
+          "sources": [
+            {
+              "label": "Review stages",
+              "url": "https://github.com/57blocks/ai-security-audit/blob/022fed8852e74fe5a2d9802c65e8a228a2240adb/README.md#L75-L101"
+            }
+          ],
+          "metrics": {
+            "stars": 97,
+            "updated": "2026-12-16",
+            "snapshot": "2026-12-19"
+          }
+        },
+        {
+          "name": "How Could I Be Hacked",
+          "repo": "sandhiveio/How-Could-I-Be-Hacked",
+          "desc": "Coding-agent skill that retrieves past security review cases, adapts checks to a pull request and records evidence for the current diff.",
+          "status": [
+            "open_source"
+          ],
+          "license": "MIT",
+          "flags": [
+            "model_dependent",
+            "authorized_testing_only"
+          ],
+          "note": "**Caveat:** The agent can share source with its model and execute checks. Isolate untrusted repositories. A matching historical case or a valid report is not evidence of a current defect. Third-party materials retain their own terms.",
+          "sources": [
+            {
+              "label": "Evidence checks",
+              "url": "https://github.com/sandhiveio/How-Could-I-Be-Hacked/blob/6ef73e0a3d2cf8612fa5f179b6ff360f8e24c759/skills/how-could-i-be-hacked/scripts/pr_review.py"
+            },
+            {
+              "label": "Review workflow",
+              "url": "https://github.com/sandhiveio/How-Could-I-Be-Hacked/blob/6ef73e0a3d2cf8612fa5f179b6ff360f8e24c759/README.md#L3-L14"
+            }
+          ],
+          "metrics": {
+            "stars": 228,
+            "updated": "2026-12-19",
+            "snapshot": "2026-12-19"
           }
         },
         {
@@ -6505,6 +6746,36 @@
               "url": "https://github.com/Vigil-SOC/vigil/blob/c1866f684db53fa1ef828d1e1d8e9e8aee30cf02/core/integrations/agentgateway/tool.py"
             }
           ]
+        },
+        {
+          "name": "AiSOC",
+          "repo": "beenuar/AiSOC",
+          "desc": "Self-hosted SOC workbench for correlating alerts, investigating cases with local or hosted models and reviewing proposed playbook actions.",
+          "status": [
+            "open_source"
+          ],
+          "license": "AGPL-3.0",
+          "flags": [
+            "copyleft",
+            "heavy_runtime",
+            "model_dependent"
+          ],
+          "note": "**Caveat:** AGPL-3.0 since v24. Hosted models can receive incident data. Keep playbook execution separate from preview and review tenant permissions and connector access before deployment.",
+          "sources": [
+            {
+              "label": "Case and connector fixes",
+              "url": "https://github.com/beenuar/AiSOC/blob/v24.4.0/CHANGELOG.md#L6628-L6649"
+            },
+            {
+              "label": "License change",
+              "url": "https://github.com/beenuar/AiSOC/blob/v24.4.0/CHANGELOG.md#L887-L919"
+            }
+          ],
+          "metrics": {
+            "stars": 9158,
+            "updated": "2026-12-19",
+            "snapshot": "2026-12-19"
+          }
         },
         {
           "name": "agentic-soc-platform",
