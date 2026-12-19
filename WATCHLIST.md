@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [AgentTaint](https://github.com/Marouane2005/AgentTaint) - Apache-2.0 research proxy for tracing the inferred origin of MCP arguments and applying Cedar policies. Limited to routed stdio calls; replay evaluations do not establish that inferred provenance proves user authorization. [PR #386](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/386). *Metadata 2026-12-19: 3 stars · created 2026-11-13 · last commit 2026-12-18.*
+
 - [cordon (ProjectMorrow)](https://github.com/ProjectMorrow/cordon) - Apache-2.0 host-side policies for coding-agent filesystem, network and secret access using Anthropic Sandbox Runtime. Platform support and denial logging vary; not a containment guarantee against malicious programs. [PR #385](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/385). *Metadata 2026-12-19: 4 stars · created 2026-12-12 · last commit 2026-12-17.*
 
 - [MCP Guard (rxlee123)](https://github.com/rxlee123/mcp-guard-mcp-server) - MIT local checks for risky manifest permissions, schema drift and possible credentials. These inspect declared configuration and supplied text, not the behavior of a running MCP server. [PR #383](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/383). *Metadata 2026-12-19: 0 stars · created 2026-12-13 · last commit 2026-12-14.*
