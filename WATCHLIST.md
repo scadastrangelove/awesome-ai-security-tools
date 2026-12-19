@@ -34,6 +34,10 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [mcp-scope](https://github.com/sambstudio/mcp-scope) - MIT stdio proxy with tool policies, argument constraints and approval prompts. Folder checks compare resolved path strings rather than filesystem identities; symlinks and the server process require separate controls. [PR #397](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/397). *Metadata 2026-12-19: 0 stars · created 2026-12-15 · last commit 2026-12-16.*
+
+- [plant (sambstudio)](https://github.com/sambstudio/plant) - MIT test harness for fixed prompt-injection scenarios with synthetic canaries and optional MCP fixtures. The bundled scripted agents illustrate the test protocol; their outcomes are not measurements of deployed models. [PR #397](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/397). *Metadata 2026-12-19: 0 stars · created 2026-12-15 · last commit 2026-12-16.*
+
 - [eyalsec-guard](https://github.com/EyalSec/eyalsec-guard) - MIT Python audit hooks that report or block selected operations within an instrumented interpreter. Optional LangChain integration is available separately. In-process hooks do not sandbox untrusted Python code. [PR #396](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/396). *Metadata 2026-12-19: 0 stars · created 2026-12-09 · last commit 2026-12-12.*
 
 - [checkride](https://github.com/PreethamNoelP/checkride) - Apache-2.0 static analyzer for Python agent tools and MCP servers. Checks whether recognizable approval conditions precede sensitive operations on control-flow paths. Syntactic evidence of approval does not establish that a human authorized the action. [PR #395](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/395). *Metadata 2026-12-19: 4 stars · created 2026-07-18 · last commit 2026-12-12.*
