@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [Dexmond MCP Server](https://github.com/Dexmond-Technologies/dexmond-sdk) - MIT MCP client and SDKs for commercial security checks including MCP metadata review and data-loss detection. Most checks require a key and send submitted data to Dexmond; the local transport does not make the hosted detectors independently inspectable. [PR #358](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/358). *Metadata 2026-12-19: 0 stars · created 2026-12-04 · last commit 2026-12-19.*
+
 - [stop-authority](https://github.com/mylessaulibio/stop-authority) - MIT Python library for checking agent activity after a stop request, with a named stop owner and an opt-in execution guard. A clean report covers only connected sources and cannot establish that the agent stopped everywhere. [PR #357](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/357). *Metadata 2026-12-19: 0 stars · created 2026-12-05 · last commit 2026-12-15.*
 
 - [GitBills](https://github.com/fitzss/gitbills) - MIT CLI and MCP tools for static PR checks and regression evidence. Proof mode executes tests from worktrees. Automatic sandbox selection falls back to no isolation when bubblewrap is unavailable; a worktree alone does not contain untrusted code. [PR #356](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/356). *Metadata 2026-12-19: 1 star · created 2026-12-06 · last commit 2026-12-11.*
