@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [calmer-skill-scanner](https://github.com/0xArios/calmer-internet/tree/main/packages/skill-scanner) - MIT package for static checks of skill instructions and bundled code, with CLI and browser interfaces. Scanning local files is distinct from fetching remote repositories. Rule matches require review. [PR #412](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/412). *Metadata 2026-12-19: 1 star · created 2026-12-01 · last commit 2026-12-19.*
+
 - [MCP Security Token Auditor](https://github.com/xiaomo945/mcp-security-token-auditor) - MIT Node.js checks of supplied MCP manifests for exposed secrets and broad permissions. Local analysis is separate from the metered hosted endpoint; do not submit real credentials to a hosted scan. [PR #411](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/411). *Metadata 2026-12-19: 0 stars · created 2026-12-17 · last commit 2026-12-17.*
 
 - [AI Slopsquat & OSV License Guard MCP](https://github.com/xiaomo945/ai-slopsquat-osv-license-guard-mcp) - MIT package checker for AI-suggested npm and PyPI dependencies. Registry and OSV lookups disclose package identifiers. Existence and license metadata do not establish package safety or legal compatibility. [PR #411](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/411). *Metadata 2026-12-19: 0 stars · created 2026-12-17 · last commit 2026-12-18.*
