@@ -34,6 +34,10 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [txguard](https://github.com/aniketatgithub/txguard) - MIT journal and recovery layer for agent tool calls. Hash checks help detect intervening edits to supported state. External effects such as delivered messages and payments cannot be rolled back by restoring a snapshot. [PR #414](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/414). *Metadata 2026-12-19: 0 stars · created 2026-12-18 · last commit 2026-12-19.*
+
+- [Skill Detonation Census](https://github.com/aniketatgithub/skill-detonation-census) - MIT research dataset and harness for static inspection of skills and isolated execution of bundled scripts. Distinguish script observations from agent-driven trials; the publisher's corpus results are not independent safety ratings. [PR #414](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/414). *Metadata 2026-12-19: 0 stars · created 2026-12-18 · last commit 2026-12-19.*
+
 - [NetAPI MCP](https://github.com/coderockers/netapi-mcp) - MIT client for hosted domain and IP intelligence, including newly registered names relevant to phishing investigations. NetAPI receives lookup parameters. Anonymous access is limited; some queries require an account or paid plan. [PR #413](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/413). *Metadata 2026-12-19: 1 star · created 2026-09-27 · last commit 2026-12-05.*
 
 - [calmer-skill-scanner](https://github.com/0xArios/calmer-internet/tree/main/packages/skill-scanner) - MIT package for static checks of skill instructions and bundled code, with CLI and browser interfaces. Scanning local files is distinct from fetching remote repositories. Rule matches require review. [PR #412](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/412). *Metadata 2026-12-19: 1 star · created 2026-12-01 · last commit 2026-12-19.*
