@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [EXSPEEDITE TMS Voice Policy Gate](https://github.com/stjmelliott/tms-voice-policy-gate) - MIT JavaScript policy evaluator for role, office and approval checks in a transport-management voice agent. The host must authenticate users, supply trusted context and enforce the returned decisions on the server. [PR #370](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/370). *Metadata 2026-12-19: 0 stars · created 2026-12-11 · last commit 2026-12-19.*
+
 - [AgentShield MCP (233333hi)](https://github.com/233333hi/agentshield-mcp) - MIT local Python scanner for suspicious prompts, tool metadata and secrets. The inspected redaction path substitutes markers for matched secrets; it does not demonstrate reversible PII tokenization. Separate from affaan-m/agentshield. [PR #369](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/369). *Metadata 2026-12-19: 0 stars · created 2026-12-11 · last commit 2026-12-16.*
 
 - [AgentOps Guard](https://github.com/233333hi/agentops-guard) - MIT local HTTP proxy with policy checks on recognized MCP tool-call payloads and usage limits. Rules apply only to traffic sent through the proxy; argument checks do not isolate the filesystem or process. [PR #369](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/369). *Metadata 2026-12-19: 0 stars · created 2026-12-11 · last commit 2026-12-11.*
