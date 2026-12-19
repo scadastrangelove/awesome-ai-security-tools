@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [hushout](https://github.com/Nivethan1/hushout) - MIT Claude Code hooks that mask recognized secrets in successful tool output and screen prompts. Failed calls, timeouts and separate history or telemetry sinks can still expose original values. [PR #390](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/390). *Metadata 2026-12-19: 1 star · created 2026-12-07 · last commit 2026-12-18.*
+
 - [AgentTaint](https://github.com/Marouane2005/AgentTaint) - Apache-2.0 research proxy for tracing the inferred origin of MCP arguments and applying Cedar policies. Limited to routed stdio calls; replay evaluations do not establish that inferred provenance proves user authorization. [PR #386](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/386). *Metadata 2026-12-19: 3 stars · created 2026-11-13 · last commit 2026-12-18.*
 
 - [cordon (ProjectMorrow)](https://github.com/ProjectMorrow/cordon) - Apache-2.0 host-side policies for coding-agent filesystem, network and secret access using Anthropic Sandbox Runtime. Platform support and denial logging vary; not a containment guarantee against malicious programs. [PR #385](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/385). *Metadata 2026-12-19: 4 stars · created 2026-12-12 · last commit 2026-12-17.*
