@@ -3401,6 +3401,24 @@
                 "updated": "2026-11-09",
                 "snapshot": "2026-11-14"
               }
+            },
+            {
+              "name": "antiRea",
+              "repo": "dankezo/antiRea",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "flags": [
+                "early_stage"
+              ],
+              "desc": "Server-side TypeScript library that meters dataset access per identity and emits advisory signals for coordinated bot/agent abuse (bulk extraction, scheduler herds, seat squatting), leaving enforcement decisions to the host application.",
+              "metrics": {
+                "stars": 6,
+                "updated": "2026-12-19",
+                "snapshot": "2026-12-19"
+              },
+              "note": "— **note:** young project with limited independent adoption signal; signals are advisory only and publisher-run lab evaluations are not independent validation."
             }
           ]
         }
