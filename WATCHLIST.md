@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [checkride](https://github.com/PreethamNoelP/checkride) - Apache-2.0 static analyzer for Python agent tools and MCP servers. Checks whether recognizable approval conditions precede sensitive operations on control-flow paths. Syntactic evidence of approval does not establish that a human authorized the action. [PR #395](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/395). *Metadata 2026-12-19: 4 stars · created 2026-07-18 · last commit 2026-12-12.*
+
 - [glance-scanner](https://github.com/glance-labs/glance-scanner) - MIT scanner for hidden instructions and unsafe agent configuration. Local inspection of supplied files is distinct from repository downloads and code-analysis modes that may fetch rules or send package metadata to external services. [PR #394](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/394). *Metadata 2026-12-19: 2 stars · created 2026-12-04 · last commit 2026-12-17.*
 
 - [camelguard](https://github.com/aniketatgithub/camelguard) - MIT independent implementation of CaMeL-style planning and information-flow controls for MCP agents. Fixes a plan before tool results arrive and tracks labels through execution. Demonstrations with a simulated extractor do not validate real-model behavior. [PR #393](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/393). *Metadata 2026-12-19: 0 stars · created 2026-12-15 · last commit 2026-12-19.*
