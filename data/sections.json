@@ -9965,6 +9965,18 @@
         },
         {
           "kind": "awesome_list",
+          "name": "Awesome Agent Reliability",
+          "desc": "Maps agent failure modes to evaluation methods, security controls, sandboxing, recovery tools, incident reports and standards.",
+          "repo": "swarmproof/awesome-agent-reliability",
+          "license": "CC0-1.0",
+          "metrics": {
+            "stars": 3,
+            "updated": "2026-12-19",
+            "snapshot": "2026-12-19"
+          }
+        },
+        {
+          "kind": "awesome_list",
           "name": "Awesome LLMSecOps",
           "repo": "wearetyomsmnv/Awesome-LLMSecOps",
           "desc": "Resource directory covering LLM architecture, operations, threat modeling, and security; no root license was found.",
