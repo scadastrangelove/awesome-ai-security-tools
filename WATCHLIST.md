@@ -34,6 +34,10 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [AgentShield MCP (233333hi)](https://github.com/233333hi/agentshield-mcp) - MIT local Python scanner for suspicious prompts, tool metadata and secrets. The inspected redaction path substitutes markers for matched secrets; it does not demonstrate reversible PII tokenization. Separate from affaan-m/agentshield. [PR #369](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/369). *Metadata 2026-12-19: 0 stars · created 2026-12-11 · last commit 2026-12-16.*
+
+- [AgentOps Guard](https://github.com/233333hi/agentops-guard) - MIT local HTTP proxy with policy checks on recognized MCP tool-call payloads and usage limits. Rules apply only to traffic sent through the proxy; argument checks do not isolate the filesystem or process. [PR #369](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/369). *Metadata 2026-12-19: 0 stars · created 2026-12-11 · last commit 2026-12-11.*
+
 - [honeyfs](https://github.com/referefref/honeyfs) - GPL-3.0-or-later generator of synthetic filesystem content for deception environments. Supports deterministic offline generation and optional local or hosted language models. Generates decoy content, not a complete honeypot service. [PR #368](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/368). *Metadata 2026-12-19: 9 stars · created 2023-12-05 · last commit 2026-12-12.*
 
 - [MeeCeePeeSee](https://github.com/referefref/meeceepee) - Apache-2.0 experimental MCP honeypot for recording client interactions with decoy tools and synthetic credentials. Single-commit prototype; isolate deployments and treat captured arguments as sensitive. [PR #368](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/368). *Metadata 2026-12-19: 0 stars · created 2026-11-13 · last commit 2026-11-13.*
