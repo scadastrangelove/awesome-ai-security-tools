@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [Ocellus](https://github.com/ccobcode/ocellus) - Early AGPL-3.0 security assessment platform with model-assisted evidence review. Requires a substantial containerized environment and provider configuration. Assessment context may reach external models. Authorized use only; reported accuracy is unverified. [PR #391](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/391). *Metadata 2026-12-19: 6 stars · created 2026-12-15 · last commit 2026-12-19.*
+
 - [hushout](https://github.com/Nivethan1/hushout) - MIT Claude Code hooks that mask recognized secrets in successful tool output and screen prompts. Failed calls, timeouts and separate history or telemetry sinks can still expose original values. [PR #390](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/390). *Metadata 2026-12-19: 1 star · created 2026-12-07 · last commit 2026-12-18.*
 
 - [AgentTaint](https://github.com/Marouane2005/AgentTaint) - Apache-2.0 research proxy for tracing the inferred origin of MCP arguments and applying Cedar policies. Limited to routed stdio calls; replay evaluations do not establish that inferred provenance proves user authorization. [PR #386](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/386). *Metadata 2026-12-19: 3 stars · created 2026-11-13 · last commit 2026-12-18.*
