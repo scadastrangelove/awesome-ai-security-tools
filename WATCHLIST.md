@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [Axivow](https://github.com/UzJu/Axivow) - MIT inventory and policy platform for agents, skills and MCP configurations. Policy delivery does not prove endpoint enforcement; the optional gateway sees only routed traffic. Default Compose uses plaintext HTTP/gRPC for trusted networks. [PR #417](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/417). *Metadata 2026-12-19: 18 stars · created 2026-10-31 · last commit 2026-12-19.*
+
 - [AgentWhy](https://github.com/karolkozer/agentwhy) - Apache-2.0 auditor for private-file access recorded in local coding-agent sessions, with optional hooks to refuse selected reads. Coverage depends on retained logs and the calls each host routes through hooks. [PR #415](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/415). *Metadata 2026-12-19: 2 stars · created 2026-09-30 · last commit 2026-12-18.*
 
 - [txguard](https://github.com/aniketatgithub/txguard) - MIT journal and recovery layer for agent tool calls. Hash checks help detect intervening edits to supported state. External effects such as delivered messages and payments cannot be rolled back by restoring a snapshot. [PR #414](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/414). *Metadata 2026-12-19: 0 stars · created 2026-12-18 · last commit 2026-12-19.*
