@@ -981,6 +981,26 @@
                 "updated": "2026-11-14",
                 "snapshot": "2026-11-14"
               }
+            },
+            {
+              "name": "QuorumProof Verify & MCP",
+              "repo": "Quorum-Proof/quorumproof-verify",
+              "org": "QuorumProof",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "desc": "MIT offline SHA-256 and Ed25519 evidence-bundle verifier CLI and decimal rounding parity checker paired with a free read-only Streamable HTTP MCP server (com.quorumproof/quorumproof-mcp) for live domain DNS/DMARC/SPF/CAA/DNSSEC posture audits.",
+              "sources": [
+                {
+                  "label": "MCP docs",
+                  "url": "https://quorumproof.com/docs/"
+                },
+                {
+                  "label": "Glama connector",
+                  "url": "https://glama.ai/mcp/connectors/com.quorumproof/quorumproof-mcp"
+                }
+              ]
             }
           ]
         },
