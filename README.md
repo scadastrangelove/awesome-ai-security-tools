@@ -9,7 +9,7 @@
 
 **Type legend:** 🟢 public source / open-source · 🔬 research (paper / benchmark / dataset / framework) · 🟠 commercial with open components · ⚠️ restrictive, non-commercial, or unclear/no license — check before use.
 
-GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-09. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
+GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-19. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
 
 ---
 
@@ -622,6 +622,7 @@ AI agents for SOC alert triage, investigation, and incident response.
 - **[AttackGen](https://github.com/mrwadams/attackgen)** 🟢 — LLM-driven incident-response scenario generator using MITRE ATT&CK + ATLAS. *(★ 1,254 · updated 2026-10-09)*
 - **[Google Security Operations and Threat Intelligence MCP Server](https://github.com/google/mcp-security)** 🟢 — MCP servers and packages that let MCP clients access Google Security Operations, SOAR, Google Threat Intelligence, and Security Command Center for investigation, hunting, and security automation workflows. *(Google Cloud)* — **note:** integration layer rather than an MCP-defense tool; requires Google credentials and access to the connected security products/services. *(★ 532 · updated 2026-10-06)*
   - **Related:** [MCP_Security](https://github.com/fr0gger/MCP_Security) · [Vigil SOC](https://github.com/Vigil-SOC/vigil)
+- **[Wazuh MCP Server](https://github.com/alokemajumder/Wazuh-MCP-Server)** 🟢 — MCP server exposing Wazuh SIEM/XDR to AI assistants for alert triage, vulnerability and compliance queries, threat hunting, and confirmation-gated active response on Wazuh 4.8–4.14 and 5.0. *(★ 305 · updated 2026-12-19)*
 - **[ExCyTIn-Bench (SecRL)](https://github.com/microsoft/SecRL)** 🟢🔬 — ICML 2026 benchmark for evaluating LLM agents on cyber-threat investigation and threat hunting through security question-answering over eight anonymized incident databases. *(Microsoft)* — **note:** evaluation requires model-provider credentials, Dockerized MySQL incident databases, and roughly 10 GB for the standard eight-container setup (up to 33 GB for the combined database). *(★ 159 · updated 2026-08-27)*
   - **Related:** [CTIBench](https://github.com/maveryn/cti-bench) · [Google Security Operations MCP](https://github.com/google/mcp-security)
 

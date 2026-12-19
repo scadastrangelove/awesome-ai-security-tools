@@ -6672,6 +6672,19 @@
           }
         },
         {
+          "name": "Wazuh MCP Server",
+          "repo": "alokemajumder/Wazuh-MCP-Server",
+          "desc": "MCP server exposing Wazuh SIEM/XDR to AI assistants for alert triage, vulnerability and compliance queries, threat hunting, and confirmation-gated active response on Wazuh 4.8–4.14 and 5.0.",
+          "status": [
+            "open_source"
+          ],
+          "metrics": {
+            "stars": 305,
+            "updated": "2026-12-19",
+            "snapshot": "2026-12-19"
+          }
+        },
+        {
           "name": "ExCyTIn-Bench (SecRL)",
           "repo": "microsoft/SecRL",
           "org": "Microsoft",
