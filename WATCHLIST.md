@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [ProdSeal](https://github.com/0xheycat/prodseal) - MIT preflight checks for agent-assisted development, with a Node.js CLI, SARIF and an agent skill. Static source checks are separate from the optional DOM audit, which launches a browser and loads the page. [PR #349](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/349). *Metadata 2026-12-19: 1 star · created 2026-12-08 · last commit 2026-12-18.*
+
 - [workrr trust certify](https://github.com/workrr-trust/certify) - Apache-2.0 verifier for signed checks of agent skills, MCP servers and instruction files. The root Action verifies only; separate workflows sign. Public scans stop at Scanned. Tested includes a digest-matched report from the maintainer's own CI, not an independent trial or a guarantee of safety. [PR #317](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/317). *Metadata 2026-12-19: 0 stars · created 2026-10-19 · last commit 2026-11-10.*
 
 - [NullClear](https://github.com/Nullclear-Protocol/nullclear) - MIT SDK and MCP client for screening on-chain transactions explicitly routed through NullClear. Hosted checks send transaction context to the service; paid features and configurable fail-open or fail-closed RPC timeouts apply. Other transaction paths remain outside the guard. [PR #315](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/315). *Metadata 2026-12-19: 4 stars · created 2026-10-14 · last commit 2026-12-18.*
