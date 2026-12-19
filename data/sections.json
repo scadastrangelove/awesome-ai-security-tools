@@ -6455,6 +6455,27 @@
           }
         },
         {
+          "name": "Wazuh MCP Server",
+          "desc": "Connects MCP clients to Wazuh for alert triage, threat investigation, compliance queries and optional active response.",
+          "status": [
+            "open_source"
+          ],
+          "note": "**Caveat:** restrict access to sensitive SOC data and grant write scopes separately. The configurable `confirm=true` check defaults on in production and off elsewhere; a caller-supplied flag does not establish human approval. Dispatch does not prove execution.",
+          "sources": [
+            {
+              "label": "Confirmation defaults",
+              "url": "https://github.com/alokemajumder/Wazuh-MCP-Server/blob/f3ab05d20d35b2d656155282ccf871ad2f6c890c/src/wazuh_mcp_server/server.py#L2063-L2078"
+            }
+          ],
+          "repo": "alokemajumder/Wazuh-MCP-Server",
+          "license": "MIT",
+          "metrics": {
+            "stars": 305,
+            "updated": "2026-12-19",
+            "snapshot": "2026-12-19"
+          }
+        },
+        {
           "name": "Vigil SOC",
           "repo": "Vigil-SOC/vigil",
           "org": "Vigil SOC",
