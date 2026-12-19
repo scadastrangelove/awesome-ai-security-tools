@@ -2517,6 +2517,33 @@
               }
             },
             {
+              "name": "AgentSight",
+              "org": "eunomia-bpf",
+              "desc": "Correlates agent interactions with process and file events using system-level tracing, including eBPF probes at TLS library boundaries.",
+              "status": [
+                "open_source",
+                "research"
+              ],
+              "note": "**Caveat:** live eBPF capture requires Linux and elevated privileges. Traces can contain plaintext prompts, responses and credentials. Protect recordings as sensitive data; observation does not block actions.",
+              "sources": [
+                {
+                  "label": "PACMI 2025 paper",
+                  "url": "https://arxiv.org/abs/2508.02736"
+                },
+                {
+                  "label": "Capture requirements",
+                  "url": "https://github.com/eunomia-bpf/agentsight/blob/23cb283e46260e5aef9f8dc1d197f4b23d8ca2ed/agentsight-capture/README.md#L1-L14"
+                }
+              ],
+              "repo": "eunomia-bpf/agentsight",
+              "license": "MIT",
+              "metrics": {
+                "stars": 838,
+                "updated": "2026-11-30",
+                "snapshot": "2026-12-19"
+              }
+            },
+            {
               "name": "xaidr",
               "repo": "delphisecurity/xaidr",
               "org": "Delphi Security",
