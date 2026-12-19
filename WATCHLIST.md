@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [buglight](https://github.com/SpectreHQ-sec/buglight) - AGPL-3.0 research workbench for reviewing model-assisted security findings and evidence. Use only in authorized assessments. Model providers may receive assessment context; project scope settings are not an independently verified network boundary. [PR #362](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/362). *Metadata 2026-12-19: 5 stars · created 2026-12-05 · last commit 2026-12-17.*
+
 - [AI Code Security Gate](https://github.com/mohedwa1234-rgb/ai-code-security-gate) - MIT code and PR checks for secrets and injection patterns in agent-assisted development. Distinguish the public scanning engine from the metered hosted service, which receives the submitted code. [PR #360](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/360). *Metadata 2026-12-19: 1 star · created 2026-12-03 · last commit 2026-12-16.*
 
 - [Voidwall](https://github.com/adaqus/voidwall) - Apache-2.0 Rust proxy and API for inspecting LLM messages with local rules and ONNX models. Alpha: only configured guards run. The default failure policy blocks inspection errors, not content outside the enabled guards' coverage. [PR #359](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/359). *Metadata 2026-12-19: 10 stars · created 2026-10-09 · last commit 2026-12-18.*
