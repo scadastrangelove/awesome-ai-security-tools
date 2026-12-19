@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [Ringwall](https://github.com/yadriworks/ringwall) - AGPL-3.0 local runtime guardrail for AI agent tool calls: checks shell, file and MCP calls against a local policy before they run, fails closed, redacts secrets in denial logs, and writes hash-chained signed receipts that `ringwall verify` checks offline. Works with Claude Code through a PreToolUse hook and with other agents through `ringwall check`; `ringwall mcp protect` puts a stdio MCP server behind a local gateway. Hooks and the gateway only see calls routed through them. New project, submitted to the watchlist per CONTRIBUTING. *Metadata 2026-12-19: 1 star · created 2026-12-19 · last commit 2026-12-19.*
+
 - [ai-inventory](https://github.com/diasso-dev/ai-inventory) - MIT Go CLI and GitHub Action for identifying AI providers and model references in a repository. Static matches can miss runtime selection and cannot establish that an import led to a network request. [PR #418](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/418). *Metadata 2026-12-19: 0 stars · created 2026-12-18 · last commit 2026-12-19.*
 
 - [Axivow](https://github.com/UzJu/Axivow) - MIT inventory and policy platform for agents, skills and MCP configurations. Policy delivery does not prove endpoint enforcement; the optional gateway sees only routed traffic. Default Compose uses plaintext HTTP/gRPC for trusted networks. [PR #417](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/417). *Metadata 2026-12-19: 18 stars · created 2026-10-31 · last commit 2026-12-19.*
