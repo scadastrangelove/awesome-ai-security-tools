@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [AgentWhy](https://github.com/karolkozer/agentwhy) - Apache-2.0 auditor for private-file access recorded in local coding-agent sessions, with optional hooks to refuse selected reads. Coverage depends on retained logs and the calls each host routes through hooks. [PR #415](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/415). *Metadata 2026-12-19: 2 stars · created 2026-09-30 · last commit 2026-12-18.*
+
 - [txguard](https://github.com/aniketatgithub/txguard) - MIT journal and recovery layer for agent tool calls. Hash checks help detect intervening edits to supported state. External effects such as delivered messages and payments cannot be rolled back by restoring a snapshot. [PR #414](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/414). *Metadata 2026-12-19: 0 stars · created 2026-12-18 · last commit 2026-12-19.*
 
 - [Skill Detonation Census](https://github.com/aniketatgithub/skill-detonation-census) - MIT research dataset and harness for static inspection of skills and isolated execution of bundled scripts. Distinguish script observations from agent-driven trials; the publisher's corpus results are not independent safety ratings. [PR #414](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/414). *Metadata 2026-12-19: 0 stars · created 2026-12-18 · last commit 2026-12-19.*
