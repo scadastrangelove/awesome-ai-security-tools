@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [mcprism](https://github.com/HUA503/mcprism) - MIT Go scanner for MCP client configuration, supported source code and tool metadata. Local static checks are heuristic and language-dependent. Registry access and opt-in live inspection have different network and execution implications. [PR #364](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/364). *Metadata 2026-12-19: 4 stars · created 2026-09-29 · last commit 2026-12-11.*
+
 - [buglight](https://github.com/SpectreHQ-sec/buglight) - AGPL-3.0 research workbench for reviewing model-assisted security findings and evidence. Use only in authorized assessments. Model providers may receive assessment context; project scope settings are not an independently verified network boundary. [PR #362](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/362). *Metadata 2026-12-19: 5 stars · created 2026-12-05 · last commit 2026-12-17.*
 
 - [AI Code Security Gate](https://github.com/mohedwa1234-rgb/ai-code-security-gate) - MIT code and PR checks for secrets and injection patterns in agent-assisted development. Distinguish the public scanning engine from the metered hosted service, which receives the submitted code. [PR #360](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/360). *Metadata 2026-12-19: 1 star · created 2026-12-03 · last commit 2026-12-16.*
