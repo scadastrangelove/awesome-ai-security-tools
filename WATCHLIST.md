@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [Layer Guard](https://github.com/ztxtech/layer-guard) - MIT pre-write hook for file placement rules and optional MCP receipts. Coverage depends on supported native write tools; shell writes can bypass category checks. The optional macOS process sandbox is a separate mode. [PR #379](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/379). *Metadata 2026-12-19: 1 star · created 2026-12-12 · last commit 2026-12-19.*
+
 - [contract-gate](https://github.com/Lyrapower/contract-gate) - MIT offline checker for recorded tool-call traces, including approval order, retry identifiers and artifact verification. It checks recorded values and path strings after execution; missing events and filesystem identity remain outside its scope. [PR #372](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/372). *Metadata 2026-12-19: 0 stars · created 2026-12-08 · last commit 2026-12-17.*
 
 - [aicordon](https://github.com/inola-ai/aicordon) - Apache-2.0 Python package for indirect prompt-injection detection. Picket checks signatures locally; Intent sends text to the hosted Inola API and requires a key. The repository has moved to inola-ai. [PR #371](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/371). *Metadata 2026-12-19: 1 star · created 2026-08-01 · last commit 2026-12-03.*
