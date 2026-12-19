@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [SkillAttest](https://github.com/SaqibMehdi123/SkillAttest) - Apache-2.0 Python CLI and GitHub Action that scans agent skills (SKILL.md), Claude Code plugins and MCP configs with 28 static rules, runs a skill's own test suite in a Linux-namespace sandbox (Docker on macOS and Windows), and signs certificates (Ed25519 or keyless Sigstore) that `verify` checks against a content hash and a revocation list. Detection is pattern-based, and its published benchmark corpus was written by the same authors as the rules. The optional `--deep` review sends skill files to the chosen LLM provider, and `verify` fetches the project's revocation list unless `--no-revocations` is set. *Metadata 2026-12-19: 3 stars · created 2026-12-04 · last commit 2026-12-19.*
+
 - [ai-inventory](https://github.com/diasso-dev/ai-inventory) - MIT Go CLI and GitHub Action for identifying AI providers and model references in a repository. Static matches can miss runtime selection and cannot establish that an import led to a network request. [PR #418](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/418). *Metadata 2026-12-19: 0 stars · created 2026-12-18 · last commit 2026-12-19.*
 
 - [Axivow](https://github.com/UzJu/Axivow) - MIT inventory and policy platform for agents, skills and MCP configurations. Policy delivery does not prove endpoint enforcement; the optional gateway sees only routed traffic. Default Compose uses plaintext HTTP/gRPC for trusted networks. [PR #417](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/417). *Metadata 2026-12-19: 18 stars · created 2026-10-31 · last commit 2026-12-19.*
