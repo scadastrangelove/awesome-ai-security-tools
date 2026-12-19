@@ -5899,6 +5899,20 @@
             "updated": "2026-11-14",
             "snapshot": "2026-11-14"
           }
+        },
+        {
+          "name": "PR Security Review MCP",
+          "repo": "qordjr2037-ctrl/pr-security-review-mcp",
+          "desc": "Zero-dependency local stdio MCP server and browser diff scanner that detects 18 static OWASP/CWE patterns (SQLi, SSRF, XSS, secrets, unsafe deserialization, auth bypass) in unified Git diffs before PR merge.",
+          "note": "static pattern-based triage; pair with full SAST/DAST for deep dataflow analysis.",
+          "status": [
+            "open_source"
+          ],
+          "metrics": {
+            "stars": 1,
+            "updated": "2026-12-19",
+            "snapshot": "2026-12-19"
+          }
         }
       ]
     },
