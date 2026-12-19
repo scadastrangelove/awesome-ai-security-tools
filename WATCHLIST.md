@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [WithHuman](https://github.com/BobWithHuman/withhuman-core) - MIT runtime for comparing routed tool calls with session intent. Compose starts in shadow mode without blocking. Decision options include a local model and hosted Jev; external inference can receive partially masked context. Personal mode can use rules alone without a key. [PR #382](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/382). *Metadata 2026-12-19: 21 stars · created 2026-09-30 · last commit 2026-12-13.*
+
 - [Webin AgentRules Guard](https://github.com/webinstudio-plugins/webin-agent-rules-guard) - MIT scanner for hidden Unicode, suspicious instructions and secrets in coding-agent rules and skills. Pattern checks can miss context; inspect SARIF snippets for residual sensitive text before sharing. [PR #381](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/381). *Metadata 2026-12-19: 0 stars · created 2026-12-13 · last commit 2026-12-15.*
 
 - [AgentShield Local AI Config Scanner](https://github.com/Aa8601213213/offline-pro-tools/blob/main/agentshield-scanner.html) - MIT browser-based static checks of agent instructions and MCP configurations. Review the standalone HTML and use sanitized examples. Distinct from other AgentShield projects and the separately advertised paid CLI. [PR #380](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/380). *Metadata 2026-12-19: 0 stars · created 2026-12-12 · last commit 2026-12-13.*
