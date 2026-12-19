@@ -6717,6 +6717,27 @@
           }
         },
         {
+          "name": "pfSense MCP Server",
+          "desc": "Connects MCP clients to pfSense firewalls through the pfSense REST API v2 to inspect and change rules, NAT, aliases, VPN and DHCP/DNS, including IP blocking for incident containment.",
+          "status": [
+            "open_source"
+          ],
+          "note": "**Caveat:** gives an agent write access to a perimeter firewall, where a bad change can drop traffic or cut off management access; `MCP_READ_ONLY=true` exposes only read tools. Deletes and bulk blocks require `confirm=true`, a caller-supplied flag that does not establish human approval; creates and updates are rate-limited but apply without confirmation. Depends on the third-party pfSense-pkg-RESTAPI package, which is in maintenance mode.",
+          "sources": [
+            {
+              "label": "Confirmation gate",
+              "url": "https://github.com/alokemajumder/pfsense-mcp-server/blob/3502fe10821a6d22b91e5874e27b875d33c83aa5/src/pfsense_mcp_server/guardrails.py#L651-L655"
+            }
+          ],
+          "repo": "alokemajumder/pfsense-mcp-server",
+          "license": "MIT",
+          "metrics": {
+            "stars": 130,
+            "updated": "2026-12-19",
+            "snapshot": "2026-12-19"
+          }
+        },
+        {
           "name": "Vigil SOC",
           "repo": "Vigil-SOC/vigil",
           "org": "Vigil SOC",
