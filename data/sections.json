@@ -1633,6 +1633,35 @@
               }
             },
             {
+              "name": "Airgap",
+              "desc": "Rust CLI and MCP server for running coding-agent builds, tests and PR checks in disposable cloud microVMs or local Docker containers.",
+              "status": [
+                "open_source"
+              ],
+              "flags": [
+                "early_stage",
+                "heavy_runtime"
+              ],
+              "license": "MIT OR Apache-2.0",
+              "note": "**Caveat:** cloud backends require credentials and receive the selected files. Network egress defaults to open. Local Docker shares the host kernel. Optional hosted prompt analysis sends text to a model provider; heuristic redaction can miss secrets.",
+              "sources": [
+                {
+                  "label": "Network defaults",
+                  "url": "https://github.com/dhruvil-codes/airgap/blob/20a162a8628d11b51541769d8a4a50e4ef42ab44/src/network.rs#L1-L37"
+                },
+                {
+                  "label": "File selection and backends",
+                  "url": "https://github.com/dhruvil-codes/airgap/blob/20a162a8628d11b51541769d8a4a50e4ef42ab44/README.md#L100-L112"
+                }
+              ],
+              "repo": "dhruvil-codes/airgap",
+              "metrics": {
+                "stars": 34,
+                "updated": "2026-12-18",
+                "snapshot": "2026-12-19"
+              }
+            },
+            {
               "name": "GitHub Agentic Workflows",
               "repo": "github/gh-aw",
               "org": "GitHub",
