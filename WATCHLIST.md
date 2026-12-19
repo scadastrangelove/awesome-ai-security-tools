@@ -558,6 +558,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Reference Candidates
 
+- [Agent Safety Arena](https://github.com/finogeeks/agent-safety-arena) - Windows agent safety scenarios, configurations and recorded results comparing built-in isolation with FinShield. The publisher develops FinShield; results are configuration-specific, not independent certification. No root license found for reuse of the materials. [PR #361](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/361). *Metadata 2026-12-19: 1 star · created 2026-10-28 · last commit 2026-12-18.*
+
 - [Memory Poisoning Lab](https://github.com/RishabhPande/memory-poison-lab) - MIT Python teaching range for synthetic persistent-memory poisoning and repair on reference, ChromaDB and sqlite-vec stores. Watch as an early educational artifact with little independent adoption. The agent is scripted and deterministic: outcomes demonstrate supplied scenarios and origin-filtering rules, not real-LLM safety or a production security boundary. Trusted origin labels must be supplied correctly; the Chroma backend downloads an embedding model on first use, unlike the dependency-free reference path. [Scripted agent](https://github.com/RishabhPande/memory-poison-lab/blob/3a1f5a2e5af7795a899747890d52a245131b5385/mpolab/agent.py). [Suggestion #234](https://github.com/scadastrangelove/awesome-ai-security-tools/issues/234). *Metadata 2026-11-24: 1 star · created 2026-10-31 · last commit 2026-11-14.*
 
 
