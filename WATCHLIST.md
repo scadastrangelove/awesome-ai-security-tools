@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [NoFly](https://github.com/nofly-org/agent) - Apache-2.0 scanner and hooks for coding-agent configurations and activity. Hook errors fail open unless strict handling is enabled. Package lookups can contact OSV; optional commercial checks use the vendor service. Coverage depends on host integration. [PR #366](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/366). *Metadata 2026-12-19: 8 stars · created 2026-07-14 · last commit 2026-12-18.*
+
 - [AuditRadar MCP](https://github.com/compserver66/auditradar-mcp) - MIT MCP client for hosted security reviews of websites and public repositories and for vulnerability intelligence. The service receives submitted resource identifiers and parameters. Its retention practices cannot be verified from the client. [PR #365](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/365). *Metadata 2026-12-19: 0 stars · created 2026-12-10 · last commit 2026-12-13.*
 
 - [mcprism](https://github.com/HUA503/mcprism) - MIT Go scanner for MCP client configuration, supported source code and tool metadata. Local static checks are heuristic and language-dependent. Registry access and opt-in live inspection have different network and execution implications. [PR #364](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/364). *Metadata 2026-12-19: 4 stars · created 2026-09-29 · last commit 2026-12-11.*
