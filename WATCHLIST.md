@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [aicordon](https://github.com/inola-ai/aicordon) - Apache-2.0 Python package for indirect prompt-injection detection. Picket checks signatures locally; Intent sends text to the hosted Inola API and requires a key. The repository has moved to inola-ai. [PR #371](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/371). *Metadata 2026-12-19: 1 star · created 2026-08-01 · last commit 2026-12-03.*
+
 - [EXSPEEDITE TMS Voice Policy Gate](https://github.com/stjmelliott/tms-voice-policy-gate) - MIT JavaScript policy evaluator for role, office and approval checks in a transport-management voice agent. The host must authenticate users, supply trusted context and enforce the returned decisions on the server. [PR #370](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/370). *Metadata 2026-12-19: 0 stars · created 2026-12-11 · last commit 2026-12-19.*
 
 - [AgentShield MCP (233333hi)](https://github.com/233333hi/agentshield-mcp) - MIT local Python scanner for suspicious prompts, tool metadata and secrets. The inspected redaction path substitutes markers for matched secrets; it does not demonstrate reversible PII tokenization. Separate from affaan-m/agentshield. [PR #369](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/369). *Metadata 2026-12-19: 0 stars · created 2026-12-11 · last commit 2026-12-16.*
