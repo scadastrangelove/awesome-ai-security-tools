@@ -934,6 +934,31 @@
               }
             },
             {
+              "name": "Verovo",
+              "desc": "Audits local agent usage records and control receipts for anomalous charges, missing stop confirmations and spend recorded after a stop.",
+              "status": [
+                "open_source"
+              ],
+              "note": "**Caveat:** retrospective checks depend on log coverage, pricing data and recorded control decisions. They cannot stop payments or establish that every action was authorized.",
+              "sources": [
+                {
+                  "label": "Post-stop checks",
+                  "url": "https://github.com/roy-tong/Verovo/blob/d999292ff747ef63b71e64f9863070a52e27196a/healthcheck/verovo_healthcheck/control_coverage.py#L94-L118"
+                },
+                {
+                  "label": "Receipt scope",
+                  "url": "https://github.com/roy-tong/Verovo/blob/d999292ff747ef63b71e64f9863070a52e27196a/healthcheck/verovo_healthcheck/control_receipt.py#L15-L37"
+                }
+              ],
+              "repo": "roy-tong/Verovo",
+              "license": "MIT",
+              "metrics": {
+                "stars": 368,
+                "updated": "2026-12-18",
+                "snapshot": "2026-12-19"
+              }
+            },
+            {
               "name": "cfgaudit",
               "repo": "cfgaudit/cfgaudit",
               "desc": "Local deterministic CLI auditing coding-agent permissions, hooks, MCP configuration, instruction files and skills, with JSON/SARIF findings.",
