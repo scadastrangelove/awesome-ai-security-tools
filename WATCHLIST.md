@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [AuditRadar MCP](https://github.com/compserver66/auditradar-mcp) - MIT MCP client for hosted security reviews of websites and public repositories and for vulnerability intelligence. The service receives submitted resource identifiers and parameters. Its retention practices cannot be verified from the client. [PR #365](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/365). *Metadata 2026-12-19: 0 stars · created 2026-12-10 · last commit 2026-12-13.*
+
 - [mcprism](https://github.com/HUA503/mcprism) - MIT Go scanner for MCP client configuration, supported source code and tool metadata. Local static checks are heuristic and language-dependent. Registry access and opt-in live inspection have different network and execution implications. [PR #364](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/364). *Metadata 2026-12-19: 4 stars · created 2026-09-29 · last commit 2026-12-11.*
 
 - [buglight](https://github.com/SpectreHQ-sec/buglight) - AGPL-3.0 research workbench for reviewing model-assisted security findings and evidence. Use only in authorized assessments. Model providers may receive assessment context; project scope settings are not an independently verified network boundary. [PR #362](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/362). *Metadata 2026-12-19: 5 stars · created 2026-12-05 · last commit 2026-12-17.*
