@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [SkillGuard (abdullahayyad)](https://github.com/abdullahayyad/skillguard) - MIT static scanner for agent skills with a lock file for reviewing changes. Optional model review can send skill contents to Anthropic. A matching lock file does not establish that the original skill is safe. [PR #410](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/410). *Metadata 2026-12-19: 0 stars · created 2026-12-13 · last commit 2026-12-17.*
+
 - [Raivana](https://github.com/michaelcgood/raivana) - Apache-2.0 analyzer for combinations of MCP capabilities that bring private data, untrusted input and outbound access into one session. Profiles and heuristics estimate possible flows; the generated hook uses tool identity and session history rather than inspecting every argument. [PR #409](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/409). *Metadata 2026-12-19: 0 stars · created 2026-11-18 · last commit 2026-12-19.*
 
 - [Detonix](https://github.com/osaljehani/detonix) - Apache-2.0 analyzer comparing Claude Code skill and plugin runs in Firecracker microVMs against a clean baseline. Live analysis requires Linux/KVM and an Anthropic key; inference requests leave the machine. A clean run describes the tested scenario only. [PR #408](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/408). *Metadata 2026-12-19: 0 stars · created 2026-12-16 · last commit 2026-12-18.*
