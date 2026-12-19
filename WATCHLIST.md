@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [AI Code Security Gate](https://github.com/mohedwa1234-rgb/ai-code-security-gate) - MIT code and PR checks for secrets and injection patterns in agent-assisted development. Distinguish the public scanning engine from the metered hosted service, which receives the submitted code. [PR #360](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/360). *Metadata 2026-12-19: 1 star · created 2026-12-03 · last commit 2026-12-16.*
+
 - [Voidwall](https://github.com/adaqus/voidwall) - Apache-2.0 Rust proxy and API for inspecting LLM messages with local rules and ONNX models. Alpha: only configured guards run. The default failure policy blocks inspection errors, not content outside the enabled guards' coverage. [PR #359](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/359). *Metadata 2026-12-19: 10 stars · created 2026-10-09 · last commit 2026-12-18.*
 
 - [Dexmond MCP Server](https://github.com/Dexmond-Technologies/dexmond-sdk) - MIT MCP client and SDKs for commercial security checks including MCP metadata review and data-loss detection. Most checks require a key and send submitted data to Dexmond; the local transport does not make the hosted detectors independently inspectable. [PR #358](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/358). *Metadata 2026-12-19: 0 stars · created 2026-12-04 · last commit 2026-12-19.*
