@@ -32,7 +32,19 @@ PR and issue follow-up: 2026-11-24, eight watchlist candidates from PRs #272, #2
 
 Research additions: 2026-11-30, fourteen candidates from a category-by-category review. Metadata below applies only to these entries; no candidate code, workflows or model weights were run.
 
+Research additions: 2026-12-19, five candidates from a review across all categories. This was a static review of public documentation, metadata and selected source files. No third-party code or models were run.
+
 ## Candidates
+
+- [FuzzAgent](https://github.com/FuzzAnything/FuzzAgent) - Dual-licensed (AGPL-3.0-only or commercial) research system for agent-assisted testing of C/C++ libraries. Docker and a model provider are required. Revisit when the [authors' comparisons](https://arxiv.org/abs/2605.14431) have independent replication at comparable cost and compute budgets. *Metadata 2026-12-19: 21 stars · created 2026-10-28 · last commit 2026-11-27.*
+
+- [MISP MCP](https://github.com/MISP/misp-mcp) - Read-only MCP interface to MISP events, attributes and taxonomies. The README and [package metadata](https://github.com/MISP/misp-mcp/blob/3d033828a78b6b3cb2292b255c8d2ad093c1bee5/pyproject.toml) declare AGPL-3.0-or-later; there is no separate root license file. Revisit with further maintenance or documented use of scoped access to sensitive intelligence. *Metadata 2026-12-19: 18 stars · created 2026-04-01 · last commit 2026-04-05.*
+
+- [Rosetta](https://github.com/HACKE-RC/rosetta) - LoRA adapter for making Ghidra output more readable, with differential execution checks. The [adapter](https://huggingface.co/rexion-ai/rosetta) and [base model](https://huggingface.co/thinkingmachines/Inkling-2-Mini) declare Apache-2.0. Revisit this young project after independent evaluation of behavioral equivalence on new samples with pinned versions. *Metadata 2026-12-19: 74 stars · created 2026-12-03 · last commit 2026-12-09.*
+
+- [Horizon Prompt Injection Guard Small](https://huggingface.co/Horizon-Labs/prompt-injection-guard-small) - Apache-2.0 multilingual classifier for direct and indirect prompt injection, with Safetensors and ONNX exports. The [model card](https://huggingface.co/Horizon-Labs/prompt-injection-guard-small/blob/e06f9626dc214338093993e1ac7a6bc687b1a555/README.md) reports 37 of 72 injections detected on one held-out tool-output split for small v2.7. Revisit after independent comparisons on long documents and benign multilingual tool output. *Metadata 2026-12-19: Hugging Face · open access · 13,449 downloads · updated 2026-12-09.*
+
+- [HoneyMCP](https://github.com/barvhaim/HoneyMCP) - FastMCP middleware that adds decoy tools and records calls, arguments and session metadata. Dynamic generation uses an LLM; a static catalog is available. The license notice specifies Apache-2.0. Revisit with false-positive data for normal agent exploration and guidance on handling sensitive logged arguments. *Metadata 2026-12-19: 28 stars · created 2026-01-30 · last commit 2026-08-06.*
 
 - [ai-inventory](https://github.com/diasso-dev/ai-inventory) - MIT Go CLI and GitHub Action for identifying AI providers and model references in a repository. Static matches can miss runtime selection and cannot establish that an import led to a network request. [PR #418](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/418). *Metadata 2026-12-19: 0 stars · created 2026-12-18 · last commit 2026-12-19.*
 
