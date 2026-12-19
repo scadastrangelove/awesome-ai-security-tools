@@ -34,6 +34,8 @@ Research additions: 2026-11-30, fourteen candidates from a category-by-category 
 
 ## Candidates
 
+- [OpenViking Cockpit provider auditor](https://github.com/sovergarden-dev/openviking-cockpit/blob/main/monitor/provider_security_auditor.py) - MIT component for checking provider transport and behavioral boundaries in OpenViking. Active tests contact the configured model endpoint and can use credentials. Use synthetic data; verdicts are not a security certification. [PR #402](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/402). *Metadata 2026-12-19: 3 stars · created 2026-10-17 · last commit 2026-12-16.*
+
 - [agent-undo](https://github.com/ridloabelian/agent-undo) - MIT MCP proxy and SDK for policy checks and delayed execution. Restoring an executed action requires a supported snapshot or compensating handler. Mock adapters do not establish rollback for real external services. [PR #398](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/398). *Metadata 2026-12-19: 0 stars · created 2026-11-21 · last commit 2026-12-17.*
 
 - [mcp-scope](https://github.com/sambstudio/mcp-scope) - MIT stdio proxy with tool policies, argument constraints and approval prompts. Folder checks compare resolved path strings rather than filesystem identities; symlinks and the server process require separate controls. [PR #397](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/397). *Metadata 2026-12-19: 0 stars · created 2026-12-15 · last commit 2026-12-16.*
