@@ -3594,6 +3594,16 @@
                 "updated": "2026-11-09",
                 "snapshot": "2026-11-14"
               }
+            },
+            {
+              "name": "Skylos",
+              "repo": "duriantaco/skylos",
+              "desc": "Hooks for Claude Code, Codex and Cursor that check package installs against the public registry and block reads of files holding secrets, plus a CLI check that fails a branch when an agent deleted or skipped tests.",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "note": "**Caveat:** Core checks run locally with no model or account. Dependency checks send package names to public registries and OSV, the CLI asks PyPI for the latest version unless `SKYLOS_NO_TELEMETRY` is set or it runs in CI, and the optional `skylos agent` commands send code to the model provider you configure."
             }
           ]
         }
