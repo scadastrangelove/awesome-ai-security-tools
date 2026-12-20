@@ -1134,24 +1134,33 @@
               }
             },
             {
-              "name": "QuorumProof Verify & MCP",
+              "name": "QuorumProof Verify",
               "repo": "Quorum-Proof/quorumproof-verify",
               "org": "QuorumProof",
               "status": [
                 "open_source"
               ],
               "license": "MIT",
-              "desc": "MIT offline SHA-256 and Ed25519 evidence-bundle verifier CLI and decimal rounding parity checker paired with a free read-only Streamable HTTP MCP server (com.quorumproof/quorumproof-mcp) for live domain DNS/DMARC/SPF/CAA/DNSSEC posture audits.",
+              "flags": [
+                "early_stage"
+              ],
+              "desc": "Offline Python CLI and stdlib-only stdio MCP server verifying SHA-256 release manifests with POSIX dir_fd/O_NOFOLLOW symlink checks, hash-chained evidence bundles (optional Ed25519/SLH-DSA signatures), and exact decimal/multiset reconciliation.",
+              "note": "**Scope & data flow:** The MIT CLI and local stdio MCP server (`quorumproof-verify mcp`) run strictly offline with zero network calls, zero external data egress, and no API keys or credentials (signature verification reads only user-supplied local PEM public keys). A separate hosted Streamable HTTP service at `quorumproof.com/mcp` handles external live DNS/DMARC/SPF/CAA/DNSSEC audits (read-only, no signup or credentials; submitted domains/inputs leave the host over HTTPS) and its server code is not part of this repository. **Agent-security use case:** Coding-agent harnesses and CI pipelines can invoke `verify_manifest_directory` over stdio to verify agent-produced workspace or release directories against `MANIFEST.sha256` while rejecting tampered artifacts, `..`/absolute path traversal, and escaping symlinks.",
               "sources": [
                 {
-                  "label": "MCP docs",
-                  "url": "https://quorumproof.com/docs/"
+                  "label": "Local stdio MCP tools",
+                  "url": "https://github.com/Quorum-Proof/quorumproof-verify/blob/b72209bbf934eb25308000aa7ee25ca2d9f0ba11/src/quorumproof_verify/mcp_server.py#L45-L114"
                 },
                 {
-                  "label": "Glama connector",
-                  "url": "https://glama.ai/mcp/connectors/com.quorumproof/quorumproof-mcp"
+                  "label": "Tamper and symlink-escape MCP tests",
+                  "url": "https://github.com/Quorum-Proof/quorumproof-verify/blob/b72209bbf934eb25308000aa7ee25ca2d9f0ba11/tests/test_mcp_server.py#L105-L250"
                 }
-              ]
+              ],
+              "metrics": {
+                "stars": 0,
+                "updated": "2026-12-19",
+                "snapshot": "2026-12-20"
+              }
             }
           ]
         },
