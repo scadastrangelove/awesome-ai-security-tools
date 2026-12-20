@@ -36,6 +36,8 @@ Research additions: 2026-12-19, five candidates from a review across all categor
 
 ## Candidates
 
+- [SoterAI SDKs](https://github.com/yashchauhan66/soterai-sdk) - Public client SDKs and local tools. PII redaction, MCP configuration audits and n8n deterministic checks can run locally without credentials. API-backed checks send submitted text to the configured endpoint (SoterAI by default); authenticated calls need an API key. [Package licenses and data flow](https://github.com/yashchauhan66/soterai-sdk/blob/da1871d94d590f6be577fbcc722a1972c1da4c04/README.md#packages--licenses): Apache-2.0 except for the MIT n8n node and MCP gateway. Revisit after broader adoption of the public SDKs. [PR #404](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/404). *Metadata 2026-12-20: 1 star · created 2026-12-19 · last commit 2026-12-19.*
+
 - [FuzzAgent](https://github.com/FuzzAnything/FuzzAgent) - Dual-licensed (AGPL-3.0-only or commercial) research system for agent-assisted testing of C/C++ libraries. Docker and a model provider are required. Revisit when the [authors' comparisons](https://arxiv.org/abs/2605.14431) have independent replication at comparable cost and compute budgets. *Metadata 2026-12-19: 21 stars · created 2026-10-28 · last commit 2026-11-27.*
 
 - [MISP MCP](https://github.com/MISP/misp-mcp) - Read-only MCP interface to MISP events, attributes and taxonomies. The README and [package metadata](https://github.com/MISP/misp-mcp/blob/3d033828a78b6b3cb2292b255c8d2ad093c1bee5/pyproject.toml) declare AGPL-3.0-or-later; there is no separate root license file. Revisit with further maintenance or documented use of scoped access to sensitive intelligence. *Metadata 2026-12-19: 18 stars · created 2026-04-01 · last commit 2026-04-05.*
