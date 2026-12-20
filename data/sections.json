@@ -3512,6 +3512,35 @@
                 "updated": "2026-11-09",
                 "snapshot": "2026-11-14"
               }
+            },
+            {
+              "name": "QAT",
+              "repo": "Yousofalali/qat",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "flags": [
+                "early_stage",
+                "license_caveat"
+              ],
+              "desc": "Local-first agent flight recorder: default-deny capability scope for mediated MCP tool calls, a signed evidence ledger, and an offline-verifiable .qat-proof bundle.",
+              "note": "**Caveat:** Apache-2.0 except the GPL-2.0-only eBPF program under crates/qat-ring0-ebpf/bpf/. Controls apply only to mediated tool calls; unmediated tools bypass QAT. The reference verifier, conformance suite and benchmarks are first-party and not independently audited; the wire format has no transparency log, freshness or revocation.",
+              "sources": [
+                {
+                  "label": "Scope and limits",
+                  "url": "https://github.com/Yousofalali/qat/blob/main/docs/THREAT_MODEL.md"
+                },
+                {
+                  "label": "Claim register",
+                  "url": "https://github.com/Yousofalali/qat/blob/main/docs/CLAIMS.md"
+                }
+              ],
+              "metrics": {
+                "stars": 1,
+                "updated": "2026-12-20",
+                "snapshot": "2026-12-20"
+              }
             }
           ]
         },
