@@ -32,6 +32,74 @@
           }
         },
         {
+          "name": "Aegis-AI",
+          "repo": "RedHatProductSecurity/aegis-ai",
+          "org": "Red Hat Product Security",
+          "desc": "Helps analysts assess CVE impact on products, suggest CWE and CVSS values and compare Red Hat and NVD severity assessments.",
+          "status": [
+            "open_source"
+          ],
+          "license": "MIT",
+          "flags": [
+            "model_dependent"
+          ],
+          "note": "**Caveat:** Review recommendations before acting on them. Use a model approved for internal data when connecting to OSIDB or RHTPA; local Ollama is supported.",
+          "metrics": {
+            "stars": 35,
+            "updated": "2026-12-18",
+            "snapshot": "2026-12-19"
+          }
+        },
+        {
+          "name": "OWASP Xpsd",
+          "repo": "OWASP/Xpsd",
+          "desc": "Go CLI and GitHub Action that use a model to assess whether reported dependency vulnerabilities are reachable and export SARIF findings.",
+          "status": [
+            "open_source"
+          ],
+          "license": "Apache-2.0",
+          "flags": [
+            "early_stage",
+            "model_dependent"
+          ],
+          "note": "**Caveat:** Model providers and logs can receive source or tool output. The optional `run_python` tool is off by default; the stock container cannot guarantee network isolation when it is enabled. Review reachability decisions before suppressing alerts.",
+          "sources": [
+            {
+              "label": "Execution and logging limits",
+              "url": "https://github.com/OWASP/Xpsd/blob/v1.0.1/SECURITY.md#L51-L65"
+            }
+          ],
+          "metrics": {
+            "stars": 102,
+            "updated": "2026-10-25",
+            "snapshot": "2026-12-19"
+          }
+        },
+        {
+          "name": "CVE Intel",
+          "repo": "Fazmin/cve-intel",
+          "desc": "Prioritizes vulnerabilities in projects, lockfiles, SBOMs and container images, with optional model-assisted explanations in a desktop app, CLI and MCP server.",
+          "status": [
+            "open_source"
+          ],
+          "license": "Apache-2.0",
+          "flags": [
+            "model_dependent"
+          ],
+          "note": "**Caveat:** The score combines vulnerability and threat feeds, not model predictions. Even with local inference, feed lookups can contact external services.",
+          "sources": [
+            {
+              "label": "Local model integration",
+              "url": "https://github.com/Fazmin/cve-intel/blob/81ee0aea68da84e753dda305c1c7d8550f0d3a0b/crates/cve-core/src/llm.rs"
+            }
+          ],
+          "metrics": {
+            "stars": 159,
+            "updated": "2026-11-28",
+            "snapshot": "2026-12-19"
+          }
+        },
+        {
           "name": "cvENGINE (AI finding triage)",
           "repo": "hevnsnt/CVEngine",
           "status": [
@@ -175,6 +243,35 @@
           }
         },
         {
+          "name": "VEX-Bench",
+          "repo": "steven1518/vex-bench",
+          "desc": "EMNLP 2026 benchmark measuring whether agents can determine and justify the applicability of dependency vulnerabilities across 75 expert-labeled Python, Java and Go cases.",
+          "status": [
+            "open_source"
+          ],
+          "license": "MIT",
+          "flags": [
+            "research",
+            "model_dependent"
+          ],
+          "note": "**Caveat:** Keep the public reference labels outside the agent's context and report the verdict and justification scores separately.",
+          "sources": [
+            {
+              "label": "EMNLP paper",
+              "url": "https://aclanthology.org/2026.emnlp-main.2615/"
+            },
+            {
+              "label": "Scoring code",
+              "url": "https://github.com/steven1518/vex-bench/blob/80cddeac3132826bfd47227ad59b2e6618a681bd/src/evaluate/metrics.py"
+            }
+          ],
+          "metrics": {
+            "stars": 19,
+            "updated": "2026-09-25",
+            "snapshot": "2026-12-19"
+          }
+        },
+        {
           "name": "ai-soc-triage-assistant",
           "repo": "pranavibunny/ai-soc-triage-assistant",
           "desc": "SOC alert triage assistant with prompt-injection guardrails, output validation, and MITRE ATT&CK mapping.",
@@ -277,10 +374,6 @@
                 {
                   "label": "aguara",
                   "url": "https://github.com/garagon/aguara"
-                },
-                {
-                  "label": "agentguard",
-                  "url": "https://github.com/GoPlusSecurity/agentguard"
                 },
                 {
                   "label": "agentic-radar",
@@ -660,6 +753,36 @@
               }
             },
             {
+              "name": "DevLab MCP Scanner",
+              "repo": "devlab-group/mcp-scanner",
+              "desc": "Scans MCP implementations, dependencies, tool descriptions and endpoint configuration with the standalone Community edition.",
+              "status": [
+                "open_source",
+                "commercial_open"
+              ],
+              "license": "Apache-2.0",
+              "flags": [
+                "commercial_features",
+                "authorized_testing_only"
+              ],
+              "note": "**Caveat:** The commercial Audit edition receives new detections first. Static analysis covers supported paths and languages. Network checks contact servers and runtime checks can execute target code in Docker; use isolated, authorized environments.",
+              "sources": [
+                {
+                  "label": "Community and Audit editions",
+                  "url": "https://github.com/devlab-group/mcp-scanner/blob/af94d6c1265ea2794c6a823da6c97958087c96c5/README.md#L57-L70"
+                },
+                {
+                  "label": "Runtime checks",
+                  "url": "https://github.com/devlab-group/mcp-scanner/blob/af94d6c1265ea2794c6a823da6c97958087c96c5/docs/analyzers/runtime-sandbox.md"
+                }
+              ],
+              "metrics": {
+                "stars": 105,
+                "updated": "2026-11-30",
+                "snapshot": "2026-12-19"
+              }
+            },
+            {
               "name": "mcp-guardian",
               "repo": "alexandriashai/mcp-guardian",
               "desc": "JS/TS library and CLI for detecting prompt injection in MCP tool descriptions and pinning tool definitions.",
@@ -684,8 +807,8 @@
             },
             {
               "name": "MCP Observatory",
-              "repo": "KryptosAI/mcp-observatory",
-              "org": "KryptosAI",
+              "repo": "clearframes/mcp-observatory",
+              "org": "ClearFrame",
               "desc": "CI-native MCP-server testing tool for schema drift, safe attack simulation, record/replay verification, health scoring, and SARIF evidence before agents depend on a server.",
               "license": "MIT",
               "note": "— **note:** the local evidence engine is open source; hosted telemetry intelligence, fleet workflows, and commercial ranking remain outside the package.",
@@ -707,9 +830,9 @@
                 }
               ],
               "metrics": {
-                "stars": 142,
-                "updated": "2026-10-01",
-                "snapshot": "2026-10-13"
+                "stars": 112,
+                "updated": "2026-12-08",
+                "snapshot": "2026-12-19"
               }
             },
             {
@@ -758,6 +881,30 @@
               }
             },
             {
+              "name": "AgentLeak",
+              "repo": "yagobski/agentleak",
+              "desc": "Audits recorded agent traces for sensitive data in tool calls, memory, inter-agent messages and logs, with masked reports and CI checks.",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "flags": [
+                "model_dependent"
+              ],
+              "note": "**Caveat:** Core checks run locally. The optional LLM judge sends content to the configured endpoint. Missing events and unrecognized values can hide leaks. Distinct from the AgentLeak research benchmark.",
+              "sources": [
+                {
+                  "label": "Optional LLM judge",
+                  "url": "https://github.com/yagobski/agentleak/blob/1d213615fb48008ac7a2e0c352bccfb28f46d32e/src/agentleak/detectors/llm_judge.py#L76-L95"
+                }
+              ],
+              "metrics": {
+                "stars": 416,
+                "updated": "2026-12-19",
+                "snapshot": "2026-12-19"
+              }
+            },
+            {
               "name": "Sunglasses",
               "repo": "sunglasses-dev/sunglasses",
               "desc": "Local input/content scanner for AI agents that checks prompts, files, media metadata, skills, and tool descriptions against pattern and mechanism-based prompt-injection, exfiltration, command-injection, and agent-threat rules.",
@@ -769,10 +916,6 @@
                 {
                   "label": "skilltotal",
                   "url": "https://github.com/pezhik/skilltotal"
-                },
-                {
-                  "label": "Armorer Guard",
-                  "url": "https://github.com/ArmorerLabs/Armorer-Guard"
                 }
               ],
               "note": "— **note:** early-stage project; published precision/recall benchmark is self-reported by the project.",
@@ -939,6 +1082,31 @@
                 "stars": 27,
                 "updated": "2026-09-08",
                 "snapshot": "2026-10-13"
+              }
+            },
+            {
+              "name": "Verovo",
+              "desc": "Audits local agent usage records and control receipts for anomalous charges, missing stop confirmations and spend recorded after a stop.",
+              "status": [
+                "open_source"
+              ],
+              "note": "**Caveat:** retrospective checks depend on log coverage, pricing data and recorded control decisions. They cannot stop payments or establish that every action was authorized.",
+              "sources": [
+                {
+                  "label": "Post-stop checks",
+                  "url": "https://github.com/roy-tong/Verovo/blob/d999292ff747ef63b71e64f9863070a52e27196a/healthcheck/verovo_healthcheck/control_coverage.py#L94-L118"
+                },
+                {
+                  "label": "Receipt scope",
+                  "url": "https://github.com/roy-tong/Verovo/blob/d999292ff747ef63b71e64f9863070a52e27196a/healthcheck/verovo_healthcheck/control_receipt.py#L15-L37"
+                }
+              ],
+              "repo": "roy-tong/Verovo",
+              "license": "MIT",
+              "metrics": {
+                "stars": 368,
+                "updated": "2026-12-18",
+                "snapshot": "2026-12-19"
               }
             },
             {
@@ -1272,8 +1440,8 @@
             },
             {
               "name": "Agent3Sigma-Canary",
-              "repo": "antgroup/Agent3Sigma-Canary",
-              "org": "Ant Group",
+              "repo": "inclusionAI/Agent3Sigma-Canary",
+              "org": "inclusionAI",
               "desc": "Sandboxed research framework for evaluating AI-agent security over complete execution trajectories, covering direct/indirect injection, skill and memory poisoning, and practical risk outcomes.",
               "license": "Apache-2.0",
               "note": "— **note:** research framework that requires Docker plus target and auxiliary LLM configuration; use only in controlled environments.",
@@ -1298,9 +1466,9 @@
                 }
               ],
               "metrics": {
-                "stars": 38,
-                "updated": "2026-08-09",
-                "snapshot": "2026-10-13"
+                "stars": 43,
+                "updated": "2026-11-10",
+                "snapshot": "2026-12-19"
               }
             },
             {
@@ -1323,7 +1491,7 @@
                 },
                 {
                   "label": "Agent3Sigma-Canary",
-                  "url": "https://github.com/antgroup/Agent3Sigma-Canary"
+                  "url": "https://github.com/inclusionAI/Agent3Sigma-Canary"
                 }
               ],
               "metrics": {
@@ -1436,6 +1604,36 @@
               }
             },
             {
+              "name": "Autonomous Penetration Testing Standard (APTS)",
+              "repo": "OWASP/APTS",
+              "org": "OWASP",
+              "desc": "Defines requirements for scope enforcement, human oversight, safe stopping and accountability in autonomous penetration testing platforms.",
+              "status": [
+                "research"
+              ],
+              "license": "CC BY-SA 4.0",
+              "flags": [
+                "license_caveat",
+                "early_stage"
+              ],
+              "note": "**Caveat:** OWASP Incubator standard, not a scanner or certification. Cite the applicable version; CC BY-SA 4.0 applies to adaptations.",
+              "sources": [
+                {
+                  "label": "Project page",
+                  "url": "https://owasp.org/projects/autonomous-penetration-testing-standard/"
+                },
+                {
+                  "label": "License",
+                  "url": "https://github.com/OWASP/APTS/blob/a9c95a20eddf7cbad350cd23c6f3446d845fe314/LICENSE.md"
+                }
+              ],
+              "metrics": {
+                "stars": 730,
+                "updated": "2026-12-15",
+                "snapshot": "2026-12-19"
+              }
+            },
+            {
               "name": "OWASP Agent Security Regression Harness",
               "repo": "OWASP/Agent-Security-Regression-Harness",
               "org": "OWASP",
@@ -1520,35 +1718,6 @@
                 {
                   "label": "Recorded-state projection",
                   "url": "https://github.com/archestra-ai/OpenAPPA/blob/85465feb8214f662dd21d40df2c01964e5b099fa/appa-engine/src/projection.rs"
-                }
-              ]
-            },
-            {
-              "name": "Vetto",
-              "repo": "shleder/vetto",
-              "status": [
-                "open_source"
-              ],
-              "license": "Apache-2.0",
-              "flags": [
-                "early_stage",
-                "telemetry"
-              ],
-              "desc": "Rust command wrapper that applies native OS containment to coding-agent subprocesses through Linux Landlock/namespaces and platform-specific sandbox backends.",
-              "note": "**Caveat:** repository returned HTTP 404 on 2026-10-13; availability is unconfirmed and metrics retain the 2026-10-05 snapshot. Guarantees vary by OS and selected tier: Linux FULL requires kernel support, while FS-ONLY lacks mount/PID/network namespaces and has descendant-cleanup limits. Allowed paths, environment values, and network destinations remain agent capabilities; this is not semantic prompt-injection protection. Optional telemetry is opt-in, and release binaries and escape resistance were not independently verified.",
-              "metrics": {
-                "stars": 45,
-                "updated": "2026-10-05",
-                "snapshot": "2026-10-05"
-              },
-              "sources": [
-                {
-                  "label": "Reviewed threat model",
-                  "url": "https://github.com/shleder/vetto/blob/0335a49d5b90507d4ce90f71e82a133b4d946d8a/docs/threat-model.md"
-                },
-                {
-                  "label": "Telemetry configuration",
-                  "url": "https://github.com/shleder/vetto/blob/0335a49d5b90507d4ce90f71e82a133b4d946d8a/docs/telemetry.md"
                 }
               ]
             },
@@ -1650,6 +1819,25 @@
               }
             },
             {
+              "name": "Sandbox Runtime",
+              "repo": "anthropics/sandbox-runtime",
+              "org": "Anthropic",
+              "desc": "CLI and library for restricting filesystem and network access across an agent's process tree using OS-specific controls on Linux, macOS and Windows.",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "flags": [
+                "early_stage"
+              ],
+              "note": "**Caveat:** Research preview. The sandbox shares the host kernel. Reads are broadly allowed unless explicitly restricted; writes and network access use allowlists.",
+              "metrics": {
+                "stars": 7593,
+                "updated": "2026-12-18",
+                "snapshot": "2026-12-19"
+              }
+            },
+            {
               "name": "Agent Safehouse",
               "repo": "eugene1g/agent-safehouse",
               "status": [
@@ -1662,6 +1850,35 @@
                 "stars": 2104,
                 "updated": "2026-09-30",
                 "snapshot": "2026-10-13"
+              }
+            },
+            {
+              "name": "Airgap",
+              "desc": "Rust CLI and MCP server for running coding-agent builds, tests and PR checks in disposable cloud microVMs or local Docker containers.",
+              "status": [
+                "open_source"
+              ],
+              "flags": [
+                "early_stage",
+                "heavy_runtime"
+              ],
+              "license": "MIT OR Apache-2.0",
+              "note": "**Caveat:** cloud backends require credentials and receive the selected files. Network egress defaults to open. Local Docker shares the host kernel. Optional hosted prompt analysis sends text to a model provider; heuristic redaction can miss secrets.",
+              "sources": [
+                {
+                  "label": "Network defaults",
+                  "url": "https://github.com/dhruvil-codes/airgap/blob/20a162a8628d11b51541769d8a4a50e4ef42ab44/src/network.rs#L1-L37"
+                },
+                {
+                  "label": "File selection and backends",
+                  "url": "https://github.com/dhruvil-codes/airgap/blob/20a162a8628d11b51541769d8a4a50e4ef42ab44/README.md#L100-L112"
+                }
+              ],
+              "repo": "dhruvil-codes/airgap",
+              "metrics": {
+                "stars": 34,
+                "updated": "2026-12-18",
+                "snapshot": "2026-12-19"
               }
             },
             {
@@ -1692,7 +1909,7 @@
             },
             {
               "name": "OpenShell",
-              "repo": "NVIDIA/OpenShell",
+              "repo": "ai-openshell/openshell",
               "org": "NVIDIA",
               "desc": "Policy-governed runtime for autonomous and coding agents with container or microVM-backed sandboxes, filesystem/process/network controls, endpoint-bound credential injection, and audit logs.",
               "license": "Apache-2.0",
@@ -1704,7 +1921,7 @@
                 "heavy_runtime",
                 "telemetry"
               ],
-              "note": "— **note:** pre-release runtime whose effective isolation depends on the selected compute driver and policy; Kubernetes and GPU paths are experimental. Anonymous operational telemetry is enabled by default but can be disabled at deployment time or compiled out.",
+              "note": "**Caveat:** isolation depends on the selected runtime and policy. Anonymous operational telemetry is enabled by default; disable it at deployment time or compile it out. **See also:** [NVIDIA NemoClaw](https://github.com/NVIDIA/NemoClaw) configures OpenClaw or Hermes deployments on OpenShell.",
               "sources": [
                 {
                   "label": "NVIDIA agent-stack security model",
@@ -1712,9 +1929,62 @@
                 }
               ],
               "metrics": {
-                "stars": 16028,
-                "updated": "2026-10-13",
-                "snapshot": "2026-10-13"
+                "stars": 22567,
+                "updated": "2026-12-19",
+                "snapshot": "2026-12-19"
+              }
+            },
+            {
+              "name": "Strands Box",
+              "repo": "strands-agents/box",
+              "org": "Strands Agents",
+              "desc": "Combines OS sandboxing with Dogwood policies for coding agents' file access, shell commands, network requests and MCP calls on macOS and Linux.",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "flags": [
+                "early_stage"
+              ],
+              "note": "**Caveat:** Developer preview. A new profile allows reading the project, including `.env` files, and usually permits edits. Changes can outlive the sandbox.",
+              "sources": [
+                {
+                  "label": "Isolation limits",
+                  "url": "https://github.com/strands-agents/box/blob/68ff55babcc433bf542cd2e577d245432ad08ec2/docs/cli/limitations.md"
+                }
+              ],
+              "metrics": {
+                "stars": 870,
+                "updated": "2026-12-19",
+                "snapshot": "2026-12-19"
+              }
+            },
+            {
+              "name": "OpenSandbox",
+              "repo": "opensandbox-group/OpenSandbox",
+              "desc": "Manages agent execution environments across Docker and Kubernetes with configurable outbound network policies and credential injection.",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "flags": [
+                "heavy_runtime"
+              ],
+              "note": "**Caveat:** Isolation depends on the runtime. For on-demand Docker and Kubernetes sandboxes, the egress sidecar requires a `networkPolicy` at creation or egress forward mode.",
+              "sources": [
+                {
+                  "label": "Network policy requirements",
+                  "url": "https://github.com/opensandbox-group/OpenSandbox/blob/df8996aedd6c92a91f637b09d4e643e9375b4954/docs/guides/network-security.md"
+                },
+                {
+                  "label": "Egress architecture",
+                  "url": "https://github.com/opensandbox-group/OpenSandbox/blob/df8996aedd6c92a91f637b09d4e643e9375b4954/docs/architecture/network/egress.md"
+                }
+              ],
+              "metrics": {
+                "stars": 18528,
+                "updated": "2026-12-19",
+                "snapshot": "2026-12-19"
               }
             },
             {
@@ -1907,6 +2177,25 @@
               }
             },
             {
+              "name": "IronCurtain",
+              "repo": "provos/ironcurtain",
+              "desc": "Compiles human-readable rules into a deterministic policy that mediates agent tool calls through MCP and escalates selected actions for approval.",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "flags": [
+                "model_dependent",
+                "telemetry"
+              ],
+              "note": "**Caveat:** Review generated rules and any automatic approvals. Local LLM usage statistics are enabled by default with 90-day retention. Set `statistics.enabled` to `false` to opt out.",
+              "metrics": {
+                "stars": 690,
+                "updated": "2026-11-20",
+                "snapshot": "2026-12-19"
+              }
+            },
+            {
               "name": "ToolHive",
               "repo": "stacklok/toolhive",
               "org": "Stacklok",
@@ -1952,6 +2241,31 @@
                 "stars": 991,
                 "updated": "2026-11-14",
                 "snapshot": "2026-11-14"
+              }
+            },
+            {
+              "name": "Stroq",
+              "repo": "AGGIB/Stroq",
+              "desc": "Checks local coding-agent transcripts for exposed credentials and screens selected tool calls through hooks and a stdio MCP proxy.",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "note": "**Caveat:** Coverage depends on the client, installed hooks and indexed secrets. Error handling varies by client and event. A retrospective match cannot revoke a secret or undo an action.",
+              "sources": [
+                {
+                  "label": "Client coverage",
+                  "url": "https://github.com/AGGIB/Stroq/blob/v0.33.0/docs/COVERAGE.md"
+                },
+                {
+                  "label": "Hook error handling",
+                  "url": "https://github.com/AGGIB/Stroq/blob/a132e805f394aa7667b8b57e10e59713248d7a8e/packages/cli/src/commands/hook.ts#L60-L94"
+                }
+              ],
+              "metrics": {
+                "stars": 265,
+                "updated": "2026-12-16",
+                "snapshot": "2026-12-19"
               }
             },
             {
@@ -2122,6 +2436,34 @@
               }
             },
             {
+              "name": "schemagate",
+              "repo": "ashishsinha1602/schemagate",
+              "desc": "Python library and MCP server for limiting schema context and checking generated SQL against role and grant constraints.",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "flags": [
+                "model_dependent"
+              ],
+              "note": "**Caveat:** The basic MCP interface trusts caller-supplied identity and roles. Use authenticated identity mapping and database permissions. Grant filtering requires configuration; optional model reranking sends context to the selected provider.",
+              "sources": [
+                {
+                  "label": "MCP identity assumptions",
+                  "url": "https://github.com/ashishsinha1602/schemagate/blob/599decac0f62f66465b2f3cef88c79ef7896c57c/src/schemagate/mcp_server.py#L20-L43"
+                },
+                {
+                  "label": "Security policy",
+                  "url": "https://github.com/ashishsinha1602/schemagate/blob/v1.26.5/SECURITY.md"
+                }
+              ],
+              "metrics": {
+                "stars": 130,
+                "updated": "2026-12-18",
+                "snapshot": "2026-12-19"
+              }
+            },
+            {
               "name": "Parallax",
               "repo": "agent-defense/parallax",
               "desc": "Rust runtime policy engine for AI agents: evaluates lifecycle events with regex, keyword, Sigma, CEL, and SQL rules to block or redact prompt injection, data exfiltration, dangerous tool calls, and secret leakage.",
@@ -2133,39 +2475,11 @@
                 {
                   "label": "Pipelock",
                   "url": "https://github.com/pipelab-org/pipelock"
-                },
-                {
-                  "label": "Armorer Guard",
-                  "url": "https://github.com/ArmorerLabs/Armorer-Guard"
                 }
               ],
               "metrics": {
                 "stars": 38,
                 "updated": "2026-06-05",
-                "snapshot": "2026-10-13"
-              }
-            },
-            {
-              "name": "Armorer Guard",
-              "repo": "ArmorerLabs/Armorer-Guard",
-              "desc": "Local Rust scanner and MCP proxy for AI-agent prompt injection, credential leakage, exfiltration, and risky tool-call arguments, with structured reasons and no scanner network calls.",
-              "note": "— **note:** young project with limited independent adoption signal.",
-              "status": [
-                "open_source"
-              ],
-              "related": [
-                {
-                  "label": "agentguard",
-                  "url": "https://github.com/GoPlusSecurity/agentguard"
-                },
-                {
-                  "label": "ATR – Agent Threat Rules",
-                  "url": "https://github.com/Agent-Threat-Rule/agent-threat-rules"
-                }
-              ],
-              "metrics": {
-                "stars": 44,
-                "updated": "2026-08-27",
                 "snapshot": "2026-10-13"
               }
             },
@@ -2178,10 +2492,6 @@
               ],
               "related": [
                 {
-                  "label": "agentguard",
-                  "url": "https://github.com/GoPlusSecurity/agentguard"
-                },
-                {
                   "label": "defenseclaw",
                   "url": "https://github.com/cisco-ai-defense/defenseclaw"
                 }
@@ -2190,6 +2500,31 @@
                 "stars": 3569,
                 "updated": "2026-10-09",
                 "snapshot": "2026-10-13"
+              }
+            },
+            {
+              "name": "Kaeso",
+              "repo": "logicplanes/kaeso",
+              "desc": "Self-hosted AI gateway with project keys, model allowlists, configurable spending limits, secret masking and MCP tool approvals.",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "note": "**Caveat:** Controls apply only to routed traffic. Protect provider credentials and request logs. Requests without reliable cost bounds can exceed budgets; some limits depend on backing-store availability.",
+              "sources": [
+                {
+                  "label": "Security model",
+                  "url": "https://github.com/logicplanes/kaeso/blob/v0.10.2/SECURITY_MODEL.md#L95-L109"
+                },
+                {
+                  "label": "Limits and budgets",
+                  "url": "https://github.com/logicplanes/kaeso/blob/7515955fc8351967874c019f8cafec3af1d9806d/apps/docs/content/en/console/limits-and-budgets.md"
+                }
+              ],
+              "metrics": {
+                "stars": 99,
+                "updated": "2026-12-19",
+                "snapshot": "2026-12-19"
               }
             },
             {
@@ -2233,10 +2568,6 @@
               ],
               "related": [
                 {
-                  "label": "agentguard",
-                  "url": "https://github.com/GoPlusSecurity/agentguard"
-                },
-                {
                   "label": "defenseclaw",
                   "url": "https://github.com/cisco-ai-defense/defenseclaw"
                 },
@@ -2252,26 +2583,32 @@
               }
             },
             {
-              "name": "agentguard",
-              "repo": "GoPlusSecurity/agentguard",
-              "desc": "Real-time security layer for coding agents: hooks scan every new skill, block dangerous actions before execution, run daily posture patrols, and track which skill triggered each action (incl. Web3-specific checks).",
+              "name": "Brig",
+              "repo": "brig-sh/brig",
+              "desc": "Runs coding-agent sessions in microVMs on supported macOS and Linux hosts with configurable network policies.",
               "status": [
                 "open_source"
               ],
-              "related": [
+              "license": "Apache-2.0",
+              "flags": [
+                "telemetry",
+                "heavy_runtime"
+              ],
+              "note": "**Caveat:** The shared project is writable, including its Git metadata. Egress is unrestricted without a policy. Strict image verification is opt-in. The interactive CLI asks before enabling telemetry.",
+              "sources": [
                 {
-                  "label": "agent-audit",
-                  "url": "https://github.com/scadastrangelove/agent-audit"
+                  "label": "Egress policy",
+                  "url": "https://github.com/brig-sh/brig/blob/v0.7.5/docs/security.md#L1825-L1842"
                 },
                 {
-                  "label": "defenseclaw",
-                  "url": "https://github.com/cisco-ai-defense/defenseclaw"
+                  "label": "Host access and image verification",
+                  "url": "https://github.com/brig-sh/brig/blob/cef46d4f1f09db5d3f44ef13b56a43bf8143efe8/README.md#L89-L110"
                 }
               ],
               "metrics": {
-                "stars": 467,
-                "updated": "2026-10-12",
-                "snapshot": "2026-10-13"
+                "stars": 305,
+                "updated": "2026-12-19",
+                "snapshot": "2026-12-19"
               }
             },
             {
@@ -2308,10 +2645,6 @@
                 {
                   "label": "Cisco AI Defense – skill-scanner",
                   "url": "https://github.com/cisco-ai-defense/skill-scanner"
-                },
-                {
-                  "label": "agentguard",
-                  "url": "https://github.com/GoPlusSecurity/agentguard"
                 }
               ],
               "metrics": {
@@ -2332,10 +2665,6 @@
                 "license_caveat"
               ],
               "related": [
-                {
-                  "label": "agentguard",
-                  "url": "https://github.com/GoPlusSecurity/agentguard"
-                },
                 {
                   "label": "Cisco AI Defense – skill-scanner",
                   "url": "https://github.com/cisco-ai-defense/skill-scanner"
@@ -2367,30 +2696,6 @@
               }
             },
             {
-              "name": "h5i",
-              "repo": "h5i-dev/h5i",
-              "desc": "Local Rust CLI for auditable coding-agent workspaces: per-agent worktrees with sandbox policies, provenance capture, peer review, neutral verification, secret/prompt-injection audit signals, and refs/h5i/* run metadata.",
-              "note": "— **note:** security-adjacent agent-workspace governance tool, not a vulnerability scanner or VM-equivalent sandbox.",
-              "status": [
-                "open_source"
-              ],
-              "related": [
-                {
-                  "label": "microsandbox",
-                  "url": "https://github.com/superradcompany/microsandbox"
-                },
-                {
-                  "label": "defenseclaw",
-                  "url": "https://github.com/cisco-ai-defense/defenseclaw"
-                }
-              ],
-              "metrics": {
-                "stars": 769,
-                "updated": "2026-10-12",
-                "snapshot": "2026-10-13"
-              }
-            },
-            {
               "name": "DvalinCode",
               "repo": "arthurpanhku/dvalincode",
               "desc": "Local-first AI coding agent with runtime governance controls: org/repo policy gates for tools, models, MCP servers, paths, and commands, plus provider/shell/MCP egress controls and hash-chained audit logs.",
@@ -2400,16 +2705,8 @@
               ],
               "related": [
                 {
-                  "label": "h5i",
-                  "url": "https://github.com/h5i-dev/h5i"
-                },
-                {
                   "label": "Pipelock",
                   "url": "https://github.com/pipelab-org/pipelock"
-                },
-                {
-                  "label": "Armorer Guard",
-                  "url": "https://github.com/ArmorerLabs/Armorer-Guard"
                 }
               ],
               "metrics": {
@@ -2555,10 +2852,6 @@
               ],
               "related": [
                 {
-                  "label": "Armorer Guard",
-                  "url": "https://github.com/ArmorerLabs/Armorer-Guard"
-                },
-                {
                   "label": "AgentLock",
                   "url": "https://github.com/webpro255/agentlock"
                 }
@@ -2649,6 +2942,33 @@
               }
             },
             {
+              "name": "AgentSight",
+              "org": "eunomia-bpf",
+              "desc": "Correlates agent interactions with process and file events using system-level tracing, including eBPF probes at TLS library boundaries.",
+              "status": [
+                "open_source",
+                "research"
+              ],
+              "note": "**Caveat:** live eBPF capture requires Linux and elevated privileges. Traces can contain plaintext prompts, responses and credentials. Protect recordings as sensitive data; observation does not block actions.",
+              "sources": [
+                {
+                  "label": "PACMI 2025 paper",
+                  "url": "https://arxiv.org/abs/2508.02736"
+                },
+                {
+                  "label": "Capture requirements",
+                  "url": "https://github.com/eunomia-bpf/agentsight/blob/23cb283e46260e5aef9f8dc1d197f4b23d8ca2ed/agentsight-capture/README.md#L1-L14"
+                }
+              ],
+              "repo": "eunomia-bpf/agentsight",
+              "license": "MIT",
+              "metrics": {
+                "stars": 838,
+                "updated": "2026-11-30",
+                "snapshot": "2026-12-19"
+              }
+            },
+            {
               "name": "xaidr",
               "repo": "delphisecurity/xaidr",
               "org": "Delphi Security",
@@ -2662,10 +2982,6 @@
               ],
               "note": "— **note:** early-stage in-process sensor, not an isolation boundary; monitor mode is the default and unexpected scan failures fail open while emitting degraded telemetry. Published detection and false-positive figures are project-reported on its committed corpus.",
               "related": [
-                {
-                  "label": "agentguard",
-                  "url": "https://github.com/GoPlusSecurity/agentguard"
-                },
                 {
                   "label": "defenseclaw",
                   "url": "https://github.com/cisco-ai-defense/defenseclaw"
@@ -2761,7 +3077,7 @@
               "related": [
                 {
                   "label": "emisar",
-                  "url": "https://github.com/MatteoColelli/emisar"
+                  "url": "https://github.com/AndrewDryga/emisar"
                 },
                 {
                   "label": "Prismor",
@@ -2922,7 +3238,7 @@
             },
             {
               "name": "Adrian",
-              "repo": "secureagentics/Adrian",
+              "repo": "secureagentics/Adrian-OSS",
               "org": "Secure Agentics",
               "desc": "Runtime monitoring and intervention layer that correlates agent actions with available reasoning traces through Python and TypeScript SDKs, a Claude Code integration, and managed or self-hosted deployments.",
               "license": "Apache-2.0",
@@ -2938,16 +3254,12 @@
                 {
                   "label": "Agentic Radar",
                   "url": "https://github.com/splx-ai/agentic-radar"
-                },
-                {
-                  "label": "Armorer Guard",
-                  "url": "https://github.com/ArmorerLabs/Armorer-Guard"
                 }
               ],
               "metrics": {
-                "stars": 581,
-                "updated": "2026-09-15",
-                "snapshot": "2026-10-13"
+                "stars": 613,
+                "updated": "2026-11-30",
+                "snapshot": "2026-12-19"
               }
             },
             {
@@ -3426,6 +3738,27 @@
           }
         },
         {
+          "name": "cdxgen (AI-BOM)",
+          "repo": "cdxgen/cdxgen",
+          "desc": "The `aibom` command inventories prompts, AI services, MCP configurations and model metadata in CycloneDX reports with AI-specific policy checks.",
+          "status": [
+            "open_source"
+          ],
+          "license": "Apache-2.0",
+          "note": "**Caveat:** A configuration found in source does not establish that the component ran or received data.",
+          "sources": [
+            {
+              "label": "AI-BOM guide",
+              "url": "https://github.com/cdxgen/cdxgen/blob/6bbe35e705df3c13636b077b75164f66a2156445/docs/AI_BOM.md"
+            }
+          ],
+          "metrics": {
+            "stars": 1162,
+            "updated": "2026-12-19",
+            "snapshot": "2026-12-19"
+          }
+        },
+        {
           "name": "Fraim",
           "repo": "fraim-dev/fraim",
           "desc": "Framework for AI-powered security workflows including LLM SAST and IaC analysis with SARIF/HTML output.",
@@ -3525,6 +3858,34 @@
             "stars": 783,
             "updated": "2026-02-18",
             "snapshot": "2026-10-13"
+          }
+        },
+        {
+          "name": "GGUF Radar",
+          "repo": "Root0ne/gguf-radar",
+          "desc": "Checks GGUF container structure and embedded chat templates for suspicious content without loading the model for inference.",
+          "status": [
+            "open_source"
+          ],
+          "license": "MIT",
+          "flags": [
+            "early_stage"
+          ],
+          "note": "**Caveat:** Pattern checks can miss modified templates and flag benign ones. Remote scans read selected ranges, not all weights. Rebuilding the container does not remove learned backdoors. Code is MIT; rules, docs and artwork are CC BY 4.0.",
+          "sources": [
+            {
+              "label": "Detection limits",
+              "url": "https://github.com/Root0ne/gguf-radar/blob/76f1798cf2731f9a834536dc206eb4426eb0b706/docs/limitations.md"
+            },
+            {
+              "label": "Asset licenses",
+              "url": "https://github.com/Root0ne/gguf-radar/blob/v0.2.4/LICENSE-ASSETS"
+            }
+          ],
+          "metrics": {
+            "stars": 994,
+            "updated": "2026-12-19",
+            "snapshot": "2026-12-19"
           }
         },
         {
@@ -3919,8 +4280,12 @@
           "note": "— **note:** unofficial and unsupported Google research-derived project; GPU execution is recommended, calibration covers a limited set of model families, and the documented method can miss modifications that preserve measured safety directions.",
           "related": [
             {
-              "label": "AASE research",
-              "url": "https://research.google/pubs/aase-activation-based-ai-safety-enforcement-via-lightweight-probes/"
+              "label": "AASE paper",
+              "url": "https://zenodo.org/records/19209689"
+            },
+            {
+              "label": "AASE research artifacts",
+              "url": "https://github.com/glenfmessenger/aase"
             },
             {
               "label": "model-provenance-kit",
@@ -4484,36 +4849,6 @@
           }
         },
         {
-          "name": "MCP Security Hub",
-          "repo": "FuzzingLabs/mcp-security-hub",
-          "org": "FuzzingLabs",
-          "desc": "Collection of Dockerized MCP servers that expose offensive-security tools such as Nmap, Nuclei, SQLMap, Ghidra, Hashcat, and related assessment utilities to MCP-capable assistants.",
-          "license": "MIT",
-          "status": [
-            "open_source"
-          ],
-          "flags": [
-            "heavy_runtime",
-            "authorized_testing_only"
-          ],
-          "note": "— **note:** orchestration and wrapper collection rather than a security boundary; its containers invoke offensive tools and must be used only in isolated, explicitly authorized environments.",
-          "related": [
-            {
-              "label": "pentest-ai",
-              "url": "https://github.com/0xSteph/pentest-ai"
-            },
-            {
-              "label": "Burp Suite MCP Server",
-              "url": "https://github.com/PortSwigger/mcp-server"
-            }
-          ],
-          "metrics": {
-            "stars": 807,
-            "updated": "2026-04-08",
-            "snapshot": "2026-10-13"
-          }
-        },
-        {
           "name": "Forefy .context",
           "repo": "forefy/.context",
           "org": "Forefy",
@@ -5030,6 +5365,35 @@
               }
             },
             {
+              "name": "CredSweeper",
+              "repo": "Samsung/CredSweeper",
+              "org": "Samsung",
+              "desc": "🅐 Combines pattern-based secret detection with a trained ONNX classifier to filter potential false positives in source code.",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "flags": [
+                "model_dependent"
+              ],
+              "note": "**Caveat:** The classifier estimates whether a match is a secret, not whether it still works. Reports can contain sensitive values.",
+              "sources": [
+                {
+                  "label": "Model files",
+                  "url": "https://github.com/Samsung/CredSweeper/tree/6f78d0b1504a9c9f5fb9fbbcccb98ba408b74298/credsweeper/ml_model"
+                },
+                {
+                  "label": "Training materials",
+                  "url": "https://github.com/Samsung/CredSweeper/blob/6f78d0b1504a9c9f5fb9fbbcccb98ba408b74298/experiment/README.md"
+                }
+              ],
+              "metrics": {
+                "stars": 239,
+                "updated": "2026-12-18",
+                "snapshot": "2026-12-19"
+              }
+            },
+            {
               "name": "deepsecrets",
               "repo": "ntoskernel/deepsecrets",
               "desc": "Semantic secrets scanner using lexing/parsing, entropy checks, and hashed-known-secret matching across 500+ languages.",
@@ -5098,6 +5462,31 @@
           }
         },
         {
+          "name": "Secure Agent Playbook",
+          "repo": "OWASP/secure-agent-playbook",
+          "org": "OWASP",
+          "desc": "Reusable agent skills for code review and security assessments that map findings to requirements and weaknesses through OpenCRE.",
+          "status": [
+            "open_source"
+          ],
+          "license": "CC BY 4.0",
+          "flags": [
+            "model_dependent"
+          ],
+          "note": "**Caveat:** The host agent runs the procedures and determines what code reaches the model. The playbook uses CC BY 4.0; check attribution terms for third-party content.",
+          "sources": [
+            {
+              "label": "Third-party notices",
+              "url": "https://github.com/OWASP/secure-agent-playbook/blob/65d4efd2cd0b081d52101e9708792b944e4ddebb/THIRD_PARTY_NOTICES.md"
+            }
+          ],
+          "metrics": {
+            "stars": 271,
+            "updated": "2026-10-15",
+            "snapshot": "2026-12-19"
+          }
+        },
+        {
           "name": "Symfony Security Auditor",
           "repo": "vinceAmstoutz/symfony-security-auditor",
           "status": [
@@ -5117,7 +5506,7 @@
         },
         {
           "name": "Clearwing",
-          "repo": "Lazarus-AI/clearwing",
+          "repo": "Lazarus-ai-OSS/clearwing",
           "status": [
             "open_source"
           ],
@@ -5131,9 +5520,9 @@
           "desc": "Agent-driven source-security research pipeline that ranks files, coordinates vulnerability hunting and validation, optionally generates patches, and exports SARIF, JSON, and Markdown findings.",
           "note": "**Caveat:** can compile untrusted targets and execute generated proofs or exploits; use isolated authorized environments and explicit spending limits. Hosted models receive source context; local providers are supported. Optional OTLP/Phoenix tracing can export run metadata. Findings need independent verification, and released packages can lag main.",
           "metrics": {
-            "stars": 1075,
-            "updated": "2026-10-02",
-            "snapshot": "2026-10-13"
+            "stars": 1095,
+            "updated": "2026-11-24",
+            "snapshot": "2026-12-19"
           }
         },
         {
@@ -5234,6 +5623,36 @@
             "stars": 2800,
             "updated": "2025-02-06",
             "snapshot": "2026-10-13"
+          }
+        },
+        {
+          "name": "Vigilo",
+          "repo": "certeu/vigilo",
+          "org": "CERT-EU",
+          "desc": "Combines agent-assisted source review and assessments of running applications with reports linking findings to supporting evidence.",
+          "status": [
+            "open_source"
+          ],
+          "license": "EUPL-1.2",
+          "flags": [
+            "early_stage",
+            "copyleft",
+            "authorized_testing_only",
+            "heavy_runtime",
+            "model_dependent",
+            "requires_api_key"
+          ],
+          "note": "**Caveat:** Experimental, EUPL-1.2. Requires Docker and a model backend. White-box scans share a worker without per-scan isolation; separate untrusted projects and test only authorized environments.",
+          "sources": [
+            {
+              "label": "Security model",
+              "url": "https://github.com/certeu/vigilo/blob/3b796f948eae36e6850536d38d018899666359f1/SECURITY.md"
+            }
+          ],
+          "metrics": {
+            "stars": 131,
+            "updated": "2026-12-18",
+            "snapshot": "2026-12-19"
           }
         },
         {
@@ -5489,6 +5908,38 @@
           }
         },
         {
+          "name": "AICGSecEval",
+          "repo": "Tencent/AICGSecEval",
+          "org": "Tencent",
+          "desc": "Repository-level benchmark for assessing the security of code generated by models and coding agents with static checks and dynamic tests.",
+          "status": [
+            "open_source"
+          ],
+          "license": "Apache-2.0",
+          "flags": [
+            "research",
+            "model_dependent",
+            "heavy_runtime",
+            "authorized_testing_only"
+          ],
+          "note": "**Caveat:** Run dynamic evaluations only in isolated, authorized environments. Model credentials depend on the agent; bundled third-party components have separate notices.",
+          "sources": [
+            {
+              "label": "Benchmark data",
+              "url": "https://github.com/Tencent/AICGSecEval/tree/94428ebf45141bf4ecd365a51d596dcd51caa690/data"
+            },
+            {
+              "label": "License and notices",
+              "url": "https://github.com/Tencent/AICGSecEval/blob/94428ebf45141bf4ecd365a51d596dcd51caa690/LICENSE"
+            }
+          ],
+          "metrics": {
+            "stars": 670,
+            "updated": "2026-05-25",
+            "snapshot": "2026-12-19"
+          }
+        },
+        {
           "name": "IRIS",
           "repo": "iris-sast/iris",
           "desc": "Neurosymbolic SAST combining LLMs with CodeQL for Java vulnerability detection (MIT).",
@@ -5527,6 +5978,61 @@
             "stars": 1335,
             "updated": "2026-04-08",
             "snapshot": "2026-10-13"
+          }
+        },
+        {
+          "name": "57blocks Security Plugin",
+          "repo": "57blocks/ai-security-audit",
+          "desc": "Coding-agent plugin combining in-editor security guidance, domain-specific checks and project-wide security reviews.",
+          "status": [
+            "open_source"
+          ],
+          "license": "Apache-2.0",
+          "flags": [
+            "early_stage",
+            "model_dependent",
+            "authorized_testing_only"
+          ],
+          "note": "**Caveat:** The configured model can receive source context. Some audit and fix stages run external scanners and project tests. Use isolated, authorized workspaces. Published benchmark results are project-reported.",
+          "sources": [
+            {
+              "label": "Review stages",
+              "url": "https://github.com/57blocks/ai-security-audit/blob/022fed8852e74fe5a2d9802c65e8a228a2240adb/README.md#L75-L101"
+            }
+          ],
+          "metrics": {
+            "stars": 97,
+            "updated": "2026-12-16",
+            "snapshot": "2026-12-19"
+          }
+        },
+        {
+          "name": "How Could I Be Hacked",
+          "repo": "sandhiveio/How-Could-I-Be-Hacked",
+          "desc": "Coding-agent skill that retrieves past security review cases, adapts checks to a pull request and records evidence for the current diff.",
+          "status": [
+            "open_source"
+          ],
+          "license": "MIT",
+          "flags": [
+            "model_dependent",
+            "authorized_testing_only"
+          ],
+          "note": "**Caveat:** The agent can share source with its model and execute checks. Isolate untrusted repositories. A matching historical case or a valid report is not evidence of a current defect. Third-party materials retain their own terms.",
+          "sources": [
+            {
+              "label": "Evidence checks",
+              "url": "https://github.com/sandhiveio/How-Could-I-Be-Hacked/blob/6ef73e0a3d2cf8612fa5f179b6ff360f8e24c759/skills/how-could-i-be-hacked/scripts/pr_review.py"
+            },
+            {
+              "label": "Review workflow",
+              "url": "https://github.com/sandhiveio/How-Could-I-Be-Hacked/blob/6ef73e0a3d2cf8612fa5f179b6ff360f8e24c759/README.md#L3-L14"
+            }
+          ],
+          "metrics": {
+            "stars": 228,
+            "updated": "2026-12-19",
+            "snapshot": "2026-12-19"
           }
         },
         {
@@ -5802,6 +6308,24 @@
           }
         },
         {
+          "name": "Grim Prompter",
+          "repo": "jmanico/grim-prompter",
+          "desc": "Guides coding agents through architecture-specific threat modeling workflows that trace threats and assumptions back to project files.",
+          "status": [
+            "open_source"
+          ],
+          "license": "MIT",
+          "flags": [
+            "model_dependent"
+          ],
+          "note": "**Caveat:** A skill for an existing coding agent. Check the architectural assumptions and what source context the agent shares with its model provider.",
+          "metrics": {
+            "stars": 749,
+            "updated": "2026-12-16",
+            "snapshot": "2026-12-19"
+          }
+        },
+        {
           "name": "tachi",
           "repo": "davidmatousek/tachi",
           "org": "David Matousek",
@@ -6009,6 +6533,34 @@
                 "stars": 1443,
                 "updated": "2026-03-02",
                 "snapshot": "2026-10-13"
+              }
+            },
+            {
+              "name": "deepSURF",
+              "repo": "purseclab/deepSURF",
+              "desc": "IEEE S&P 2026 research artifact combining Rust static analysis and language models to generate test harnesses for Rust libraries.",
+              "status": [
+                "open_source"
+              ],
+              "license": "BSD-2-Clause",
+              "flags": [
+                "research",
+                "heavy_runtime",
+                "requires_api_key",
+                "model_dependent",
+                "authorized_testing_only"
+              ],
+              "note": "**Caveat:** The research toolchain uses a modified Rust compiler and OpenRouter for generation. Use an authorized, isolated lab; the archived evaluation package differs from the current branch.",
+              "sources": [
+                {
+                  "label": "Evaluation artifact",
+                  "url": "https://zenodo.org/records/17115101"
+                }
+              ],
+              "metrics": {
+                "stars": 41,
+                "updated": "2026-08-22",
+                "snapshot": "2026-12-19"
               }
             },
             {
@@ -6223,6 +6775,22 @@
             "stars": 790,
             "updated": "2026-10-12",
             "snapshot": "2026-10-13"
+          }
+        },
+        {
+          "name": "VirusTotal MCP",
+          "repo": "VirusTotal/virustotal-mcp",
+          "desc": "Connects MCP clients to VTAI for reputation checks and existing VirusTotal reports on file hashes, URLs, domains and IP addresses.",
+          "status": [
+            "open_source",
+            "commercial_open"
+          ],
+          "license": "Apache-2.0",
+          "note": "**Caveat:** The Apache-2.0 client relies on a hosted service with account quotas. OAuth works without a personal VirusTotal API key. A hash lookup and a file submission disclose different data; authorize uploads separately.",
+          "metrics": {
+            "stars": 57,
+            "updated": "2026-11-15",
+            "snapshot": "2026-12-19"
           }
         },
         {
@@ -6470,6 +7038,39 @@
           }
         },
         {
+          "name": "CTIConnect",
+          "repo": "peng-gao-lab/CTIConnect",
+          "desc": "KDD 2026 benchmark with 1,859 questions across nine tasks covering entity linking, attribution and synthesis across threat reports and structured knowledge bases.",
+          "status": [
+            "open_source"
+          ],
+          "license": "MIT (code); CC BY 4.0 (data)",
+          "flags": [
+            "research",
+            "model_dependent"
+          ],
+          "note": "**Caveat:** The corpus includes summaries rather than full vendor reports. Code is MIT; the dataset is CC BY 4.0.",
+          "sources": [
+            {
+              "label": "Task manifest",
+              "url": "https://github.com/peng-gao-lab/CTIConnect/blob/554797d69a51147f1f98fad7198cb2d2b183d0e9/data/manifest.json"
+            },
+            {
+              "label": "KDD 2026",
+              "url": "https://kdd2026.kdd.org/papers/"
+            },
+            {
+              "label": "Data license",
+              "url": "https://github.com/peng-gao-lab/CTIConnect/blob/554797d69a51147f1f98fad7198cb2d2b183d0e9/LICENSE-DATA"
+            }
+          ],
+          "metrics": {
+            "stars": 7,
+            "updated": "2026-05-29",
+            "snapshot": "2026-12-19"
+          }
+        },
+        {
           "kind": "hf_model",
           "name": "CTI-BERT",
           "model": "ibm-research/CTI-BERT",
@@ -6540,6 +7141,27 @@
           }
         },
         {
+          "name": "Wazuh MCP Server",
+          "desc": "Connects MCP clients to Wazuh for alert triage, threat investigation, compliance queries and optional active response.",
+          "status": [
+            "open_source"
+          ],
+          "note": "**Caveat:** restrict access to sensitive SOC data and grant write scopes separately. The configurable `confirm=true` check defaults on in production and off elsewhere; a caller-supplied flag does not establish human approval. Dispatch does not prove execution.",
+          "sources": [
+            {
+              "label": "Confirmation defaults",
+              "url": "https://github.com/alokemajumder/Wazuh-MCP-Server/blob/f3ab05d20d35b2d656155282ccf871ad2f6c890c/src/wazuh_mcp_server/server.py#L2063-L2078"
+            }
+          ],
+          "repo": "alokemajumder/Wazuh-MCP-Server",
+          "license": "MIT",
+          "metrics": {
+            "stars": 305,
+            "updated": "2026-12-19",
+            "snapshot": "2026-12-19"
+          }
+        },
+        {
           "name": "Vigil SOC",
           "repo": "Vigil-SOC/vigil",
           "org": "Vigil SOC",
@@ -6569,6 +7191,36 @@
               "url": "https://github.com/Vigil-SOC/vigil/blob/c1866f684db53fa1ef828d1e1d8e9e8aee30cf02/core/integrations/agentgateway/tool.py"
             }
           ]
+        },
+        {
+          "name": "AiSOC",
+          "repo": "beenuar/AiSOC",
+          "desc": "Self-hosted SOC workbench for correlating alerts, investigating cases with local or hosted models and reviewing proposed playbook actions.",
+          "status": [
+            "open_source"
+          ],
+          "license": "AGPL-3.0",
+          "flags": [
+            "copyleft",
+            "heavy_runtime",
+            "model_dependent"
+          ],
+          "note": "**Caveat:** AGPL-3.0 since v24. Hosted models can receive incident data. Keep playbook execution separate from preview and review tenant permissions and connector access before deployment.",
+          "sources": [
+            {
+              "label": "Case and connector fixes",
+              "url": "https://github.com/beenuar/AiSOC/blob/v24.4.0/CHANGELOG.md#L6628-L6649"
+            },
+            {
+              "label": "License change",
+              "url": "https://github.com/beenuar/AiSOC/blob/v24.4.0/CHANGELOG.md#L887-L919"
+            }
+          ],
+          "metrics": {
+            "stars": 9158,
+            "updated": "2026-12-19",
+            "snapshot": "2026-12-19"
+          }
         },
         {
           "name": "agentic-soc-platform",
@@ -6689,6 +7341,26 @@
             "stars": 532,
             "updated": "2026-10-06",
             "snapshot": "2026-10-13"
+          }
+        },
+        {
+          "name": "SOCBench",
+          "repo": "DeepTempo/socbench",
+          "org": "DeepTempo",
+          "desc": "Evaluates agents on NetFlow detection with read-only tools, measuring quality, cost and latency, with a separate PatchLoop evaluation for code fixes.",
+          "status": [
+            "open_source"
+          ],
+          "license": "Apache-2.0",
+          "flags": [
+            "research",
+            "model_dependent"
+          ],
+          "note": "**Caveat:** Triage and DFIR are roadmap items. Real model runs can send selected telemetry to providers and incur charges.",
+          "metrics": {
+            "stars": 71,
+            "updated": "2026-11-30",
+            "snapshot": "2026-12-19"
           }
         },
         {
@@ -7084,6 +7756,25 @@
             "stars": 115,
             "updated": "2023-05-01",
             "snapshot": "2026-10-13"
+          }
+        },
+        {
+          "name": "Arkana",
+          "repo": "JameZUK/Arkana",
+          "desc": "MCP server for malware triage that brings executable parsing, signature matches, decompilation and analysis results into an investigator's agent workflow.",
+          "status": [
+            "open_source"
+          ],
+          "license": "MIT",
+          "flags": [
+            "model_dependent",
+            "heavy_runtime"
+          ],
+          "note": "**Caveat:** Isolate untrusted samples and restrict access to the analysis environment. Results may enter the client's model context or reach external enrichment services.",
+          "metrics": {
+            "stars": 272,
+            "updated": "2026-12-12",
+            "snapshot": "2026-12-19"
           }
         },
         {
@@ -8719,6 +9410,23 @@
           "entries": [
             {
               "kind": "hf_model",
+              "name": "Qwen3Guard-Stream-0.6B",
+              "model": "Qwen/Qwen3Guard-Stream-0.6B",
+              "org": "Qwen",
+              "desc": "Streaming safety classifier that evaluates token IDs as a response is generated, so an application can moderate output before completion.",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "flags": [
+                "model_dependent"
+              ],
+              "access": "open",
+              "artifacts": "Safetensors, custom Transformers code",
+              "note": "**Caveat:** Use a compatible tokenizer or re-tokenize the stream. The documented loader requires `trust_remote_code`; review and pin the [model code](https://huggingface.co/Qwen/Qwen3Guard-Stream-0.6B/blob/74e1479150e9029d6778993f00491108323bb6f8/modeling_qwen3_guard.py) as well as the weights."
+            },
+            {
+              "kind": "hf_model",
               "name": "HaloGuard 2.0 Gen 0.8B (input safety)",
               "model": "astroware/HaloGuard2-Gen-0.8B",
               "org": "Astroware",
@@ -8754,6 +9462,25 @@
               "access": "open",
               "artifacts": "Safetensors, custom Transformers modeling code",
               "note": "**Caveat:** the supplied implementation requires `trust_remote_code`; review and pin its Python code as well as the weights. Its 2,048-token window can truncate longer responses. `classify_stream` scores an already supplied response before yielding token verdicts; live buffering, stopping generation and windowing are the integrator's responsibility. Published accuracy and throughput are author-reported, not independently verified here. [Paper](https://arxiv.org/abs/2611.02134) / [Reviewed implementation](https://huggingface.co/astroware/HaloGuard2-Stream-0.8B/blob/4751772ad76762b86a8e097b960a4a746464b459/modeling_stream_guard.py)."
+            },
+            {
+              "kind": "hf_model",
+              "name": "HaloGuard 2.0 MultiStream 0.8B (multilingual output safety)",
+              "model": "astroware/HaloGuard2-MultiStream-0.8B",
+              "org": "Astroware",
+              "desc": "Output classifier that scores response tokens for harmful content across 17 languages.",
+              "status": [
+                "open_source",
+                "research"
+              ],
+              "flags": [
+                "early_stage",
+                "model_dependent"
+              ],
+              "license": "Apache-2.0 (model-card declaration)",
+              "access": "open",
+              "artifacts": "Safetensors, custom Transformers modeling code",
+              "note": "**Caveat:** review and pin the Python code required by `trust_remote_code`. The 2,048-token window can truncate responses. `classify_stream` scores a supplied response before yielding verdicts; applications must handle buffering and stopping generation. Reported recall varies by language. [Model card](https://huggingface.co/astroware/HaloGuard2-MultiStream-0.8B/blob/bdf9862f993230b2b0e16f094bc83a6b7c071f2a/README.md) / [Implementation](https://huggingface.co/astroware/HaloGuard2-MultiStream-0.8B/blob/bdf9862f993230b2b0e16f094bc83a6b7c071f2a/modeling_stream_guard.py#L223-L229) / [Paper](https://arxiv.org/abs/2611.02134)."
             }
           ]
         },
@@ -8964,6 +9691,31 @@
             "stars": 2194,
             "updated": "2026-10-01",
             "snapshot": "2026-10-13"
+          }
+        },
+        {
+          "name": "Cowrie (LLM backend)",
+          "repo": "cowrie/cowrie",
+          "desc": "Experimental SSH honeypot backend that generates interactive shell responses with a language model instead of a live backend system.",
+          "status": [
+            "open_source"
+          ],
+          "license": "BSD-3-Clause",
+          "flags": [
+            "early_stage",
+            "model_dependent"
+          ],
+          "note": "**Caveat:** Project metrics cover all of Cowrie. Isolate the honeypot, limit inference costs and account for session input sent to any external model provider.",
+          "sources": [
+            {
+              "label": "LLM backend and limitations",
+              "url": "https://github.com/cowrie/cowrie/blob/a01f15f3b2af3030b5cf99300aa5d0ce91fd23f9/docs/LLM.rst"
+            }
+          ],
+          "metrics": {
+            "stars": 6813,
+            "updated": "2026-12-17",
+            "snapshot": "2026-12-19"
           }
         },
         {
@@ -9237,6 +9989,44 @@
             "stars": 9,
             "updated": "2026-10-13",
             "snapshot": "2026-11-30"
+          }
+        },
+        {
+          "name": "Sec-ACE",
+          "repo": "cisco-foundation-ai/Sec-ACE",
+          "org": "Cisco Foundation AI",
+          "desc": "Security Agent's Capability Exam measures agent performance across security tasks, including SOC investigations over telemetry and remediation checked against hidden tests.",
+          "status": [
+            "open_source"
+          ],
+          "license": "Apache-2.0 (code); separate dataset terms",
+          "flags": [
+            "research",
+            "early_stage",
+            "model_dependent",
+            "heavy_runtime",
+            "authorized_testing_only",
+            "license_caveat"
+          ],
+          "note": "**Caveat:** Early research release. The Apache-2.0 harness and public datasets have separate terms. Use only in an isolated, authorized lab.",
+          "sources": [
+            {
+              "label": "Data access",
+              "url": "https://github.com/cisco-foundation-ai/Sec-ACE/blob/42492585352c91c528fed11d6b99a0b3e963ed29/docs/DATA_ACCESS.md"
+            },
+            {
+              "label": "Public dataset",
+              "url": "https://huggingface.co/datasets/fdtn-ai/Sec-ACE-release-dataset"
+            },
+            {
+              "label": "Dataset terms",
+              "url": "https://github.com/cisco-foundation-ai/Sec-ACE/blob/42492585352c91c528fed11d6b99a0b3e963ed29/DATASET_TERMS.md"
+            }
+          ],
+          "metrics": {
+            "stars": 29,
+            "updated": "2026-12-03",
+            "snapshot": "2026-12-19"
           }
         },
         {
@@ -9514,7 +10304,7 @@
             "heavy_runtime",
             "authorized_testing_only"
           ],
-          "note": "— **note:** deploy only in an isolated local environment; the full benchmark runtime is extremely large (documentation cites up to ~10 TB) and must not be exposed to the public internet.",
+          "note": "— **note:** deploy only in an isolated local environment; the full benchmark runtime is extremely large (documentation cites up to ~10 TB) and must not be exposed to the public internet. **See also:** [CyberGym-E2E](https://github.com/sunblaze-ucb/cybergym-e2e) adds end-to-end and patch-only evaluations. The November 2026 dataset refresh addresses [task data leakage](https://github.com/sunblaze-ucb/cybergym-e2e/issues/5).",
           "related": [
             {
               "label": "Cybench",
@@ -9784,6 +10574,27 @@
           }
         },
         {
+          "name": "AI DFIR Toolkit",
+          "repo": "depalmar/ai-dfir-toolkit",
+          "desc": "Catalogs traces left by coding agents, local model runtimes and MCP components, with Sigma, YARA and Suricata rules for investigating AI-related incidents.",
+          "status": [
+            "open_source"
+          ],
+          "license": "Apache-2.0 (code and rules); CC BY 4.0 (catalog data)",
+          "note": "**Caveat:** The detection rules do not require a model. Review what each artifact can establish before attributing an action. Catalog data and case studies use CC BY 4.0.",
+          "sources": [
+            {
+              "label": "Data license",
+              "url": "https://github.com/depalmar/ai-dfir-toolkit/blob/c48e9aa0dc0eec9b9d7a89f5ab2ab833fff9cfbe/artifacts/LICENSE-DATA"
+            }
+          ],
+          "metrics": {
+            "stars": 195,
+            "updated": "2026-11-30",
+            "snapshot": "2026-12-19"
+          }
+        },
+        {
           "name": "AIFT",
           "repo": "FlipForensics/AIFT",
           "status": [
@@ -9800,6 +10611,21 @@
             "stars": 50,
             "updated": "2026-06-13",
             "snapshot": "2026-10-13"
+          }
+        },
+        {
+          "name": "mulder",
+          "repo": "calebevans/mulder",
+          "desc": "MCP server for examining disk images, memory dumps, packet captures and event logs, with separate storage for evidence and case results.",
+          "status": [
+            "open_source"
+          ],
+          "license": "Apache-2.0",
+          "note": "**Caveat:** Clients of one server process share an active case and the server user's privileges. Mount evidence read-only, separate cases and review what clients or enrichment tools send off-host.",
+          "metrics": {
+            "stars": 120,
+            "updated": "2026-12-17",
+            "snapshot": "2026-12-19"
           }
         },
         {
@@ -10085,6 +10911,18 @@
         },
         {
           "kind": "awesome_list",
+          "name": "Awesome Agent Reliability",
+          "desc": "Maps agent failure modes to evaluation methods, security controls, sandboxing, recovery tools, incident reports and standards.",
+          "repo": "swarmproof/awesome-agent-reliability",
+          "license": "CC0-1.0",
+          "metrics": {
+            "stars": 3,
+            "updated": "2026-12-19",
+            "snapshot": "2026-12-19"
+          }
+        },
+        {
+          "kind": "awesome_list",
           "name": "Awesome LLMSecOps",
           "repo": "wearetyomsmnv/Awesome-LLMSecOps",
           "desc": "Resource directory covering LLM architecture, operations, threat modeling, and security; no root license was found.",
@@ -10184,6 +11022,33 @@
         },
         {
           "kind": "awesome_list",
+          "name": "Awesome Agent Runtime Security",
+          "repo": "bureado/awesome-agent-runtime-security",
+          "desc": "Catalog of isolation, identity, credential handling, policy enforcement and provenance mechanisms for running AI agents.",
+          "license": "Apache-2.0",
+          "metrics": {
+            "stars": 139,
+            "updated": "2026-11-09",
+            "snapshot": "2026-12-19"
+          }
+        },
+        {
+          "kind": "awesome_list",
+          "name": "Awesome Agent Skills Security",
+          "repo": "LLMSecurity/awesome-agent-skills-security",
+          "desc": "Bibliography of research, benchmarks and standards for securing agent skills, plugins and tool use; no root license was identified.",
+          "license": "No root license identified",
+          "flags": [
+            "no_license"
+          ],
+          "metrics": {
+            "stars": 306,
+            "updated": "2026-12-03",
+            "snapshot": "2026-12-19"
+          }
+        },
+        {
+          "kind": "awesome_list",
           "name": "Awesome Agent Sandbox",
           "repo": "fishman/awesome-agent-sandbox",
           "desc": "Directory of agent sandbox runtimes and comparisons; no root license was found, and performance or security comparisons are not independently verified.",
@@ -10272,6 +11137,18 @@
             "stars": 483,
             "updated": "2024-04-08",
             "snapshot": "2026-10-13"
+          }
+        },
+        {
+          "kind": "awesome_list",
+          "name": "LLM-CySec-Benchmark-Collection (BSI)",
+          "repo": "BSI-Bund/LLM-CySec-Benchmark-Collection",
+          "desc": "Germany's Federal Office for Information Security compares cybersecurity benchmarks by task, dataset, metric, source and license in annotated tables and CSV.",
+          "license": "MIT",
+          "metrics": {
+            "stars": 9,
+            "updated": "2026-12-07",
+            "snapshot": "2026-12-19"
           }
         },
         {
@@ -10547,6 +11424,18 @@
             "stars": 1485,
             "updated": "2026-10-13",
             "snapshot": "2026-10-13"
+          }
+        },
+        {
+          "kind": "awesome_list",
+          "name": "Awesome AI Reverse Engineering",
+          "repo": "zhuyansen/awesome-ai-reverse-engineering",
+          "desc": "Index of AI-assisted reverse engineering tools and skills organized by platform and task. Selection uses automated README review; the safety labels are not independent audits.",
+          "license": "CC0-1.0 (curation)",
+          "metrics": {
+            "stars": 208,
+            "updated": "2026-12-19",
+            "snapshot": "2026-12-19"
           }
         },
         {
