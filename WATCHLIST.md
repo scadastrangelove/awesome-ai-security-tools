@@ -38,6 +38,8 @@ Runtime security review: 2026-12-20, eighteen candidates from [Awesome Agent Run
 
 ## Candidates
 
+- [mcp-doctor](https://github.com/omnilertlab/mcp-doctor) - MIT. Local, offline CLI and MCP server that scans MCP configurations for Claude, Cursor, VS Code and Windsurf, flagging leaked secrets, dangerous permissions, tool poisoning and schema drift, with a 0-100 score, autofix and SARIF output. Very new project with no independent adoption signal yet; revisit once usage or maintenance history is clearer. *Metadata 2026-12-20: 0 stars · created 2026-12-19.*
+
 - [TOLAP](https://github.com/awslabs/tolap) - Apache-2.0. AWS Labs SDKs enforce access to rows, fields and objects inside tools. Revisit when independent integrations demonstrate consistent decisions across connectors. [SDK threat model](https://github.com/awslabs/tolap/blob/876248cb684617843e974d831aa60af6cdddd888/docs/security/threat-model.md). *Metadata 2026-12-20: 15 stars · created 2026-07-28 · last commit 2026-12-18.*
 
 - [Agent Egress Bench](https://github.com/pipelab-org/agent-egress-bench) - Apache-2.0. Corpus and scoring harness for testing agent egress controls rather than model behavior. The Pipelock adapter and published results come from the same project team. Look for independent runs against other implementations. [Scoring specification](https://github.com/pipelab-org/agent-egress-bench/blob/1dedd25ae7f7c0a4a941658d023c09343480787f/docs/SPEC.md). *Metadata 2026-12-20: 25 stars · created 2026-03-07 · last commit 2026-12-18.*
