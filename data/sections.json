@@ -3594,6 +3594,25 @@
                 "updated": "2026-11-09",
                 "snapshot": "2026-11-14"
               }
+            },
+            {
+              "name": "local-pii-redactor",
+              "repo": "yuterigele/local-pii-redactor",
+              "desc": "Local Go OpenAI-compatible proxy paired with a fine-tuned 0.5B Qwen2.5 model (GGUF Q4_K_M / ONNX INT4) and deterministic regex fallback that replaces PII, cloud keys, and database URIs with ephemeral placeholders before forwarding requests and restores them across SSE streams.",
+              "license": "Apache-2.0",
+              "status": [
+                "open_source"
+              ],
+              "flags": [
+                "early_stage",
+                "model_dependent"
+              ],
+              "note": "— **note:** young project with limited independent adoption; benchmark numbers are project-reported on a 20-case adversarial set (compact JSON relies on gateway json.Indent preprocessing and regex fallback), and reversible placeholders are not anonymization.",
+              "metrics": {
+                "stars": 0,
+                "updated": "2026-12-19",
+                "snapshot": "2026-12-20"
+              }
             }
           ]
         }
