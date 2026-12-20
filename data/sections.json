@@ -293,7 +293,7 @@
     {
       "title": "AI Agent & Coding-Agent Security",
       "anchor": "ai-agent--coding-agent-security",
-      "intro": "Securing the AI agents themselves — auditing coding agents (Claude Code, Codex, OpenClaw), scanning skills / plugins / MCP manifests, and governance for agentic development. A fast-moving 2026 category, split below by role.",
+      "intro": "<a name=\"runtime-protection--enforcement\"></a>\n\nAudit coding agents, skills and MCP servers, or compare standards and benchmarks. For runtime controls, choose [where code runs](#sandboxing--execution-isolation), [which actions are blocked or recorded](#runtime-enforcement-monitoring--audit), or [who can access a service](#agent-identity-credentials--delegation).",
       "groups": [
         {
           "title": "Scanners & Auditors",
@@ -1287,6 +1287,64 @@
               }
             },
             {
+              "name": "OWASP Agent Control Standard (ACS)",
+              "repo": "GenAI-Security-Project/agent-control-standard",
+              "org": "OWASP GenAI Security Project",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0 (code); CC BY-SA 4.0 (documentation)",
+              "flags": [
+                "early_stage",
+                "license_caveat"
+              ],
+              "desc": "Defines a protocol for an external guardian to allow, modify or deny agent actions and record decisions, with adapters and reference implementations.",
+              "note": "**Caveat:** The agent integration must submit actions and enforce decisions. Code is Apache-2.0; documentation is CC BY-SA 4.0.",
+              "sources": [
+                {
+                  "label": "Reference implementations",
+                  "url": "https://github.com/GenAI-Security-Project/agent-control-standard/blob/8c4cef0005ef19f40a8c0f60d27f01068dc1e150/reference-implementations/README.md"
+                },
+                {
+                  "label": "Documentation license",
+                  "url": "https://github.com/GenAI-Security-Project/agent-control-standard/blob/8c4cef0005ef19f40a8c0f60d27f01068dc1e150/LICENSE-DOCS"
+                }
+              ],
+              "metrics": {
+                "stars": 311,
+                "updated": "2026-12-20",
+                "snapshot": "2026-12-20"
+              }
+            },
+            {
+              "name": "SAF-MCP",
+              "repo": "secure-agentic-framework/saf-mcp",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0 (code); CC BY 4.0 (documentation); CSL 1.0 (new mitigation contributions)",
+              "flags": [
+                "license_caveat"
+              ],
+              "desc": "Maps agent and MCP threats to stable technique IDs, mitigation guidance, detection rules and validation cases.",
+              "note": "**Caveat:** The coverage matrix records mappings, not real-world detection rates. Code uses Apache-2.0, documentation CC BY 4.0, and new mitigation contributions CSL 1.0.",
+              "sources": [
+                {
+                  "label": "Detection coverage",
+                  "url": "https://github.com/secure-agentic-framework/saf-mcp/blob/d3d40297c478d2680d315399b6aaf317e5aa15b8/detections/COVERAGE.md"
+                },
+                {
+                  "label": "License split",
+                  "url": "https://github.com/secure-agentic-framework/saf-mcp/blob/d3d40297c478d2680d315399b6aaf317e5aa15b8/LICENSE"
+                }
+              ],
+              "metrics": {
+                "stars": 370,
+                "updated": "2026-09-03",
+                "snapshot": "2026-12-20"
+              }
+            },
+            {
               "name": "Agent Governance Toolkit",
               "repo": "microsoft/agent-governance-toolkit",
               "org": "Microsoft",
@@ -1392,6 +1450,30 @@
                 "stars": 5057,
                 "updated": "2026-10-12",
                 "snapshot": "2026-10-13"
+              }
+            },
+            {
+              "name": "Guardians",
+              "repo": "metareflection/guardians",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "flags": [
+                "research"
+              ],
+              "desc": "Checks structured agent plans before execution using taint analysis, sequence constraints and Z3 proofs over tool preconditions and effects.",
+              "note": "**Caveat:** The verifier depends on accurate tool contracts and an explicit plan. It does not monitor arbitrary actions outside that plan.",
+              "sources": [
+                {
+                  "label": "Verifier and examples",
+                  "url": "https://github.com/metareflection/guardians/blob/59e52d9f1cbefdb344245304e260e647489a647b/README.md"
+                }
+              ],
+              "metrics": {
+                "stars": 167,
+                "updated": "2026-07-16",
+                "snapshot": "2026-12-20"
               }
             },
             {
@@ -1645,83 +1727,91 @@
           ]
         },
         {
-          "title": "Runtime Protection & Enforcement",
+          "title": "Sandboxing & Execution Isolation",
           "entries": [
             {
-              "name": "Vestige",
-              "repo": "samvallad33/vestige",
+              "name": "coop",
+              "repo": "trailofbits/coop",
+              "org": "Trail of Bits",
               "status": [
                 "open_source"
               ],
-              "license": "AGPL-3.0-only",
+              "license": "Apache-2.0",
               "flags": [
-                "copyleft"
+                "heavy_runtime"
               ],
-              "desc": "Local Rust guard for coding-agent tool calls with audit records and cross-session memory.",
-              "note": "**Caveat:** Hooks only observe actions routed through them. Signatures can authenticate available records; they do not prove that the log captured every action or that an unmediated process was blocked.",
-              "metrics": {
-                "stars": 666,
-                "updated": "2026-12-08",
-                "snapshot": "2026-12-09"
-              },
+              "desc": "Runs coding agents in disposable Firecracker microVMs on Linux or Lima VMs on macOS, with an optional host-side credential proxy.",
+              "note": "**Caveat:** Guest code can modify writable host mounts and use credentials forwarded directly into the VM.",
               "sources": [
                 {
-                  "label": "Cargo manifest",
-                  "url": "https://github.com/samvallad33/vestige/blob/b28e523d9bdb1cdb4d455d51f41a4239c41818a9/Cargo.toml"
+                  "label": "Threat model",
+                  "url": "https://github.com/trailofbits/coop/blob/5c52f7c3cbce2bdc805b29e040b89cd72b74a9ff/THREAT_MODEL.md"
+                },
+                {
+                  "label": "Trust boundaries",
+                  "url": "https://github.com/trailofbits/coop/blob/5c52f7c3cbce2bdc805b29e040b89cd72b74a9ff/docs/trust-model.md"
                 }
-              ]
+              ],
+              "metrics": {
+                "stars": 861,
+                "updated": "2026-12-18",
+                "snapshot": "2026-12-20"
+              }
             },
             {
-              "name": "OpenAPPA",
-              "repo": "archestra-ai/OpenAPPA",
-              "org": "Archestra",
+              "name": "Monty",
+              "repo": "pydantic/monty",
+              "org": "Pydantic",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "desc": "Interprets a subset of Python in Rust, with explicit host capabilities and resource limits for agent-generated code.",
+              "note": "**Caveat:** Review the files, callbacks and host objects exposed to the interpreter. It cannot constrain what a trusted callback does on the host.",
+              "sources": [
+                {
+                  "label": "Threat model",
+                  "url": "https://github.com/pydantic/monty/blob/275ef38d9a4db29d6f922edc629e25e57f897e95/docs/security/threat-model.md"
+                },
+                {
+                  "label": "Resource limits",
+                  "url": "https://github.com/pydantic/monty/blob/275ef38d9a4db29d6f922edc629e25e57f897e95/docs/resource-limits.md"
+                }
+              ],
+              "metrics": {
+                "stars": 9363,
+                "updated": "2026-12-20",
+                "snapshot": "2026-12-20"
+              }
+            },
+            {
+              "name": "MXC",
+              "repo": "microsoft/mxc",
+              "org": "Microsoft",
               "status": [
                 "open_source"
               ],
               "license": "MIT",
               "flags": [
-                "early_stage",
-                "model_dependent"
+                "telemetry"
               ],
-              "desc": "Rust information-flow policy engine and agent-tool runtime that tracks trajectory labels and effects and binds approvals to actions using recorded events.",
-              "note": "**Caveat:** preview/RFC with evolving interfaces. Policy evaluation is deterministic for fixed policy and recorded evidence, not for whole-agent behavior; protection requires correct tool contracts, trusted labels, and complete mediation. Configured annotation authorities may use LLMs, and project-run benchmarks do not establish universal prompt-injection or exfiltration prevention.",
-              "metrics": {
-                "stars": 1556,
-                "updated": "2026-10-13",
-                "snapshot": "2026-10-13"
-              },
+              "desc": "Applies filesystem, network and UI policies through a common SDK for process sandboxes, containers and VMs on Windows, Linux and macOS.",
+              "note": "**Caveat:** Controls depend on the backend. `--audit` disables containment. Eligible Windows builds send required diagnostics regardless of consent settings; source builds can omit the telemetry component.",
               "sources": [
                 {
-                  "label": "Reviewed policy checks",
-                  "url": "https://github.com/archestra-ai/OpenAPPA/blob/85465feb8214f662dd21d40df2c01964e5b099fa/appa-engine/src/check.rs"
+                  "label": "Audit mode",
+                  "url": "https://github.com/microsoft/mxc/blob/6ed7dd96129b1acce9abcf612a353e5ef93cf20c/README.md#audit-mode"
                 },
                 {
-                  "label": "Recorded-state projection",
-                  "url": "https://github.com/archestra-ai/OpenAPPA/blob/85465feb8214f662dd21d40df2c01964e5b099fa/appa-engine/src/projection.rs"
+                  "label": "Windows telemetry",
+                  "url": "https://github.com/microsoft/mxc/blob/6ed7dd96129b1acce9abcf612a353e5ef93cf20c/docs/telemetry.md"
                 }
-              ]
-            },
-            {
-              "name": "Spring MCP Security",
-              "repo": "spring-ai-community/mcp-security",
-              "org": "Spring AI Community",
-              "status": [
-                "open_source"
               ],
-              "license": "Apache-2.0",
-              "desc": "Spring security components for MCP authentication, JWT audience validation, principal-bound sessions, and transport Origin/Host checks.",
-              "note": "**Caveat:** match library and Spring AI versions and the supported transport/stack combination. Operators must configure issuers, scopes, and application authorization; these controls do not detect prompt injection.",
               "metrics": {
-                "stars": 118,
-                "updated": "2026-09-20",
-                "snapshot": "2026-10-13"
-              },
-              "related": [
-                {
-                  "label": ".NET MCP OAuth/Entra/DPoP samples (configured identity provider and compatible clients required)",
-                  "url": "https://github.com/damienbod/McpSecurity"
-                }
-              ]
+                "stars": 3276,
+                "updated": "2026-12-18",
+                "snapshot": "2026-12-20"
+              }
             },
             {
               "name": "yoloAI",
@@ -1776,25 +1866,6 @@
               "metrics": {
                 "stars": 210,
                 "updated": "2026-10-11",
-                "snapshot": "2026-10-13"
-              }
-            },
-            {
-              "name": "Crust",
-              "repo": "BakeLens/crust",
-              "status": [
-                "open_source"
-              ],
-              "license": "Elastic-2.0",
-              "flags": [
-                "license_caveat",
-                "telemetry"
-              ],
-              "desc": "Local Go gateway that extracts tool calls from supported model API responses and applies rules before forwarding them to an agent.",
-              "note": "**Caveat:** source-available under Elastic License 2.0, including managed-service restrictions, not a permissive OSS license. Only intercepted supported paths are covered; parse failures can pass the original body through. The sample forwards to OpenRouter, disables local telemetry, and leaves the storage encryption key empty; review provider disclosure and any enabled local records.",
-              "metrics": {
-                "stars": 439,
-                "updated": "2026-03-30",
                 "snapshot": "2026-10-13"
               }
             },
@@ -1888,6 +1959,34 @@
               }
             },
             {
+              "name": "Capsem",
+              "repo": "google/capsem",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "flags": [
+                "heavy_runtime"
+              ],
+              "desc": "Runs coding agents in Linux VMs on macOS and Linux, with HTTPS inspection, MCP tool routing and session logs.",
+              "note": "**Caveat:** Requires Apple Silicon or a KVM-capable host. Published under the Google organization, but not an officially supported Google product.",
+              "sources": [
+                {
+                  "label": "Release packages",
+                  "url": "https://github.com/google/capsem/releases/tag/v0.7.2"
+                },
+                {
+                  "label": "Platforms and disclaimer",
+                  "url": "https://github.com/google/capsem/blob/c1018eacbcfb1de12aaadb56b1a388d107ef074d/README.md#supported-platforms"
+                }
+              ],
+              "metrics": {
+                "stars": 197,
+                "updated": "2026-11-02",
+                "snapshot": "2026-12-20"
+              }
+            },
+            {
               "name": "OpenShell",
               "repo": "ai-openshell/openshell",
               "org": "NVIDIA",
@@ -1965,38 +2064,6 @@
                 "stars": 18528,
                 "updated": "2026-12-19",
                 "snapshot": "2026-12-19"
-              }
-            },
-            {
-              "name": "Numbat",
-              "repo": "perplexityai/numbat",
-              "org": "Perplexity AI",
-              "desc": "Endpoint-local visibility and detection for AI-agent activity across hooks, plugins, OTLP, and on-disk artifacts, with CEL rules, multi-step sequence detections, and forensic reconstruction.",
-              "license": "Apache-2.0",
-              "status": [
-                "open_source"
-              ],
-              "note": "— **note:** monitoring is the default posture; blocking is opt-in, limited to supported synchronous pre-action hooks, and the shipped rules are monitor-only until operators explicitly configure enforcement.",
-              "metrics": {
-                "stars": 1109,
-                "updated": "2026-10-09",
-                "snapshot": "2026-10-13"
-              }
-            },
-            {
-              "name": "agentsh",
-              "repo": "canyonroad/agentsh",
-              "org": "Canyon Road",
-              "desc": "Execution-layer policy shell for AI agents that intercepts file, network, process, signal, and selected database activity and emits structured audit events.",
-              "license": "Apache-2.0",
-              "status": [
-                "open_source"
-              ],
-              "note": "— **note:** the shell shim bypasses policy for non-TTY stdin unless `--force` is used, which is critical for headless agents and CI. Linux is the production target; native macOS enforcement is alpha and native Windows drivers are not yet production-ready.",
-              "metrics": {
-                "stars": 393,
-                "updated": "2026-09-15",
-                "snapshot": "2026-10-13"
               }
             },
             {
@@ -2122,6 +2189,385 @@
               }
             },
             {
+              "name": "ToolHive",
+              "repo": "stacklok/toolhive",
+              "org": "Stacklok",
+              "desc": "Platform for running MCP servers in isolated containers with per-request identity/access policy, registry and gateway workflows, audit logs, Kubernetes operator support, and observability hooks.",
+              "status": [
+                "open_source"
+              ],
+              "related": [
+                {
+                  "label": "microsandbox",
+                  "url": "https://github.com/superradcompany/microsandbox"
+                },
+                {
+                  "label": "defenseclaw",
+                  "url": "https://github.com/cisco-ai-defense/defenseclaw"
+                }
+              ],
+              "metrics": {
+                "stars": 2276,
+                "updated": "2026-10-13",
+                "snapshot": "2026-10-13"
+              }
+            },
+            {
+              "name": "smolvm",
+              "repo": "smol-machines/smolvm",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "desc": "Embeds Linux VMs in agent applications with opt-in networking, host-based egress rules and credential substitution outside the guest.",
+              "note": "**Caveat:** Host mounts and exposed services expand what the guest can reach. The runtime alone does not isolate multiple tenants of a shared control plane.",
+              "sources": [
+                {
+                  "label": "Security model",
+                  "url": "https://github.com/smol-machines/smolvm/blob/17dca74196e4fa0d1d8472c7f97fa4ef17dd8b45/docs/security-model.md"
+                }
+              ],
+              "metrics": {
+                "stars": 7441,
+                "updated": "2026-12-20",
+                "snapshot": "2026-12-20"
+              }
+            },
+            {
+              "name": "microsandbox",
+              "repo": "superradcompany/microsandbox",
+              "desc": "Local-first, microVM-backed programmable sandboxes for AI agents with SDKs, CLI, MCP support, and rootless hardware isolation.",
+              "status": [
+                "open_source"
+              ],
+              "related": [
+                {
+                  "label": "defenseclaw",
+                  "url": "https://github.com/cisco-ai-defense/defenseclaw"
+                },
+                {
+                  "label": "agents-sandbox launcher for microsandbox (GPL-3.0)",
+                  "url": "https://github.com/inoio/agents-sandbox"
+                }
+              ],
+              "metrics": {
+                "stars": 8669,
+                "updated": "2026-10-12",
+                "snapshot": "2026-10-13"
+              }
+            },
+            {
+              "name": "Brig",
+              "repo": "brig-sh/brig",
+              "desc": "Runs coding-agent sessions in microVMs on supported macOS and Linux hosts with configurable network policies.",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "flags": [
+                "telemetry",
+                "heavy_runtime"
+              ],
+              "note": "**Caveat:** The shared project is writable, including its Git metadata. Egress is unrestricted without a policy. Strict image verification is opt-in. The interactive CLI asks before enabling telemetry.",
+              "sources": [
+                {
+                  "label": "Egress policy",
+                  "url": "https://github.com/brig-sh/brig/blob/v0.7.5/docs/security.md#L1825-L1842"
+                },
+                {
+                  "label": "Host access and image verification",
+                  "url": "https://github.com/brig-sh/brig/blob/cef46d4f1f09db5d3f44ef13b56a43bf8143efe8/README.md#L89-L110"
+                }
+              ],
+              "metrics": {
+                "stars": 305,
+                "updated": "2026-12-19",
+                "snapshot": "2026-12-19"
+              }
+            },
+            {
+              "name": "AIO Sandbox",
+              "repo": "agent-infra/sandbox",
+              "license": "Apache-2.0 public SDKs and documentation",
+              "desc": "All-in-one Docker workspace for AI agents with browser, shell, file, code-execution, MCP, and VSCode interfaces, plus API-key/JWT controls and private-deployment guidance.",
+              "status": [
+                "open_source"
+              ],
+              "flags": [
+                "license_caveat"
+              ],
+              "note": "— **note:** the public repository ships SDKs, integrations, and docs rather than the core runtime service; official Chromium-enabled deployments use `seccomp=unconfined`. Treat it as a trusted execution environment, not a hardened isolation boundary; use separate VMs or a hardened runtime plus network policy for hostile workloads.",
+              "related": [
+                {
+                  "label": "Kubernetes Agent Sandbox",
+                  "url": "https://github.com/kubernetes-sigs/agent-sandbox"
+                },
+                {
+                  "label": "microsandbox",
+                  "url": "https://github.com/superradcompany/microsandbox"
+                },
+                {
+                  "label": "EdgeBox desktop sandbox (GPL-3.0; README recommends a successor; escape resistance unverified)",
+                  "url": "https://github.com/BIGPPWONG/EdgeBox"
+                },
+                {
+                  "label": "Ephemeral cooperative workspace isolation (shared sandbox/provider trust; not hostile-tenant containment)",
+                  "url": "https://github.com/Ephemeral-AI-Lab/ephemeral-sandbox"
+                }
+              ],
+              "metrics": {
+                "stars": 6149,
+                "updated": "2026-09-14",
+                "snapshot": "2026-10-13"
+              }
+            },
+            {
+              "name": "Agent Substrate",
+              "repo": "agent-substrate/substrate",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "flags": [
+                "heavy_runtime"
+              ],
+              "desc": "Isolates Kubernetes agent workloads with gVisor or Cloud Hypervisor and assigns short-lived SPIFFE identities for per-agent network access.",
+              "note": "**Caveat:** Requires a cluster. The gVisor backend shares the host kernel; the microVM backend runs a separate guest kernel.",
+              "sources": [
+                {
+                  "label": "Threat model",
+                  "url": "https://github.com/agent-substrate/substrate/blob/6a1ae7c539e9280124dd001422422a39f1132a7a/docs/security/threat-model.md"
+                },
+                {
+                  "label": "Identity",
+                  "url": "https://github.com/agent-substrate/substrate/blob/6a1ae7c539e9280124dd001422422a39f1132a7a/docs/security/identity.md"
+                }
+              ],
+              "metrics": {
+                "stars": 9173,
+                "updated": "2026-12-19",
+                "snapshot": "2026-12-20"
+              }
+            },
+            {
+              "name": "Kubernetes Agent Sandbox",
+              "repo": "kubernetes-sigs/agent-sandbox",
+              "org": "Kubernetes SIG Apps",
+              "license": "Apache-2.0",
+              "desc": "Kubernetes CRDs and controllers for isolated, stateful singleton agent workloads, delegating low-level isolation to configured runtimes such as gVisor or Kata Containers.",
+              "status": [
+                "open_source"
+              ],
+              "flags": [
+                "early_stage"
+              ],
+              "note": "— **note:** sandbox orchestrator, not an isolation runtime itself; security depends on the selected RuntimeClass, network policy, and workload configuration.",
+              "sources": [
+                {
+                  "label": "Kubernetes announcement",
+                  "url": "https://kubernetes.io/blog/2026/03/20/running-agents-on-kubernetes-with-agent-sandbox/"
+                }
+              ],
+              "related": [
+                {
+                  "label": "AIO Sandbox",
+                  "url": "https://github.com/agent-infra/sandbox"
+                }
+              ],
+              "metrics": {
+                "stars": 4235,
+                "updated": "2026-10-12",
+                "snapshot": "2026-10-13"
+              }
+            },
+            {
+              "name": "Sandlock",
+              "repo": "multikernel/sandlock",
+              "org": "Multikernel",
+              "desc": "Unprivileged Linux process sandbox using Landlock, seccomp-BPF, and seccomp user notification to apply per-process filesystem, network, syscall, and execution policies without a container or VM.",
+              "license": "Apache-2.0",
+              "status": [
+                "open_source"
+              ],
+              "note": "— **note:** Linux-kernel process isolation rather than prompt-injection detection; protection depends on available Landlock and seccomp features and is not a multi-tenant VM boundary.",
+              "related": [
+                {
+                  "label": "Sandbox Probe",
+                  "url": "https://github.com/controlplaneio/sandbox-probe"
+                },
+                {
+                  "label": "AIO Sandbox",
+                  "url": "https://github.com/agent-infra/sandbox"
+                }
+              ],
+              "metrics": {
+                "stars": 566,
+                "updated": "2026-10-12",
+                "snapshot": "2026-10-13"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Runtime Enforcement, Monitoring & Audit",
+          "entries": [
+            {
+              "name": "Prempti",
+              "repo": "falcosecurity/prempti",
+              "org": "Falco",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "flags": [
+                "early_stage"
+              ],
+              "desc": "Applies Falco rules to coding-agent tool calls, allowing, denying or requesting confirmation through agent hooks.",
+              "note": "**Caveat:** Monitor mode only observes. The hooks require a cooperating client, and Codex support is experimental on Linux.",
+              "sources": [
+                {
+                  "label": "Client support",
+                  "url": "https://github.com/falcosecurity/prempti/blob/cf0dbb7afa7e65303429c107247fc3bc625e9bac/README.md"
+                },
+                {
+                  "label": "Rule semantics",
+                  "url": "https://github.com/falcosecurity/prempti/blob/cf0dbb7afa7e65303429c107247fc3bc625e9bac/rules/README.md"
+                }
+              ],
+              "metrics": {
+                "stars": 237,
+                "updated": "2026-11-30",
+                "snapshot": "2026-12-20"
+              }
+            },
+            {
+              "name": "Gryph",
+              "repo": "safedep/gryph",
+              "org": "SafeDep",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "desc": "Collects local audit records from coding agents and uses YAML rules to block, warn about or redirect tool calls.",
+              "note": "**Caveat:** Policy checks are disabled by default (`policy.enabled: false`). Blocking requires an enabled policy and a pre-action hook; exports and SafeDep Cloud are optional.",
+              "sources": [
+                {
+                  "label": "Defaults and threat model",
+                  "url": "https://github.com/safedep/gryph/blob/e66f138a774ccd8648c1a84b548b74a80bd0661d/docs/security-policy-threat-model.md"
+                }
+              ],
+              "metrics": {
+                "stars": 186,
+                "updated": "2026-11-20",
+                "snapshot": "2026-12-20"
+              }
+            },
+            {
+              "name": "Vestige",
+              "repo": "samvallad33/vestige",
+              "status": [
+                "open_source"
+              ],
+              "license": "AGPL-3.0-only",
+              "flags": [
+                "copyleft"
+              ],
+              "desc": "Local Rust guard for coding-agent tool calls with audit records and cross-session memory.",
+              "note": "**Caveat:** Hooks only observe actions routed through them. Signatures can authenticate available records; they do not prove that the log captured every action or that an unmediated process was blocked.",
+              "metrics": {
+                "stars": 666,
+                "updated": "2026-12-08",
+                "snapshot": "2026-12-09"
+              },
+              "sources": [
+                {
+                  "label": "Cargo manifest",
+                  "url": "https://github.com/samvallad33/vestige/blob/b28e523d9bdb1cdb4d455d51f41a4239c41818a9/Cargo.toml"
+                }
+              ]
+            },
+            {
+              "name": "OpenAPPA",
+              "repo": "archestra-ai/OpenAPPA",
+              "org": "Archestra",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "flags": [
+                "early_stage",
+                "model_dependent"
+              ],
+              "desc": "Rust information-flow policy engine and agent-tool runtime that tracks trajectory labels and effects and binds approvals to actions using recorded events.",
+              "note": "**Caveat:** preview/RFC with evolving interfaces. Policy evaluation is deterministic for fixed policy and recorded evidence, not for whole-agent behavior; protection requires correct tool contracts, trusted labels, and complete mediation. Configured annotation authorities may use LLMs, and project-run benchmarks do not establish universal prompt-injection or exfiltration prevention.",
+              "metrics": {
+                "stars": 1556,
+                "updated": "2026-10-13",
+                "snapshot": "2026-10-13"
+              },
+              "sources": [
+                {
+                  "label": "Reviewed policy checks",
+                  "url": "https://github.com/archestra-ai/OpenAPPA/blob/85465feb8214f662dd21d40df2c01964e5b099fa/appa-engine/src/check.rs"
+                },
+                {
+                  "label": "Recorded-state projection",
+                  "url": "https://github.com/archestra-ai/OpenAPPA/blob/85465feb8214f662dd21d40df2c01964e5b099fa/appa-engine/src/projection.rs"
+                }
+              ]
+            },
+            {
+              "name": "Crust",
+              "repo": "BakeLens/crust",
+              "status": [
+                "open_source"
+              ],
+              "license": "Elastic-2.0",
+              "flags": [
+                "license_caveat",
+                "telemetry"
+              ],
+              "desc": "Local Go gateway that extracts tool calls from supported model API responses and applies rules before forwarding them to an agent.",
+              "note": "**Caveat:** source-available under Elastic License 2.0, including managed-service restrictions, not a permissive OSS license. Only intercepted supported paths are covered; parse failures can pass the original body through. The sample forwards to OpenRouter, disables local telemetry, and leaves the storage encryption key empty; review provider disclosure and any enabled local records.",
+              "metrics": {
+                "stars": 439,
+                "updated": "2026-03-30",
+                "snapshot": "2026-10-13"
+              }
+            },
+            {
+              "name": "Numbat",
+              "repo": "perplexityai/numbat",
+              "org": "Perplexity AI",
+              "desc": "Endpoint-local visibility and detection for AI-agent activity across hooks, plugins, OTLP, and on-disk artifacts, with CEL rules, multi-step sequence detections, and forensic reconstruction.",
+              "license": "Apache-2.0",
+              "status": [
+                "open_source"
+              ],
+              "note": "— **note:** monitoring is the default posture; blocking is opt-in, limited to supported synchronous pre-action hooks, and the shipped rules are monitor-only until operators explicitly configure enforcement.",
+              "metrics": {
+                "stars": 1109,
+                "updated": "2026-10-09",
+                "snapshot": "2026-10-13"
+              }
+            },
+            {
+              "name": "agentsh",
+              "repo": "canyonroad/agentsh",
+              "org": "Canyon Road",
+              "desc": "Execution-layer policy shell for AI agents that intercepts file, network, process, signal, and selected database activity and emits structured audit events.",
+              "license": "Apache-2.0",
+              "status": [
+                "open_source"
+              ],
+              "note": "— **note:** the shell shim bypasses policy for non-TTY stdin unless `--force` is used, which is critical for headless agents and CI. Linux is the production target; native macOS enforcement is alpha and native Windows drivers are not yet production-ready.",
+              "metrics": {
+                "stars": 393,
+                "updated": "2026-09-15",
+                "snapshot": "2026-10-13"
+              }
+            },
+            {
               "name": "Arcjet Guard",
               "repo": "arcjet/arcjet-js",
               "org": "Arcjet",
@@ -2176,27 +2622,33 @@
               }
             },
             {
-              "name": "ToolHive",
-              "repo": "stacklok/toolhive",
-              "org": "Stacklok",
-              "desc": "Platform for running MCP servers in isolated containers with per-request identity/access policy, registry and gateway workflows, audit logs, Kubernetes operator support, and observability hooks.",
+              "name": "MCPGuard-Dynamic",
+              "repo": "meta/mcpguard-dynamic",
+              "org": "Meta",
               "status": [
                 "open_source"
               ],
-              "related": [
+              "license": "MIT",
+              "flags": [
+                "research",
+                "heavy_runtime"
+              ],
+              "desc": "Mediates calls to a local MCP server subprocess with argument checks and eBPF rules for file, network and process access.",
+              "note": "**Caveat:** The research harness includes 82 cases across 14 servers. Its kernel controls require Linux 6.x with BPF LSM and elevated privileges. It trusts the agent and host OS.",
+              "sources": [
                 {
-                  "label": "microsandbox",
-                  "url": "https://github.com/superradcompany/microsandbox"
+                  "label": "Requirements",
+                  "url": "https://github.com/meta/mcpguard-dynamic/blob/d91e9d787a7a727792e418fb20862fddf41dc72b/README.md#requirements"
                 },
                 {
-                  "label": "defenseclaw",
-                  "url": "https://github.com/cisco-ai-defense/defenseclaw"
+                  "label": "Kernel enforcement",
+                  "url": "https://github.com/meta/mcpguard-dynamic/blob/d91e9d787a7a727792e418fb20862fddf41dc72b/proxy/ebpf_sandbox.py"
                 }
               ],
               "metrics": {
-                "stars": 2276,
-                "updated": "2026-10-13",
-                "snapshot": "2026-10-13"
+                "stars": 78,
+                "updated": "2026-11-24",
+                "snapshot": "2026-12-20"
               }
             },
             {
@@ -2310,25 +2762,6 @@
               }
             },
             {
-              "name": "emisar",
-              "repo": "AndrewDryga/emisar",
-              "desc": "Agent-infrastructure control plane that exposes declared, typed actions through MCP, applies policy and approval gates before dispatch, revalidates calls on an outbound-only host runner, and records separate control-plane and host audit trails.",
-              "note": "— **note:** runner, MCP bridge, and packs are Apache-2.0; the hosted portal/control plane is BSL-1.1 and converts to Apache-2.0 on 2029-07-26. Connecting a runner requires an emisar account and outbound HTTPS to the control plane.",
-              "status": [
-                "commercial_open"
-              ],
-              "license": "BSL-1.1 / Apache-2.0",
-              "flags": [
-                "license_caveat",
-                "commercial_features"
-              ],
-              "metrics": {
-                "stars": 337,
-                "updated": "2026-10-11",
-                "snapshot": "2026-10-13"
-              }
-            },
-            {
               "name": "mcp-context-protector",
               "repo": "trailofbits/mcp-context-protector",
               "org": "Trail of Bits",
@@ -2384,66 +2817,6 @@
               }
             },
             {
-              "name": "MCP Gateway",
-              "repo": "lasso-security/mcp-gateway",
-              "org": "Lasso Security",
-              "desc": "Plugin-based MCP gateway that proxies configured MCP servers, sanitizes sensitive request/response data, supports guardrail plugins such as basic masking and Presidio, and runs a server reputation/risk check before loading MCP servers.",
-              "status": [
-                "open_source"
-              ],
-              "related": [
-                {
-                  "label": "ToolHive",
-                  "url": "https://github.com/stacklok/toolhive"
-                },
-                {
-                  "label": "Pipelock",
-                  "url": "https://github.com/pipelab-org/pipelock"
-                },
-                {
-                  "label": "mcp-context-protector",
-                  "url": "https://github.com/trailofbits/mcp-context-protector"
-                },
-                {
-                  "label": "Claude PostToolUse hook sample (pattern warnings; not isolation or guaranteed context cleanup)",
-                  "url": "https://github.com/lasso-security/claude-hooks"
-                }
-              ],
-              "metrics": {
-                "stars": 395,
-                "updated": "2026-01-22",
-                "snapshot": "2026-10-13"
-              }
-            },
-            {
-              "name": "schemagate",
-              "repo": "ashishsinha1602/schemagate",
-              "desc": "Python library and MCP server for limiting schema context and checking generated SQL against role and grant constraints.",
-              "status": [
-                "open_source"
-              ],
-              "license": "Apache-2.0",
-              "flags": [
-                "model_dependent"
-              ],
-              "note": "**Caveat:** The basic MCP interface trusts caller-supplied identity and roles. Use authenticated identity mapping and database permissions. Grant filtering requires configuration; optional model reranking sends context to the selected provider.",
-              "sources": [
-                {
-                  "label": "MCP identity assumptions",
-                  "url": "https://github.com/ashishsinha1602/schemagate/blob/599decac0f62f66465b2f3cef88c79ef7896c57c/src/schemagate/mcp_server.py#L20-L43"
-                },
-                {
-                  "label": "Security policy",
-                  "url": "https://github.com/ashishsinha1602/schemagate/blob/v1.26.5/SECURITY.md"
-                }
-              ],
-              "metrics": {
-                "stars": 130,
-                "updated": "2026-12-18",
-                "snapshot": "2026-12-19"
-              }
-            },
-            {
               "name": "Parallax",
               "repo": "agent-defense/parallax",
               "desc": "Rust runtime policy engine for AI agents: evaluates lifecycle events with regex, keyword, Sigma, CEL, and SQL rules to block or redact prompt injection, data exfiltration, dangerous tool calls, and secret leakage.",
@@ -2461,134 +2834,6 @@
                 "stars": 38,
                 "updated": "2026-06-05",
                 "snapshot": "2026-10-13"
-              }
-            },
-            {
-              "name": "onecli",
-              "repo": "onecli/onecli",
-              "desc": "Credential gateway and encrypted vault for AI agents; injects real API credentials at the gateway so agents only see placeholder keys.",
-              "status": [
-                "open_source"
-              ],
-              "related": [
-                {
-                  "label": "defenseclaw",
-                  "url": "https://github.com/cisco-ai-defense/defenseclaw"
-                }
-              ],
-              "metrics": {
-                "stars": 3569,
-                "updated": "2026-10-09",
-                "snapshot": "2026-10-13"
-              }
-            },
-            {
-              "name": "Kaeso",
-              "repo": "logicplanes/kaeso",
-              "desc": "Self-hosted AI gateway with project keys, model allowlists, configurable spending limits, secret masking and MCP tool approvals.",
-              "status": [
-                "open_source"
-              ],
-              "license": "MIT",
-              "note": "**Caveat:** Controls apply only to routed traffic. Protect provider credentials and request logs. Requests without reliable cost bounds can exceed budgets; some limits depend on backing-store availability.",
-              "sources": [
-                {
-                  "label": "Security model",
-                  "url": "https://github.com/logicplanes/kaeso/blob/v0.10.2/SECURITY_MODEL.md#L95-L109"
-                },
-                {
-                  "label": "Limits and budgets",
-                  "url": "https://github.com/logicplanes/kaeso/blob/7515955fc8351967874c019f8cafec3af1d9806d/apps/docs/content/en/console/limits-and-budgets.md"
-                }
-              ],
-              "metrics": {
-                "stars": 99,
-                "updated": "2026-12-19",
-                "snapshot": "2026-12-19"
-              }
-            },
-            {
-              "name": "aquaman",
-              "repo": "tech4242/aquaman",
-              "desc": "Local credential broker for AI agents with vault adapters, human-approved credential requests, policy-controlled proxy injection and a vault-anchored audit log.",
-              "status": [
-                "open_source"
-              ],
-              "license": "Apache-2.0",
-              "flags": [
-                "early_stage"
-              ],
-              "note": "**Caveat:** proxy injection covers routed traffic; coding-agent command mode can expose declared secrets in the child environment. This is not a sandbox or a boundary against other processes running as the same OS user. Configure destination/request policies: a missing service policy allows requests. Audit anchors leave a time interval unanchored and cannot protect against an actor able to rewrite the vault. Stronger isolation needs a separate user or sandbox; some setup modes broaden Unix-socket access.",
-              "sources": [
-                {
-                  "label": "Security model and integration limits",
-                  "url": "https://github.com/tech4242/aquaman/blob/9de562c8b911d8b1a9116c7d47de5e0a2bb38cf1/README.md#security-model"
-                },
-                {
-                  "label": "Request-policy defaults",
-                  "url": "https://github.com/tech4242/aquaman/blob/9de562c8b911d8b1a9116c7d47de5e0a2bb38cf1/packages/proxy/src/request-policy.ts"
-                },
-                {
-                  "label": "Audit-anchor scope",
-                  "url": "https://github.com/tech4242/aquaman/blob/9de562c8b911d8b1a9116c7d47de5e0a2bb38cf1/packages/proxy/src/audit-anchor.ts"
-                }
-              ],
-              "metrics": {
-                "stars": 39,
-                "updated": "2026-11-18",
-                "snapshot": "2026-11-19"
-              }
-            },
-            {
-              "name": "microsandbox",
-              "repo": "superradcompany/microsandbox",
-              "desc": "Local-first, microVM-backed programmable sandboxes for AI agents with SDKs, CLI, MCP support, and rootless hardware isolation.",
-              "status": [
-                "open_source"
-              ],
-              "related": [
-                {
-                  "label": "defenseclaw",
-                  "url": "https://github.com/cisco-ai-defense/defenseclaw"
-                },
-                {
-                  "label": "agents-sandbox launcher for microsandbox (GPL-3.0)",
-                  "url": "https://github.com/inoio/agents-sandbox"
-                }
-              ],
-              "metrics": {
-                "stars": 8669,
-                "updated": "2026-10-12",
-                "snapshot": "2026-10-13"
-              }
-            },
-            {
-              "name": "Brig",
-              "repo": "brig-sh/brig",
-              "desc": "Runs coding-agent sessions in microVMs on supported macOS and Linux hosts with configurable network policies.",
-              "status": [
-                "open_source"
-              ],
-              "license": "Apache-2.0",
-              "flags": [
-                "telemetry",
-                "heavy_runtime"
-              ],
-              "note": "**Caveat:** The shared project is writable, including its Git metadata. Egress is unrestricted without a policy. Strict image verification is opt-in. The interactive CLI asks before enabling telemetry.",
-              "sources": [
-                {
-                  "label": "Egress policy",
-                  "url": "https://github.com/brig-sh/brig/blob/v0.7.5/docs/security.md#L1825-L1842"
-                },
-                {
-                  "label": "Host access and image verification",
-                  "url": "https://github.com/brig-sh/brig/blob/cef46d4f1f09db5d3f44ef13b56a43bf8143efe8/README.md#L89-L110"
-                }
-              ],
-              "metrics": {
-                "stars": 305,
-                "updated": "2026-12-19",
-                "snapshot": "2026-12-19"
               }
             },
             {
@@ -2657,25 +2902,6 @@
               }
             },
             {
-              "name": "AgentLock",
-              "repo": "webpro255/agentlock",
-              "license": "AGPL-3.0",
-              "desc": "Pre-action authorization gate for LLM agent tool calls that decides from session provenance rather than content, with deny-by-default tool permissions, parameter lineage, Ed25519 signed receipts, and a hash-chained audit log; AGPL-3.0 licensed with commercial options.",
-              "note": "— **note:** evaluated on AgentDojo with predictions pre-registered before the runs; the published results include a suite where the defense costs more utility than the attack it prevents.",
-              "status": [
-                "open_source",
-                "research"
-              ],
-              "flags": [
-                "license_caveat"
-              ],
-              "metrics": {
-                "stars": 19,
-                "updated": "2026-09-18",
-                "snapshot": "2026-10-13"
-              }
-            },
-            {
               "name": "DvalinCode",
               "repo": "arthurpanhku/dvalincode",
               "desc": "Local-first AI coding agent with runtime governance controls: org/repo policy gates for tools, models, MCP servers, paths, and commands, plus provider/shell/MCP egress controls and hash-chained audit logs.",
@@ -2696,26 +2922,6 @@
               }
             },
             {
-              "name": "TAP",
-              "repo": "holonym-foundation/tap-oss",
-              "org": "human.tech",
-              "desc": "Credential-isolation proxy and MCP server for AI agents: agents send placeholder credentials, TAP injects real secrets server-side after per-action policy checks, with optional human approval on sensitive calls.",
-              "license": "Apache-2.0",
-              "status": [
-                "open_source",
-                "commercial_open"
-              ],
-              "flags": [
-                "commercial_features"
-              ],
-              "note": "— **note:** Apache-2.0 runtime is self-hostable, but the hosted dashboard and managed-service deployment glue are proprietary; self-hosting puts credential/key isolation and policy-engine hardening on the operator.",
-              "metrics": {
-                "stars": 13,
-                "updated": "2026-07-23",
-                "snapshot": "2026-10-13"
-              }
-            },
-            {
               "name": "Agent Memory Guard",
               "repo": "OWASP/www-project-agent-memory-guard",
               "org": "OWASP",
@@ -2728,97 +2934,6 @@
               "metrics": {
                 "stars": 185,
                 "updated": "2026-10-13",
-                "snapshot": "2026-10-13"
-              }
-            },
-            {
-              "name": "AIO Sandbox",
-              "repo": "agent-infra/sandbox",
-              "license": "Apache-2.0 public SDKs and documentation",
-              "desc": "All-in-one Docker workspace for AI agents with browser, shell, file, code-execution, MCP, and VSCode interfaces, plus API-key/JWT controls and private-deployment guidance.",
-              "status": [
-                "open_source"
-              ],
-              "flags": [
-                "license_caveat"
-              ],
-              "note": "— **note:** the public repository ships SDKs, integrations, and docs rather than the core runtime service; official Chromium-enabled deployments use `seccomp=unconfined`. Treat it as a trusted execution environment, not a hardened isolation boundary; use separate VMs or a hardened runtime plus network policy for hostile workloads.",
-              "related": [
-                {
-                  "label": "Kubernetes Agent Sandbox",
-                  "url": "https://github.com/kubernetes-sigs/agent-sandbox"
-                },
-                {
-                  "label": "microsandbox",
-                  "url": "https://github.com/superradcompany/microsandbox"
-                },
-                {
-                  "label": "EdgeBox desktop sandbox (GPL-3.0; README recommends a successor; escape resistance unverified)",
-                  "url": "https://github.com/BIGPPWONG/EdgeBox"
-                },
-                {
-                  "label": "Ephemeral cooperative workspace isolation (shared sandbox/provider trust; not hostile-tenant containment)",
-                  "url": "https://github.com/Ephemeral-AI-Lab/ephemeral-sandbox"
-                }
-              ],
-              "metrics": {
-                "stars": 6149,
-                "updated": "2026-09-14",
-                "snapshot": "2026-10-13"
-              }
-            },
-            {
-              "name": "Agentgateway",
-              "repo": "agentgateway/agentgateway",
-              "license": "Apache-2.0",
-              "desc": "Agent-native proxy and gateway for MCP and A2A traffic with OAuth/JWT/API-key authentication, CEL-based RBAC policies, TLS, rate limiting, and OpenTelemetry observability.",
-              "status": [
-                "open_source"
-              ],
-              "related": [
-                {
-                  "label": "MCP Gateway",
-                  "url": "https://github.com/lasso-security/mcp-gateway"
-                },
-                {
-                  "label": "Pipelock",
-                  "url": "https://github.com/pipelab-org/pipelock"
-                }
-              ],
-              "metrics": {
-                "stars": 5301,
-                "updated": "2026-10-13",
-                "snapshot": "2026-10-13"
-              }
-            },
-            {
-              "name": "Kubernetes Agent Sandbox",
-              "repo": "kubernetes-sigs/agent-sandbox",
-              "org": "Kubernetes SIG Apps",
-              "license": "Apache-2.0",
-              "desc": "Kubernetes CRDs and controllers for isolated, stateful singleton agent workloads, delegating low-level isolation to configured runtimes such as gVisor or Kata Containers.",
-              "status": [
-                "open_source"
-              ],
-              "flags": [
-                "early_stage"
-              ],
-              "note": "— **note:** sandbox orchestrator, not an isolation runtime itself; security depends on the selected RuntimeClass, network policy, and workload configuration.",
-              "sources": [
-                {
-                  "label": "Kubernetes announcement",
-                  "url": "https://kubernetes.io/blog/2026/03/20/running-agents-on-kubernetes-with-agent-sandbox/"
-                }
-              ],
-              "related": [
-                {
-                  "label": "AIO Sandbox",
-                  "url": "https://github.com/agent-infra/sandbox"
-                }
-              ],
-              "metrics": {
-                "stars": 4235,
-                "updated": "2026-10-12",
                 "snapshot": "2026-10-13"
               }
             },
@@ -2839,27 +2954,6 @@
               "metrics": {
                 "stars": 416,
                 "updated": "2026-10-13",
-                "snapshot": "2026-10-13"
-              }
-            },
-            {
-              "name": "Gram",
-              "repo": "speakeasy-api/gram",
-              "org": "Speakeasy",
-              "license": "AGPL-3.0",
-              "desc": "Open-source stack behind Speakeasy's AI control plane that centrally manages MCPs, Skills, and Assistants with granular permissions, policy enforcement, threat detection, and observability.",
-              "status": [
-                "open_source",
-                "commercial_open"
-              ],
-              "flags": [
-                "copyleft",
-                "heavy_runtime"
-              ],
-              "note": "— **note:** AGPL-3.0 copyleft license; Gram is also available as Speakeasy's hosted commercial control plane, while local development uses a full Docker/Mise stack.",
-              "metrics": {
-                "stars": 273,
-                "updated": "2026-10-12",
                 "snapshot": "2026-10-13"
               }
             },
@@ -2946,6 +3040,32 @@
                 "stars": 838,
                 "updated": "2026-11-30",
                 "snapshot": "2026-12-19"
+              }
+            },
+            {
+              "name": "ActPlane",
+              "repo": "eunomia-bpf/ActPlane",
+              "org": "eunomia-bpf",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "desc": "Tracks information flow across Linux process trees with eBPF and enforces policies on supported operations before they complete.",
+              "note": "**Caveat:** Preventive blocking needs BPF LSM and appropriate privileges. Reporting an event or terminating a process after the fact cannot undo an operation.",
+              "sources": [
+                {
+                  "label": "Enforcement modes",
+                  "url": "https://github.com/eunomia-bpf/ActPlane/blob/3f936985128696cfbcaed49a3c450fd5bdb222e7/bpf/README.md"
+                },
+                {
+                  "label": "Security model",
+                  "url": "https://github.com/eunomia-bpf/ActPlane/blob/3f936985128696cfbcaed49a3c450fd5bdb222e7/docs/security_model.md"
+                }
+              ],
+              "metrics": {
+                "stars": 120,
+                "updated": "2026-11-26",
+                "snapshot": "2026-12-20"
               }
             },
             {
@@ -3100,123 +3220,6 @@
               }
             },
             {
-              "name": "Earl",
-              "repo": "mathematic-inc/earl",
-              "org": "Mathematic",
-              "desc": "Capability proxy for AI agents that exposes approved operation names while keeping request templates and credentials outside the model, with HCL policy, audit, and egress controls.",
-              "license": "Apache-2.0",
-              "status": [
-                "open_source"
-              ],
-              "flags": [
-                "early_stage"
-              ],
-              "note": "— **note:** operation templates and policy configuration form part of the trusted boundary and require review; the proxy reduces credential and request-construction exposure but is not a sandbox for the agent process.",
-              "related": [
-                {
-                  "label": "onecli",
-                  "url": "https://github.com/onecli/onecli"
-                },
-                {
-                  "label": "agentgateway",
-                  "url": "https://github.com/agentgateway/agentgateway"
-                }
-              ],
-              "metrics": {
-                "stars": 113,
-                "updated": "2026-09-25",
-                "snapshot": "2026-10-13"
-              }
-            },
-            {
-              "name": "Bifrost",
-              "repo": "maximhq/bifrost",
-              "org": "Maxim",
-              "desc": "Apache-licensed AI and MCP gateway with multi-provider routing, virtual-key access controls, budgets, rate limits, MCP aggregation, OAuth, automatic fallbacks, and load balancing.",
-              "license": "Apache-2.0",
-              "status": [
-                "open_source",
-                "commercial_open"
-              ],
-              "flags": [
-                "commercial_features",
-                "requires_api_key"
-              ],
-              "note": "— **note:** model-provider credentials and proxied request/response data are sensitive; restrict and authenticate the gateway and admin interface, use TLS, and load only trusted plugins. Content guardrails, RBAC/SSO, clustering, and other advanced governance controls require Bifrost Enterprise.",
-              "related": [
-                {
-                  "label": "Portkey AI Gateway",
-                  "url": "https://github.com/Portkey-AI/gateway"
-                },
-                {
-                  "label": "Agentgateway",
-                  "url": "https://github.com/agentgateway/agentgateway"
-                }
-              ],
-              "metrics": {
-                "stars": 8737,
-                "updated": "2026-10-13",
-                "snapshot": "2026-10-13"
-              }
-            },
-            {
-              "name": "Portkey AI Gateway",
-              "repo": "Portkey-AI/gateway",
-              "org": "Portkey",
-              "desc": "Open AI gateway with provider routing, fallback and retry controls, guardrail integrations, observability, and MCP traffic support for model and agent applications.",
-              "license": "MIT",
-              "status": [
-                "open_source",
-                "commercial_open"
-              ],
-              "flags": [
-                "commercial_features",
-                "requires_api_key"
-              ],
-              "note": "— **note:** the gateway is general infrastructure rather than a standalone security scanner; model-provider credentials are required, and some RBAC, analytics, and managed control-plane capabilities belong to Portkey's hosted or enterprise products.",
-              "related": [
-                {
-                  "label": "agentgateway",
-                  "url": "https://github.com/agentgateway/agentgateway"
-                },
-                {
-                  "label": "Pipelock",
-                  "url": "https://github.com/pipelab-org/pipelock"
-                }
-              ],
-              "metrics": {
-                "stars": 13174,
-                "updated": "2026-05-25",
-                "snapshot": "2026-10-13"
-              }
-            },
-            {
-              "name": "Casbin AI Gateway",
-              "repo": "apache/casbin-gateway",
-              "org": "Apache Casbin",
-              "desc": "Local gateway and policy layer for model-provider and MCP traffic, combining provider-key mediation, access control, prompt records, and configurable request handling.",
-              "license": "Apache-2.0",
-              "status": [
-                "open_source"
-              ],
-              "note": "— **note:** binds to localhost by default because its local UI can exercise administrative operations and the relay can access stored provider keys; do not expose it beyond a trusted host without adding authentication and reviewing prompt-recording settings.",
-              "related": [
-                {
-                  "label": "agentgateway",
-                  "url": "https://github.com/agentgateway/agentgateway"
-                },
-                {
-                  "label": "Portkey AI Gateway",
-                  "url": "https://github.com/Portkey-AI/gateway"
-                }
-              ],
-              "metrics": {
-                "stars": 643,
-                "updated": "2026-10-11",
-                "snapshot": "2026-10-13"
-              }
-            },
-            {
               "name": "Adrian",
               "repo": "secureagentics/Adrian-OSS",
               "org": "Secure Agentics",
@@ -3240,62 +3243,6 @@
                 "stars": 613,
                 "updated": "2026-11-30",
                 "snapshot": "2026-12-19"
-              }
-            },
-            {
-              "name": "Sandlock",
-              "repo": "multikernel/sandlock",
-              "org": "Multikernel",
-              "desc": "Unprivileged Linux process sandbox using Landlock, seccomp-BPF, and seccomp user notification to apply per-process filesystem, network, syscall, and execution policies without a container or VM.",
-              "license": "Apache-2.0",
-              "status": [
-                "open_source"
-              ],
-              "note": "— **note:** Linux-kernel process isolation rather than prompt-injection detection; protection depends on available Landlock and seccomp features and is not a multi-tenant VM boundary.",
-              "related": [
-                {
-                  "label": "Sandbox Probe",
-                  "url": "https://github.com/controlplaneio/sandbox-probe"
-                },
-                {
-                  "label": "AIO Sandbox",
-                  "url": "https://github.com/agent-infra/sandbox"
-                }
-              ],
-              "metrics": {
-                "stars": 566,
-                "updated": "2026-10-12",
-                "snapshot": "2026-10-13"
-              }
-            },
-            {
-              "name": "Lunar",
-              "repo": "TheLunarCompany/lunar",
-              "org": "Lunar.dev",
-              "desc": "API and MCP gateway combining outbound-traffic visibility, policy enforcement, rate limits, retries, circuit breakers, and centralized MCP server aggregation for agent workloads.",
-              "license": "MIT",
-              "status": [
-                "open_source",
-                "commercial_open"
-              ],
-              "flags": [
-                "commercial_features"
-              ],
-              "note": "— **note:** the repository is active but its latest formal GitHub release is from 2024; the README positions the open core for non-production or personal use and directs production deployments to commercial platform tiers.",
-              "related": [
-                {
-                  "label": "agentgateway",
-                  "url": "https://github.com/agentgateway/agentgateway"
-                },
-                {
-                  "label": "Bifrost",
-                  "url": "https://github.com/maximhq/bifrost"
-                }
-              ],
-              "metrics": {
-                "stars": 504,
-                "updated": "2026-10-13",
-                "snapshot": "2026-10-13"
               }
             },
             {
@@ -3347,35 +3294,6 @@
               "metrics": {
                 "stars": 52,
                 "updated": "2026-10-13",
-                "snapshot": "2026-10-13"
-              }
-            },
-            {
-              "name": "Tenuo",
-              "repo": "tenuo-ai/tenuo",
-              "desc": "Capability-based authorization for agent tool calls using signed, holder-bound warrants that constrain tools and arguments, verify locally, and narrow authority across delegation.",
-              "license": "Apache-2.0",
-              "status": [
-                "open_source",
-                "commercial_open"
-              ],
-              "flags": [
-                "commercial_features"
-              ],
-              "note": "— **note:** the Rust core, SDKs, and authorizer sidecar are Apache-2.0; the managed control plane is commercial. Enforcement requires trusted verification on every effecting tool path, outside agent control when bypass is possible; this is not a sandbox. The stateless core permits identical-call replay within its proof-of-possession window, so state-changing operations need application-level nonce or idempotency controls.",
-              "related": [
-                {
-                  "label": "Agentgateway",
-                  "url": "https://github.com/agentgateway/agentgateway"
-                },
-                {
-                  "label": "AgentLock",
-                  "url": "https://github.com/webpro255/agentlock"
-                }
-              ],
-              "metrics": {
-                "stars": 103,
-                "updated": "2026-10-12",
                 "snapshot": "2026-10-13"
               }
             },
@@ -3596,8 +3514,609 @@
               }
             }
           ]
+        },
+        {
+          "title": "Agent Identity, Credentials & Delegation",
+          "entries": [
+            {
+              "name": "ZeroID",
+              "repo": "highflame-ai/zeroid",
+              "org": "Highflame",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "desc": "Registers agent identities and narrows delegated scopes using per-identity ceilings and credential policies.",
+              "note": "**Caveat:** Resource servers must validate the token and enforce the required audience and scopes for each operation.",
+              "sources": [
+                {
+                  "label": "Scope ceilings",
+                  "url": "https://github.com/highflame-ai/zeroid/blob/9b4877dde29ecbc8a2304c2c66307ea25d10dbdc/docs/scope-ceilings.md"
+                },
+                {
+                  "label": "Identity model",
+                  "url": "https://github.com/highflame-ai/zeroid/blob/9b4877dde29ecbc8a2304c2c66307ea25d10dbdc/docs/identity-model.md"
+                }
+              ],
+              "metrics": {
+                "stars": 219,
+                "updated": "2026-12-19",
+                "snapshot": "2026-12-20"
+              }
+            },
+            {
+              "name": "kube-agentic-networking",
+              "repo": "kubernetes-sigs/kube-agentic-networking",
+              "org": "Kubernetes SIGs",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "flags": [
+                "early_stage"
+              ],
+              "desc": "Defines Kubernetes authorization policies for agent traffic, with an Envoy reference implementation, MCP tool-level rules, SPIFFE identities and conformance tests.",
+              "note": "**Caveat:** The gateway must enforce the policy on the traffic path. These rules do not isolate the agent process.",
+              "sources": [
+                {
+                  "label": "Architecture and implementation",
+                  "url": "https://github.com/kubernetes-sigs/kube-agentic-networking/blob/f97c47a393d588710f8d6cff93a3c483d1ea5795/README.md"
+                },
+                {
+                  "label": "Conformance suite",
+                  "url": "https://github.com/kubernetes-sigs/kube-agentic-networking/tree/f97c47a393d588710f8d6cff93a3c483d1ea5795/conformance"
+                }
+              ],
+              "metrics": {
+                "stars": 127,
+                "updated": "2026-12-18",
+                "snapshot": "2026-12-20"
+              }
+            },
+            {
+              "name": "Spring MCP Security",
+              "repo": "spring-ai-community/mcp-security",
+              "org": "Spring AI Community",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "desc": "Spring security components for MCP authentication, JWT audience validation, principal-bound sessions, and transport Origin/Host checks.",
+              "note": "**Caveat:** match library and Spring AI versions and the supported transport/stack combination. Operators must configure issuers, scopes, and application authorization; these controls do not detect prompt injection.",
+              "metrics": {
+                "stars": 118,
+                "updated": "2026-09-20",
+                "snapshot": "2026-10-13"
+              },
+              "related": [
+                {
+                  "label": ".NET MCP OAuth/Entra/DPoP samples (configured identity provider and compatible clients required)",
+                  "url": "https://github.com/damienbod/McpSecurity"
+                }
+              ]
+            },
+            {
+              "name": "emisar",
+              "repo": "AndrewDryga/emisar",
+              "desc": "Agent-infrastructure control plane that exposes declared, typed actions through MCP, applies policy and approval gates before dispatch, revalidates calls on an outbound-only host runner, and records separate control-plane and host audit trails.",
+              "note": "— **note:** runner, MCP bridge, and packs are Apache-2.0; the hosted portal/control plane is BSL-1.1 and converts to Apache-2.0 on 2029-07-26. Connecting a runner requires an emisar account and outbound HTTPS to the control plane.",
+              "status": [
+                "commercial_open"
+              ],
+              "license": "BSL-1.1 / Apache-2.0",
+              "flags": [
+                "license_caveat",
+                "commercial_features"
+              ],
+              "metrics": {
+                "stars": 337,
+                "updated": "2026-10-11",
+                "snapshot": "2026-10-13"
+              }
+            },
+            {
+              "name": "MCP Gateway",
+              "repo": "lasso-security/mcp-gateway",
+              "org": "Lasso Security",
+              "desc": "Plugin-based MCP gateway that proxies configured MCP servers, sanitizes sensitive request/response data, supports guardrail plugins such as basic masking and Presidio, and runs a server reputation/risk check before loading MCP servers.",
+              "status": [
+                "open_source"
+              ],
+              "related": [
+                {
+                  "label": "ToolHive",
+                  "url": "https://github.com/stacklok/toolhive"
+                },
+                {
+                  "label": "Pipelock",
+                  "url": "https://github.com/pipelab-org/pipelock"
+                },
+                {
+                  "label": "mcp-context-protector",
+                  "url": "https://github.com/trailofbits/mcp-context-protector"
+                },
+                {
+                  "label": "Claude PostToolUse hook sample (pattern warnings; not isolation or guaranteed context cleanup)",
+                  "url": "https://github.com/lasso-security/claude-hooks"
+                }
+              ],
+              "metrics": {
+                "stars": 395,
+                "updated": "2026-01-22",
+                "snapshot": "2026-10-13"
+              }
+            },
+            {
+              "name": "Claw Patrol",
+              "repo": "denoland/clawpatrol",
+              "org": "Deno",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "desc": "Keeps service credentials in a gateway and applies per-request rules and human approvals to operations such as database queries and Kubernetes changes.",
+              "note": "**Caveat:** Only requests mediated by the gateway receive these controls. Wrapping a process does not sandbox it.",
+              "sources": [
+                {
+                  "label": "Security boundary",
+                  "url": "https://github.com/denoland/clawpatrol/blob/8264fcafce9cdbd2ece2fe9e4739ffa116d35365/SECURITY.md"
+                }
+              ],
+              "metrics": {
+                "stars": 1112,
+                "updated": "2026-12-10",
+                "snapshot": "2026-12-20"
+              }
+            },
+            {
+              "name": "iron-proxy",
+              "repo": "paradigmxyz/iron-proxy",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "flags": [
+                "telemetry"
+              ],
+              "desc": "Enforces default-deny egress for agent sandboxes and CI jobs using a DNS server and intercepting proxy that substitutes credentials for placeholder tokens.",
+              "note": "**Caveat:** Route all outbound traffic through the trusted proxy. OpenTelemetry audit export is opt-in via `OTEL_EXPORTER_OTLP_ENDPOINT`.",
+              "sources": [
+                {
+                  "label": "Example policy",
+                  "url": "https://github.com/paradigmxyz/iron-proxy/blob/d115109d40aa5c223b12001360b45afaaac896b0/iron-proxy.example.yaml"
+                },
+                {
+                  "label": "Audit export",
+                  "url": "https://github.com/paradigmxyz/iron-proxy/blob/d115109d40aa5c223b12001360b45afaaac896b0/README.md#opentelemetry-export"
+                }
+              ],
+              "metrics": {
+                "stars": 917,
+                "updated": "2026-12-19",
+                "snapshot": "2026-12-20"
+              }
+            },
+            {
+              "name": "schemagate",
+              "repo": "ashishsinha1602/schemagate",
+              "desc": "Python library and MCP server for limiting schema context and checking generated SQL against role and grant constraints.",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "flags": [
+                "model_dependent"
+              ],
+              "note": "**Caveat:** The basic MCP interface trusts caller-supplied identity and roles. Use authenticated identity mapping and database permissions. Grant filtering requires configuration; optional model reranking sends context to the selected provider.",
+              "sources": [
+                {
+                  "label": "MCP identity assumptions",
+                  "url": "https://github.com/ashishsinha1602/schemagate/blob/599decac0f62f66465b2f3cef88c79ef7896c57c/src/schemagate/mcp_server.py#L20-L43"
+                },
+                {
+                  "label": "Security policy",
+                  "url": "https://github.com/ashishsinha1602/schemagate/blob/v1.26.5/SECURITY.md"
+                }
+              ],
+              "metrics": {
+                "stars": 130,
+                "updated": "2026-12-18",
+                "snapshot": "2026-12-19"
+              }
+            },
+            {
+              "name": "onecli",
+              "repo": "onecli/onecli",
+              "desc": "Credential gateway and encrypted vault for AI agents; injects real API credentials at the gateway so agents only see placeholder keys.",
+              "status": [
+                "open_source"
+              ],
+              "related": [
+                {
+                  "label": "defenseclaw",
+                  "url": "https://github.com/cisco-ai-defense/defenseclaw"
+                }
+              ],
+              "metrics": {
+                "stars": 3569,
+                "updated": "2026-10-09",
+                "snapshot": "2026-10-13"
+              }
+            },
+            {
+              "name": "Warden",
+              "repo": "stephnangue/warden",
+              "status": [
+                "open_source"
+              ],
+              "license": "MPL-2.0",
+              "flags": [
+                "copyleft"
+              ],
+              "desc": "Brokers agent access to upstream services by checking each request against policy and injecting or obtaining credentials on the caller's behalf.",
+              "note": "**Caveat:** The gateway is trusted to handle upstream credentials. Limit its privileges at each provider. MPL-2.0 applies at the file level.",
+              "sources": [
+                {
+                  "label": "Access model",
+                  "url": "https://github.com/stephnangue/warden/blob/e88eeecd77023069918bb6d6eb763ac7abdcfedf/README.md"
+                },
+                {
+                  "label": "License",
+                  "url": "https://github.com/stephnangue/warden/blob/e88eeecd77023069918bb6d6eb763ac7abdcfedf/LICENSE"
+                }
+              ],
+              "metrics": {
+                "stars": 194,
+                "updated": "2026-12-19",
+                "snapshot": "2026-12-20"
+              }
+            },
+            {
+              "name": "Kloak",
+              "repo": "spinningfactory/kloak",
+              "status": [
+                "open_source"
+              ],
+              "license": "AGPL-3.0",
+              "flags": [
+                "copyleft",
+                "heavy_runtime"
+              ],
+              "desc": "Uses eBPF on Kubernetes nodes to replace placeholders with secrets in outgoing HTTPS traffic without a per-pod sidecar.",
+              "note": "**Caveat:** AGPL-3.0. Requires privileged node components and compatible Linux kernels and TLS implementations. Check coverage for each workload.",
+              "sources": [
+                {
+                  "label": "Requirements and TLS support",
+                  "url": "https://github.com/spinningfactory/kloak/blob/123f350296fa52ed86628c18484852b5118a34b5/README.md"
+                }
+              ],
+              "metrics": {
+                "stars": 302,
+                "updated": "2026-12-19",
+                "snapshot": "2026-12-20"
+              }
+            },
+            {
+              "name": "Kaeso",
+              "repo": "logicplanes/kaeso",
+              "desc": "Self-hosted AI gateway with project keys, model allowlists, configurable spending limits, secret masking and MCP tool approvals.",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "note": "**Caveat:** Controls apply only to routed traffic. Protect provider credentials and request logs. Requests without reliable cost bounds can exceed budgets; some limits depend on backing-store availability.",
+              "sources": [
+                {
+                  "label": "Security model",
+                  "url": "https://github.com/logicplanes/kaeso/blob/v0.10.2/SECURITY_MODEL.md#L95-L109"
+                },
+                {
+                  "label": "Limits and budgets",
+                  "url": "https://github.com/logicplanes/kaeso/blob/7515955fc8351967874c019f8cafec3af1d9806d/apps/docs/content/en/console/limits-and-budgets.md"
+                }
+              ],
+              "metrics": {
+                "stars": 99,
+                "updated": "2026-12-19",
+                "snapshot": "2026-12-19"
+              }
+            },
+            {
+              "name": "aquaman",
+              "repo": "tech4242/aquaman",
+              "desc": "Local credential broker for AI agents with vault adapters, human-approved credential requests, policy-controlled proxy injection and a vault-anchored audit log.",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "flags": [
+                "early_stage"
+              ],
+              "note": "**Caveat:** proxy injection covers routed traffic; coding-agent command mode can expose declared secrets in the child environment. This is not a sandbox or a boundary against other processes running as the same OS user. Configure destination/request policies: a missing service policy allows requests. Audit anchors leave a time interval unanchored and cannot protect against an actor able to rewrite the vault. Stronger isolation needs a separate user or sandbox; some setup modes broaden Unix-socket access.",
+              "sources": [
+                {
+                  "label": "Security model and integration limits",
+                  "url": "https://github.com/tech4242/aquaman/blob/9de562c8b911d8b1a9116c7d47de5e0a2bb38cf1/README.md#security-model"
+                },
+                {
+                  "label": "Request-policy defaults",
+                  "url": "https://github.com/tech4242/aquaman/blob/9de562c8b911d8b1a9116c7d47de5e0a2bb38cf1/packages/proxy/src/request-policy.ts"
+                },
+                {
+                  "label": "Audit-anchor scope",
+                  "url": "https://github.com/tech4242/aquaman/blob/9de562c8b911d8b1a9116c7d47de5e0a2bb38cf1/packages/proxy/src/audit-anchor.ts"
+                }
+              ],
+              "metrics": {
+                "stars": 39,
+                "updated": "2026-11-18",
+                "snapshot": "2026-11-19"
+              }
+            },
+            {
+              "name": "AgentLock",
+              "repo": "webpro255/agentlock",
+              "license": "AGPL-3.0",
+              "desc": "Pre-action authorization gate for LLM agent tool calls that decides from session provenance rather than content, with deny-by-default tool permissions, parameter lineage, Ed25519 signed receipts, and a hash-chained audit log; AGPL-3.0 licensed with commercial options.",
+              "note": "— **note:** evaluated on AgentDojo with predictions pre-registered before the runs; the published results include a suite where the defense costs more utility than the attack it prevents.",
+              "status": [
+                "open_source",
+                "research"
+              ],
+              "flags": [
+                "license_caveat"
+              ],
+              "metrics": {
+                "stars": 19,
+                "updated": "2026-09-18",
+                "snapshot": "2026-10-13"
+              }
+            },
+            {
+              "name": "TAP",
+              "repo": "holonym-foundation/tap-oss",
+              "org": "human.tech",
+              "desc": "Credential-isolation proxy and MCP server for AI agents: agents send placeholder credentials, TAP injects real secrets server-side after per-action policy checks, with optional human approval on sensitive calls.",
+              "license": "Apache-2.0",
+              "status": [
+                "open_source",
+                "commercial_open"
+              ],
+              "flags": [
+                "commercial_features"
+              ],
+              "note": "— **note:** Apache-2.0 runtime is self-hostable, but the hosted dashboard and managed-service deployment glue are proprietary; self-hosting puts credential/key isolation and policy-engine hardening on the operator.",
+              "metrics": {
+                "stars": 13,
+                "updated": "2026-07-23",
+                "snapshot": "2026-10-13"
+              }
+            },
+            {
+              "name": "Agentgateway",
+              "repo": "agentgateway/agentgateway",
+              "license": "Apache-2.0",
+              "desc": "Agent-native proxy and gateway for MCP and A2A traffic with OAuth/JWT/API-key authentication, CEL-based RBAC policies, TLS, rate limiting, and OpenTelemetry observability.",
+              "status": [
+                "open_source"
+              ],
+              "related": [
+                {
+                  "label": "MCP Gateway",
+                  "url": "https://github.com/lasso-security/mcp-gateway"
+                },
+                {
+                  "label": "Pipelock",
+                  "url": "https://github.com/pipelab-org/pipelock"
+                }
+              ],
+              "metrics": {
+                "stars": 5301,
+                "updated": "2026-10-13",
+                "snapshot": "2026-10-13"
+              }
+            },
+            {
+              "name": "Gram",
+              "repo": "speakeasy-api/gram",
+              "org": "Speakeasy",
+              "license": "AGPL-3.0",
+              "desc": "Open-source stack behind Speakeasy's AI control plane that centrally manages MCPs, Skills, and Assistants with granular permissions, policy enforcement, threat detection, and observability.",
+              "status": [
+                "open_source",
+                "commercial_open"
+              ],
+              "flags": [
+                "copyleft",
+                "heavy_runtime"
+              ],
+              "note": "— **note:** AGPL-3.0 copyleft license; Gram is also available as Speakeasy's hosted commercial control plane, while local development uses a full Docker/Mise stack.",
+              "metrics": {
+                "stars": 273,
+                "updated": "2026-10-12",
+                "snapshot": "2026-10-13"
+              }
+            },
+            {
+              "name": "Earl",
+              "repo": "mathematic-inc/earl",
+              "org": "Mathematic",
+              "desc": "Capability proxy for AI agents that exposes approved operation names while keeping request templates and credentials outside the model, with HCL policy, audit, and egress controls.",
+              "license": "Apache-2.0",
+              "status": [
+                "open_source"
+              ],
+              "flags": [
+                "early_stage"
+              ],
+              "note": "— **note:** operation templates and policy configuration form part of the trusted boundary and require review; the proxy reduces credential and request-construction exposure but is not a sandbox for the agent process.",
+              "related": [
+                {
+                  "label": "onecli",
+                  "url": "https://github.com/onecli/onecli"
+                },
+                {
+                  "label": "agentgateway",
+                  "url": "https://github.com/agentgateway/agentgateway"
+                }
+              ],
+              "metrics": {
+                "stars": 113,
+                "updated": "2026-09-25",
+                "snapshot": "2026-10-13"
+              }
+            },
+            {
+              "name": "Bifrost",
+              "repo": "maximhq/bifrost",
+              "org": "Maxim",
+              "desc": "Apache-licensed AI and MCP gateway with multi-provider routing, virtual-key access controls, budgets, rate limits, MCP aggregation, OAuth, automatic fallbacks, and load balancing.",
+              "license": "Apache-2.0",
+              "status": [
+                "open_source",
+                "commercial_open"
+              ],
+              "flags": [
+                "commercial_features",
+                "requires_api_key"
+              ],
+              "note": "— **note:** model-provider credentials and proxied request/response data are sensitive; restrict and authenticate the gateway and admin interface, use TLS, and load only trusted plugins. Content guardrails, RBAC/SSO, clustering, and other advanced governance controls require Bifrost Enterprise.",
+              "related": [
+                {
+                  "label": "Portkey AI Gateway",
+                  "url": "https://github.com/Portkey-AI/gateway"
+                },
+                {
+                  "label": "Agentgateway",
+                  "url": "https://github.com/agentgateway/agentgateway"
+                }
+              ],
+              "metrics": {
+                "stars": 8737,
+                "updated": "2026-10-13",
+                "snapshot": "2026-10-13"
+              }
+            },
+            {
+              "name": "Portkey AI Gateway",
+              "repo": "Portkey-AI/gateway",
+              "org": "Portkey",
+              "desc": "Open AI gateway with provider routing, fallback and retry controls, guardrail integrations, observability, and MCP traffic support for model and agent applications.",
+              "license": "MIT",
+              "status": [
+                "open_source",
+                "commercial_open"
+              ],
+              "flags": [
+                "commercial_features",
+                "requires_api_key"
+              ],
+              "note": "— **note:** the gateway is general infrastructure rather than a standalone security scanner; model-provider credentials are required, and some RBAC, analytics, and managed control-plane capabilities belong to Portkey's hosted or enterprise products.",
+              "related": [
+                {
+                  "label": "agentgateway",
+                  "url": "https://github.com/agentgateway/agentgateway"
+                },
+                {
+                  "label": "Pipelock",
+                  "url": "https://github.com/pipelab-org/pipelock"
+                }
+              ],
+              "metrics": {
+                "stars": 13174,
+                "updated": "2026-05-25",
+                "snapshot": "2026-10-13"
+              }
+            },
+            {
+              "name": "Casbin AI Gateway",
+              "repo": "apache/casbin-gateway",
+              "org": "Apache Casbin",
+              "desc": "Local gateway and policy layer for model-provider and MCP traffic, combining provider-key mediation, access control, prompt records, and configurable request handling.",
+              "license": "Apache-2.0",
+              "status": [
+                "open_source"
+              ],
+              "note": "— **note:** binds to localhost by default because its local UI can exercise administrative operations and the relay can access stored provider keys; do not expose it beyond a trusted host without adding authentication and reviewing prompt-recording settings.",
+              "related": [
+                {
+                  "label": "agentgateway",
+                  "url": "https://github.com/agentgateway/agentgateway"
+                },
+                {
+                  "label": "Portkey AI Gateway",
+                  "url": "https://github.com/Portkey-AI/gateway"
+                }
+              ],
+              "metrics": {
+                "stars": 643,
+                "updated": "2026-10-11",
+                "snapshot": "2026-10-13"
+              }
+            },
+            {
+              "name": "Lunar",
+              "repo": "TheLunarCompany/lunar",
+              "org": "Lunar.dev",
+              "desc": "API and MCP gateway combining outbound-traffic visibility, policy enforcement, rate limits, retries, circuit breakers, and centralized MCP server aggregation for agent workloads.",
+              "license": "MIT",
+              "status": [
+                "open_source",
+                "commercial_open"
+              ],
+              "flags": [
+                "commercial_features"
+              ],
+              "note": "— **note:** the repository is active but its latest formal GitHub release is from 2024; the README positions the open core for non-production or personal use and directs production deployments to commercial platform tiers.",
+              "related": [
+                {
+                  "label": "agentgateway",
+                  "url": "https://github.com/agentgateway/agentgateway"
+                },
+                {
+                  "label": "Bifrost",
+                  "url": "https://github.com/maximhq/bifrost"
+                }
+              ],
+              "metrics": {
+                "stars": 504,
+                "updated": "2026-10-13",
+                "snapshot": "2026-10-13"
+              }
+            },
+            {
+              "name": "Tenuo",
+              "repo": "tenuo-ai/tenuo",
+              "desc": "Capability-based authorization for agent tool calls using signed, holder-bound warrants that constrain tools and arguments, verify locally, and narrow authority across delegation.",
+              "license": "Apache-2.0",
+              "status": [
+                "open_source",
+                "commercial_open"
+              ],
+              "flags": [
+                "commercial_features"
+              ],
+              "note": "— **note:** the Rust core, SDKs, and authorizer sidecar are Apache-2.0; the managed control plane is commercial. Enforcement requires trusted verification on every effecting tool path, outside agent control when bypass is possible; this is not a sandbox. The stateless core permits identical-call replay within its proof-of-possession window, so state-changing operations need application-level nonce or idempotency controls.",
+              "related": [
+                {
+                  "label": "Agentgateway",
+                  "url": "https://github.com/agentgateway/agentgateway"
+                },
+                {
+                  "label": "AgentLock",
+                  "url": "https://github.com/webpro255/agentlock"
+                }
+              ],
+              "metrics": {
+                "stars": 103,
+                "updated": "2026-10-12",
+                "snapshot": "2026-10-13"
+              }
+            }
+          ]
         }
-      ]
+      ],
+      "footer": "> **See also: Policy and delegation.** [Dogwood](https://github.com/dogwood-policy/dogwood) extends Cedar with conditions over past events. Its reference interpreter illustrates the language; the [local engine](https://github.com/dogwood-policy/dogwood-local-engine) relies on the history it receives. The [OpenID AAuth working group](https://github.com/openid/aauth) develops agent authentication specifications. [Verifiable Intent](https://github.com/agent-intent/verifiable-intent) describes delegated purchase authority in commerce.\n\n> **See also: Design and verification.** [CoSAI Workstream 4](https://github.com/cosai-oasis/ws4-secure-design-agentic-systems) collects secure design patterns for agentic systems. [Agent Baseline](https://github.com/agentbaseline/agentbaseline) proposes six enterprise security outcomes and the evidence to look for. The [MCP Server Security Standard](https://github.com/mcp-security-standard/mcp-server-security-standard) defines control levels and evidence requirements for MCP servers."
     },
     {
       "title": "AI/ML Supply Chain & Model Security",
@@ -3841,6 +4360,31 @@
           }
         },
         {
+          "name": "Dyana",
+          "repo": "dreadnode/dyana",
+          "org": "Dreadnode",
+          "status": [
+            "open_source"
+          ],
+          "license": "MIT",
+          "flags": [
+            "heavy_runtime"
+          ],
+          "desc": "Profiles model and pickle loading in Docker with Tracee, recording filesystem, network and other runtime events.",
+          "note": "**Caveat:** Unlike a static scanner, a loader can execute untrusted code. Use a disposable, isolated analysis host even with the default offline container.",
+          "sources": [
+            {
+              "label": "Loader behavior",
+              "url": "https://github.com/dreadnode/dyana/blob/35537885d9d49c484945f68a02676f7d7d1263af/docs/index.md"
+            }
+          ],
+          "metrics": {
+            "stars": 370,
+            "updated": "2026-12-02",
+            "snapshot": "2026-12-20"
+          }
+        },
+        {
           "name": "GGUF Radar",
           "repo": "Root0ne/gguf-radar",
           "desc": "Checks GGUF container structure and embedded chat templates for suspicious content without loading the model for inference.",
@@ -3936,6 +4480,32 @@
             "stars": 81,
             "updated": "2026-09-19",
             "snapshot": "2026-10-13"
+          }
+        },
+        {
+          "name": "Chainloop",
+          "repo": "chainloop-dev/chainloop",
+          "status": [
+            "open_source",
+            "commercial_open"
+          ],
+          "license": "Apache-2.0",
+          "flags": [
+            "commercial_features",
+            "telemetry"
+          ],
+          "desc": "Links coding-agent session attestations to commits, builds and CI evidence for policy checks across the software supply chain.",
+          "note": "**Caveat:** The CLI sends records to Chainloop Cloud by default. Configure a self-hosted server for private records. `DO_NOT_TRACK=1` disables usage statistics, not evidence uploads.",
+          "sources": [
+            {
+              "label": "Hosting and telemetry",
+              "url": "https://github.com/chainloop-dev/chainloop/blob/febefa2f3ef6a1df500556a707a29544d657eceb/README.md"
+            }
+          ],
+          "metrics": {
+            "stars": 626,
+            "updated": "2026-12-20",
+            "snapshot": "2026-12-20"
           }
         },
         {
@@ -5872,6 +6442,35 @@
               "url": "https://github.com/secfoo-com/secfoo/blob/4dd02412e5d5abbee4e836ff09bbbb4a8c7f95e7/src/secfoo/agents/claude.py"
             }
           ]
+        },
+        {
+          "name": "agent-strace",
+          "repo": "Siddhant-K-code/agent-trace",
+          "status": [
+            "open_source"
+          ],
+          "license": "MIT",
+          "flags": [
+            "early_stage",
+            "telemetry"
+          ],
+          "desc": "Reviews recorded coding-agent sessions alongside a pull request to show which checks ran and where evidence is missing, without an LLM judge.",
+          "note": "**Caveat:** Experimental. A trace can be incomplete. Outside CI and tests the CLI enables anonymous telemetry after a notice; set `DO_NOT_TRACK=1` to opt out.",
+          "sources": [
+            {
+              "label": "Privacy and telemetry",
+              "url": "https://github.com/Siddhant-K-code/agent-trace/blob/f85b898e9661ba42addc92591242aa7367ea8d12/README.md#privacy-and-telemetry"
+            },
+            {
+              "label": "Trace handling",
+              "url": "https://github.com/Siddhant-K-code/agent-trace/blob/f85b898e9661ba42addc92591242aa7367ea8d12/docs/security.md"
+            }
+          ],
+          "metrics": {
+            "stars": 257,
+            "updated": "2026-12-20",
+            "snapshot": "2026-12-20"
+          }
         },
         {
           "name": "claude-code-security-review",
@@ -11025,6 +11624,20 @@
             "stars": 306,
             "updated": "2026-12-03",
             "snapshot": "2026-12-19"
+          }
+        },
+        {
+          "kind": "awesome_list",
+          "name": "Awesome Sandbox",
+          "repo": "restyler/awesome-sandbox",
+          "flags": [
+            "no_license"
+          ],
+          "desc": "Compares code isolation mechanisms and agent sandboxes by host OS, execution boundary and platform features. No root license found; treat the comparisons as editorial guidance.",
+          "metrics": {
+            "stars": 636,
+            "updated": "2026-11-27",
+            "snapshot": "2026-12-20"
           }
         },
         {
