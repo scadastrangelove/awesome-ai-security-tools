@@ -3594,6 +3594,40 @@
                 "updated": "2026-11-09",
                 "snapshot": "2026-11-14"
               }
+            },
+            {
+              "name": "ModelWarden",
+              "repo": "modelwarden/modelwarden-ce",
+              "org": "ModelWarden",
+              "desc": "Local Rust tool-call security proxy and MCP gateway (stdio/HTTP/SSE) with shell/Python AST inspection, read-only script review with pre-Allow SHA-256 re-check, MCP schema pinning, secret redaction/blocking, and fail-closed host hooks.",
+              "status": [
+                "commercial_open"
+              ],
+              "license": "FSL-1.1-ALv2",
+              "flags": [
+                "license_caveat",
+                "commercial_features"
+              ],
+              "note": "**Caveat:** Sits at the L7 proxy/hook/MCP boundary alongside Docker or VMs rather than providing OS sandboxing. Community Edition source uses FSL-1.1-ALv2 (converting to Apache-2.0 24 months after each release) and runs headless locally with CLI approvals, log/judge secret redaction, and request secret flagging/blocking; the embedded Web Dashboard is in the official Free build (`mwf_`), while outbound request-body redaction, remote approvals, and multi-proxy HA are commercial Pro/Enterprise features.",
+              "sources": [
+                {
+                  "label": "Community license (FSL-1.1-ALv2)",
+                  "url": "https://github.com/modelwarden/modelwarden-ce/blob/23a4c6471a62f4af0e3178b056bb5ae97d4a120c/LICENSE.md"
+                },
+                {
+                  "label": "Architecture and crate boundaries",
+                  "url": "https://github.com/modelwarden/modelwarden-ce/blob/23a4c6471a62f4af0e3178b056bb5ae97d4a120c/ARCHITECTURE.md"
+                },
+                {
+                  "label": "Editions and feature comparison",
+                  "url": "https://github.com/modelwarden/modelwarden-ce/blob/23a4c6471a62f4af0e3178b056bb5ae97d4a120c/README.md"
+                }
+              ],
+              "metrics": {
+                "stars": 1,
+                "updated": "2026-12-20",
+                "snapshot": "2026-12-20"
+              }
             }
           ]
         }
