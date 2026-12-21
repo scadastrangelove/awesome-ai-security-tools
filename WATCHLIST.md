@@ -38,6 +38,8 @@ Runtime security review: 2026-12-20, eighteen candidates from [Awesome Agent Run
 
 ## Candidates
 
+- [ScanMalware MCP](https://github.com/scanmalware/mcp-server) - Apache-2.0 client for the hosted ScanMalware URL scanner and its public scan archive: look up how a URL, domain or IP was judged, pivot to related phishing pages by JARM, favicon hash or ASN, and read AI scam-type labels on suspicious pages. ScanMalware receives every looked-up value; two tools write (submitting a URL for analysis in isolated environments, and a safe or malicious vote).
+
 - [TOLAP](https://github.com/awslabs/tolap) - Apache-2.0. AWS Labs SDKs enforce access to rows, fields and objects inside tools. Revisit when independent integrations demonstrate consistent decisions across connectors. [SDK threat model](https://github.com/awslabs/tolap/blob/876248cb684617843e974d831aa60af6cdddd888/docs/security/threat-model.md). *Metadata 2026-12-20: 15 stars · created 2026-07-28 · last commit 2026-12-18.*
 
 - [Agent Egress Bench](https://github.com/pipelab-org/agent-egress-bench) - Apache-2.0. Corpus and scoring harness for testing agent egress controls rather than model behavior. The Pipelock adapter and published results come from the same project team. Look for independent runs against other implementations. [Scoring specification](https://github.com/pipelab-org/agent-egress-bench/blob/1dedd25ae7f7c0a4a941658d023c09343480787f/docs/SPEC.md). *Metadata 2026-12-20: 25 stars · created 2026-03-07 · last commit 2026-12-18.*
