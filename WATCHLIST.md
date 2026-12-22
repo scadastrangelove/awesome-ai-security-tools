@@ -657,6 +657,8 @@ Research additions: 2026-12-19, five candidates from a review across all categor
 
 - [agent-leash](https://github.com/tonydzi/agent-leash) - MIT reference repository defining the LEASH-8 delegated-agent control scorecard, approval-design checklist and plan-versus-authorize pattern. Watch as a reference resource pending broader independent adoption, not an installable enforcement tool or an established industry standard. Its examples document the maintainer's own operating patterns. *Metadata 2026-11-05: 5 stars · created 2026-07-04 · last commit 2026-10-11.*
 
+- [Genesis Sovereign x402 (Prompt Injection & MCP Audit)](https://github.com/dextermos-dev/genesis-bounty-hunter/blob/main/tools/live_x402_api_server.py#L520) - MIT Python implementation of heuristic prompt-injection (`_check_prompt_injection`, offline/local via `LiveX402MicroServiceServer`) and remote MCP server tool-poisoning/context-bloat inspection (`_audit_remote_mcp_server`). Watch as a young component inside a broader multi-purpose repository. Local checks run offline against supplied text/files; hosted checks (`/api/v1/agent/injection-check`, `/api/v1/mcp/audit-server`) send the submitted text or target MCP URL to the remote server with no account required, limited to 1–2 free daily `?trial=1` calls per IP before returning HTTP 402. Coverage is pattern- and schema-heuristic only: it does not execute sandboxed payloads or guarantee completeness against novel obfuscations.
+
 ## Unavailable at Last Check
 
 - [agentguard](https://github.com/GoPlusSecurity/agentguard) - Coding-agent security hooks. GitHub returned 404 on 2026-12-19; no canonical successor confirmed. [PR #353](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/353).
