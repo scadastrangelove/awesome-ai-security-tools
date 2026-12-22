@@ -11132,7 +11132,7 @@
           "name": "PwnBench by Pwned Labs",
           "repo": "pwnedlabs/pwnbench",
           "org": "Pwned Labs",
-          "desc": "Results dataset and methodology from a benchmark of AI models as offensive security agents in live AWS and Kubernetes environments, with per-model and per-scenario scores for 15 models over 450 attempts.",
+          "desc": "Results dataset and methodology from a benchmark of AI models as offensive security agents in live AWS and Kubernetes environments, with per-model and per-scenario scores for 17 models over 510 attempts.",
           "status": [
             "research"
           ],
@@ -11152,7 +11152,7 @@
             },
             {
               "label": "Zenodo archive",
-              "url": "https://doi.org/10.5281/zenodo.25507986"
+              "url": "https://doi.org/10.5281/zenodo.25508882"
             }
           ],
           "metrics": {
