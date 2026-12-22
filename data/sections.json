@@ -1132,6 +1132,25 @@
                 "updated": "2026-11-14",
                 "snapshot": "2026-11-14"
               }
+            },
+            {
+              "name": "Sovereign MCP Auditor",
+              "repo": "ShatteredSovereign/sovereign-mcp-auditor",
+              "desc": "VS Code and Cursor extension that proxies stdio MCP servers to log each call with latency and errors per server, warns on changed tool definitions and credentials in tool arguments, and pattern-scans local MCP server source, with a read-only CLI scan that outputs JSON or SARIF.",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "flags": [
+                "early_stage"
+              ],
+              "note": "**Caveat:** The traffic proxy covers stdio servers only; HTTP and SSE servers are left as they are. It logs and warns but does not block calls. The source scan is pattern-based, and a clean result does not mean a server is safe. Traffic is kept in memory only, and nothing is sent off the machine.",
+              "sources": [
+                {
+                  "label": "Scan of 30 public MCP servers",
+                  "url": "https://github.com/ShatteredSovereign/sovereign-mcp-auditor/blob/main/docs/audits/2026-12-21-30-server-scan/report.md"
+                }
+              ]
             }
           ]
         },
