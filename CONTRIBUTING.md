@@ -21,6 +21,12 @@ python3 gen_readme.py --check
 - Add a caveat flag and/or `note` when the project has a restrictive, non-commercial, unclear, missing, or copyleft license.
 - Very new repositories, zero-star projects, and projects without a clear root license may be tracked in `WATCHLIST.md` first instead of the main README; they can graduate once license, adoption, and maintenance signals are clearer.
 
+## Review follow-up
+
+If a maintainer asks for clarification or changes and receives no substantive reply or relevant update to the PR within **30 calendar days**, we may close it. The clock starts with the unanswered request, not when the PR was opened. A reminder about the same question does not restart the clock. A new review question gets its own 30 days.
+
+We check the discussion and commits before closing and explain what is still missing. If you need more time, please let us know in the PR. You are welcome to ask us to reopen it or submit a revised entry when ready.
+
 ## Entry Format
 
 ```json
