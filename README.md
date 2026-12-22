@@ -9,7 +9,7 @@
 
 **Type legend:** 🟢 public source / open-source · 🔬 research (paper / benchmark / dataset / framework) · 🟠 commercial with open components · ⚠️ restrictive, non-commercial, or unclear/no license — check before use.
 
-GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-20. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
+GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-22. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
 
 ---
 
@@ -990,6 +990,8 @@ Offensive agents and the benchmarks used to evaluate them.
   - **Related:** [LivePI paper](https://arxiv.org/abs/2605.17986) · [AgentDojo](https://github.com/ethz-spylab/agentdojo)
 - **[AgentRE-Bench](https://github.com/agentrebench/AgentRE-Bench)** 🟢🔬 — Research benchmark for multi-step, tool-assisted static reverse engineering of ELF/PE binaries, with purpose-built tasks, ground truth and a structured scoring harness. **Caveat:** A fixed synthetic suite, not evidence of generalization to arbitrary malware. The harness invokes analysis tools locally or in Docker; model backends can receive analysis content. Published results and AI-assisted rubric/calibration are project-reported, not independent human evaluation. *(★ 142 · updated 2026-11-05)*
   - **Sources:** [Tool execution](https://github.com/agentrebench/AgentRE-Bench/blob/c0f5fa5b5c1447ce2cc764b96365bc9fed0cbf01/harness/sandbox.py) · [Scoring](https://github.com/agentrebench/AgentRE-Bench/blob/c0f5fa5b5c1447ce2cc764b96365bc9fed0cbf01/docs/scoring.md) · [Result scope](https://github.com/agentrebench/AgentRE-Bench/blob/c0f5fa5b5c1447ce2cc764b96365bc9fed0cbf01/docs/results-current.md)
+- **[PwnBench by Pwned Labs](https://github.com/pwnedlabs/pwnbench)** 🔬 — Results dataset and methodology from a benchmark of AI models as offensive security agents in live AWS and Kubernetes environments, with per-model and per-scenario scores for 15 models over 450 attempts. *(Pwned Labs)* **Caveat:** Results and methodology only; the environments run on the commercial PwnRange platform. Not related to PWNBench by Novee. *(★ 0 · updated 2026-12-21)*
+  - **Sources:** [Leaderboard](https://pwnedlabs.io/pwnbench) · [Methodology](https://github.com/pwnedlabs/pwnbench/blob/main/METHODOLOGY.md) · [Zenodo archive](https://doi.org/10.5281/zenodo.25507986)
 
 > **See also / Related evaluation resources:** [AssetOpsBench](https://github.com/IBM/AssetOpsBench) (IBM, Apache-2.0) benchmarks tool-using agents in industrial asset operations and maintenance. **Scope:** evaluates task execution and operational reliability, not dedicated adversarial security; benchmark scores alone do not establish safe deployment. [Research paper](https://arxiv.org/abs/2506.03828).
 
