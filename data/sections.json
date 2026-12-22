@@ -7773,6 +7773,35 @@
           }
         },
         {
+          "name": "pfSense MCP Server",
+          "desc": "Connects MCP clients to pfSense for firewall rule inspection, configuration changes and incident containment, including IP blocking.",
+          "status": [
+            "open_source"
+          ],
+          "note": "**Caveat:** Write tools are enabled by default, subject to the firewall credentials. Set `MCP_READ_ONLY=true` to expose only read tools. The caller supplies `confirm=true` for high-risk actions; this does not verify human approval. Requires the third-party pfSense REST API v2 package, now in maintenance mode.",
+          "sources": [
+            {
+              "label": "Read-only default",
+              "url": "https://github.com/alokemajumder/pfsense-mcp-server/blob/f12db51de0645e0ee62e3dc76bc7ee25d8303a55/src/pfsense_mcp_server/main.py#L15-L16"
+            },
+            {
+              "label": "Confirmation gate",
+              "url": "https://github.com/alokemajumder/pfsense-mcp-server/blob/f12db51de0645e0ee62e3dc76bc7ee25d8303a55/src/pfsense_mcp_server/guardrails.py#L651-L657"
+            },
+            {
+              "label": "REST API maintenance notice",
+              "url": "https://github.com/pfrest/pfSense-pkg-RESTAPI/discussions/962"
+            }
+          ],
+          "repo": "alokemajumder/pfsense-mcp-server",
+          "license": "MIT",
+          "metrics": {
+            "stars": 131,
+            "updated": "2026-12-21",
+            "snapshot": "2026-12-22"
+          }
+        },
+        {
           "name": "Vigil SOC",
           "repo": "Vigil-SOC/vigil",
           "org": "Vigil SOC",
