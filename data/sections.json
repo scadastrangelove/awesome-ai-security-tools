@@ -4112,6 +4112,19 @@
                 "updated": "2026-10-12",
                 "snapshot": "2026-10-13"
               }
+            },
+            {
+              "name": "KryptCode",
+              "repo": "Saivineeth147/kryptcode",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "flags": [
+                "early_stage"
+              ],
+              "desc": "Local gateway for AI coding agents that keeps real API keys out of the agent: it holds placeholders, and the gateway swaps in the real secret only for allowed hosts and request parts, with allow, ask or deny rules per host, path and MCP tool and a JSON audit log.",
+              "note": "**Caveat:** not a sandbox by itself; an agent with an unrestricted shell as the same user can bypass the proxy, so run the gateway as a separate user or in a container. Echoed secrets split across fields or hashed are not caught, and traffic to localhost is not covered."
             }
           ]
         }
