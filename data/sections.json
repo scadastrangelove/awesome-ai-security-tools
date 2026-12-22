@@ -3544,6 +3544,16 @@
                 "updated": "2026-12-22",
                 "snapshot": "2026-12-22"
               }
+            },
+            {
+              "name": "TxGuard",
+              "repo": "idioma/txguard",
+              "org": "idioma",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "desc": "Pre-sign transaction simulation, token honeypot detector, and EIP-712/ERC-4337/EIP-7702/DeFi security policy firewall for autonomous Web3 AI agents across 10 EVM chains and Solana over REST, Streamable HTTP MCP, A2A, and x402."
             }
           ]
         },
