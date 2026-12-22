@@ -11127,6 +11127,39 @@
             "updated": "2026-11-05",
             "snapshot": "2026-11-14"
           }
+        },
+        {
+          "name": "PwnBench by Pwned Labs",
+          "repo": "pwnedlabs/pwnbench",
+          "org": "Pwned Labs",
+          "desc": "Results dataset and methodology from a benchmark of AI models as offensive security agents in live AWS and Kubernetes environments, with per-model and per-scenario scores for 15 models over 450 attempts.",
+          "status": [
+            "research"
+          ],
+          "license": "CC BY 4.0 (results and methodology)",
+          "flags": [
+            "early_stage"
+          ],
+          "note": "**Caveat:** Results and methodology only; the environments run on the commercial PwnRange platform. Not related to PWNBench by Novee.",
+          "sources": [
+            {
+              "label": "Leaderboard",
+              "url": "https://pwnedlabs.io/pwnbench"
+            },
+            {
+              "label": "Methodology",
+              "url": "https://github.com/pwnedlabs/pwnbench/blob/main/METHODOLOGY.md"
+            },
+            {
+              "label": "Zenodo archive",
+              "url": "https://doi.org/10.5281/zenodo.25507986"
+            }
+          ],
+          "metrics": {
+            "stars": 0,
+            "updated": "2026-12-21",
+            "snapshot": "2026-12-22"
+          }
         }
       ],
       "footer": "> **See also / Related evaluation resources:** [AssetOpsBench](https://github.com/IBM/AssetOpsBench) (IBM, Apache-2.0) benchmarks tool-using agents in industrial asset operations and maintenance. **Scope:** evaluates task execution and operational reliability, not dedicated adversarial security; benchmark scores alone do not establish safe deployment. [Research paper](https://arxiv.org/abs/2506.03828)."
