@@ -6860,6 +6860,36 @@
             "updated": "2026-11-14",
             "snapshot": "2026-11-14"
           }
+        },
+        {
+          "name": "Tenet Lab",
+          "repo": "mrAndreyIsachenko/tenet-lab",
+          "desc": "Offline six-language AST sink scanner and sandbox-verified vulnerability patcher (tenet audit) with SARIF 2.1.0 output, Paired-SAFE abstention, and GGUF chat-template poisoning checks.",
+          "status": [
+            "open_source",
+            "research"
+          ],
+          "license": "Apache-2.0",
+          "flags": [
+            "early_stage",
+            "model_dependent"
+          ],
+          "note": "**Caveat:** `--scan-only` runs deterministically offline without a model; candidate patch synthesis (`tenet audit`) calls a user-configured local OpenAI-compatible model endpoint (`0` external egress by default) and executes target test suites inside an isolated worktree sandbox.",
+          "sources": [
+            {
+              "label": "Tenet Audit & SecGym paper (Zenodo)",
+              "url": "https://doi.org/10.5281/zenodo.24945467"
+            },
+            {
+              "label": "Stratified-72 benchmark (Zenodo)",
+              "url": "https://doi.org/10.5281/zenodo.25465508"
+            }
+          ],
+          "metrics": {
+            "stars": 9,
+            "updated": "2026-12-22",
+            "snapshot": "2026-12-22"
+          }
         }
       ]
     },

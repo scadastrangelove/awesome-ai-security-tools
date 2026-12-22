@@ -621,6 +621,8 @@ Static analysis and secure code review enhanced with LLMs.
   - **Sources:** [Audit workflow](https://github.com/pashov/skills/blob/eacfc09b365d2697b83355909d0300607e596ffc/solidity-auditor/SKILL.md) · [Fuzzing workflow](https://github.com/pashov/skills/blob/eacfc09b365d2697b83355909d0300607e596ffc/fizz/SKILL.md)
 - **[OpenCodeReview](https://github.com/alibaba/open-code-review)** 🟢 — Code-review harness combining deterministic rule selection with tool-using LLM review of diffs or complete files, including security rules and structured line-level comments. *(Alibaba)* **Caveat:** General code-quality and security review, not a proof of vulnerability coverage. Selected source and context go to the configured model or delegated coding agent. OpenTelemetry is opt-in via `OCR_ENABLE_TELEMETRY` and disabled by default. *(★ 50,881 · updated 2026-11-14)*
   - **Sources:** [Telemetry defaults](https://github.com/alibaba/open-code-review/blob/0e9060da66af36a96a15516e76a001953095318b/internal/telemetry/config.go)
+- **[Tenet Lab](https://github.com/mrAndreyIsachenko/tenet-lab)** 🟢🔬 — Offline six-language AST sink scanner and sandbox-verified vulnerability patcher (tenet audit) with SARIF 2.1.0 output, Paired-SAFE abstention, and GGUF chat-template poisoning checks. **Caveat:** `--scan-only` runs deterministically offline without a model; candidate patch synthesis (`tenet audit`) calls a user-configured local OpenAI-compatible model endpoint (`0` external egress by default) and executes target test suites inside an isolated worktree sandbox. *(★ 9 · updated 2026-12-22)*
+  - **Sources:** [Tenet Audit & SecGym paper (Zenodo)](https://doi.org/10.5281/zenodo.24945467) · [Stratified-72 benchmark (Zenodo)](https://doi.org/10.5281/zenodo.25465508)
 
 ---
 
