@@ -3544,6 +3544,34 @@
                 "updated": "2026-12-22",
                 "snapshot": "2026-12-22"
               }
+            },
+            {
+              "name": "RigLock",
+              "repo": "Wilson1030/RigLock",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "flags": [
+                "early_stage"
+              ],
+              "desc": "Local-first guardrail and 8-tier orchestration CLI for coding agents that blocks self-approved dispatches with cold-start verification and runs 0-token staged checks without forcing Git hooks.",
+              "note": "**Caveat:** Enforces approval and verification at the dispatch and merge boundary rather than intercepting individual tool calls. Policy comes from files written into the repo (CLAUDE.md, AGENTS.md, SOUL.md) plus an HMAC key stored outside it; Git hooks are opt-in (`--with-hook`). Default check path makes no network calls and emits no telemetry.",
+              "sources": [
+                {
+                  "label": "Architecture: cold-start verification and proof bundle",
+                  "url": "https://github.com/Wilson1030/RigLock/blob/main/docs/ARCHITECTURE.md"
+                },
+                {
+                  "label": "Install and opt-in hook behaviour",
+                  "url": "https://github.com/Wilson1030/RigLock/blob/main/docs/INSTALL.md"
+                }
+              ],
+              "metrics": {
+                "stars": 16,
+                "updated": "2026-12-23",
+                "snapshot": "2026-12-23"
+              }
             }
           ]
         },
