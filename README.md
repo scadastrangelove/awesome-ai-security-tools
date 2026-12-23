@@ -802,6 +802,8 @@ Tools for attacking and defending LLM applications themselves.
   - **Related:** [garak](https://github.com/NVIDIA/garak) · [Medusa](https://github.com/Pantheon-Security/medusa)
 - **[garak](https://github.com/NVIDIA/garak)** 🟢 — The LLM vulnerability scanner — probes for prompt injection, jailbreaks, data leakage, and more. *(NVIDIA)* *(★ 9,548 · updated 2026-10-10)*
   - **Related:** [PyRIT](https://github.com/microsoft/PyRIT) · [promptfoo](https://github.com/promptfoo/promptfoo)
+- **[Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai)** 🟢 — Open-source framework for large language model evaluations, with datasets, scorers, and agent support for safety and capability testing. *(UK AI Security Institute)* · MIT · 🔑
+  - **Related:** [garak](https://github.com/NVIDIA/garak) · [PyRIT](https://github.com/microsoft/PyRIT)
 - **[PyRIT](https://github.com/microsoft/PyRIT)** 🟢 — Python Risk Identification Tool; battle-tested across 100+ GenAI red-team operations. *(Microsoft)* *(★ 4,607 · updated 2026-10-13)*
   - **Related:** [Arcanum prompt-injection taxonomy (CC BY 4.0 reference, not a detector)](https://github.com/Arcanum-Sec/arc_pi_taxonomy)
 - **[promptfoo](https://github.com/promptfoo/promptfoo)** 🟢 — LLM eval + red-teaming/pentesting CLI with 50+ attack plugins (MIT). *Note: OpenAI announced an acquisition agreement in March 2026; remains MIT-licensed — track governance.* *(★ 25,956 · updated 2026-10-13)*
