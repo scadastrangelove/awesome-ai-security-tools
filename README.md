@@ -9,7 +9,7 @@
 
 **Type legend:** 🟢 public source / open-source · 🔬 research (paper / benchmark / dataset / framework) · 🟠 commercial with open components · ⚠️ restrictive, non-commercial, or unclear/no license — check before use.
 
-GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-22. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
+GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-23. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
 
 ---
 
@@ -704,6 +704,8 @@ AI/LLM tooling for CTI gathering, IOC/TTP extraction, and analysis.
 - **[CTIConnect](https://github.com/peng-gao-lab/CTIConnect)** 🟢🔬 — KDD 2026 benchmark with 1,859 questions across nine tasks covering entity linking, attribution and synthesis across threat reports and structured knowledge bases. **Caveat:** The corpus includes summaries rather than full vendor reports. Code is MIT; the dataset is CC BY 4.0. *(★ 7 · updated 2026-05-29)*
   - **Sources:** [Task manifest](https://github.com/peng-gao-lab/CTIConnect/blob/554797d69a51147f1f98fad7198cb2d2b183d0e9/data/manifest.json) · [KDD 2026](https://kdd2026.kdd.org/papers/) · [Data license](https://github.com/peng-gao-lab/CTIConnect/blob/554797d69a51147f1f98fad7198cb2d2b183d0e9/LICENSE-DATA)
 - **[CTI-BERT](https://huggingface.co/ibm-research/CTI-BERT)** 🟢🔬 — BERT model pretrained from scratch on a large cybersecurity text corpus for downstream CTI extraction, classification, and question-answering tasks. *(IBM Research)* *license: Apache-2.0 · access: open · artifacts: PyTorch.*
+- **[Recupero Ariane Forensics Skills & MCP](https://github.com/DONJELESEIN/recupero-ariane-skills)** 🟠 — MIT-licensed AI agent skills and read-only Streamable HTTP MCP interface for multi-chain blockchain forensics, OFAC/EU/UKSL sanctions screening, offline phishing/ENS OSINT, and STIX 2.1 export. — **note:** young repository; agent skills and companion CC0 sanctions dataset are open source while the hosted read-only MCP endpoint at recupero.io/mcp provides a free unauthenticated demo tier and optional free self-serve API key. *(★ 0 · updated 2026-12-23)*
+  - **Related:** [CC0 sanctions & hack reference dataset](https://github.com/DONJELESEIN/crypto-threat-sanctions-reference-2026)
 
 ---
 

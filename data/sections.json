@@ -7694,6 +7694,30 @@
             "open_source",
             "research"
           ]
+        },
+        {
+          "name": "Recupero Ariane Forensics Skills & MCP",
+          "repo": "DONJELESEIN/recupero-ariane-skills",
+          "status": [
+            "commercial_open"
+          ],
+          "license": "MIT",
+          "flags": [
+            "early_stage"
+          ],
+          "desc": "MIT-licensed AI agent skills and read-only Streamable HTTP MCP interface for multi-chain blockchain forensics, OFAC/EU/UKSL sanctions screening, offline phishing/ENS OSINT, and STIX 2.1 export.",
+          "metrics": {
+            "stars": 0,
+            "updated": "2026-12-23",
+            "snapshot": "2026-12-23"
+          },
+          "note": "— **note:** young repository; agent skills and companion CC0 sanctions dataset are open source while the hosted read-only MCP endpoint at recupero.io/mcp provides a free unauthenticated demo tier and optional free self-serve API key.",
+          "related": [
+            {
+              "label": "CC0 sanctions & hack reference dataset",
+              "url": "https://github.com/DONJELESEIN/crypto-threat-sanctions-reference-2026"
+            }
+          ]
         }
       ]
     },
