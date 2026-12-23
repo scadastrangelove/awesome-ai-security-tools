@@ -1003,6 +1003,15 @@
               }
             },
             {
+              "name": "GuardVibe",
+              "repo": "goklab/guardvibe",
+              "desc": "Local, deterministic MCP server and CLI that scans AI-written code for security issues with static rules, including stack-specific checks for Next.js, Supabase, Clerk, Stripe and Prisma, known-vulnerable dependency versions refreshed daily from GHSA, OSV.dev and CISA KEV, and a secure_prompt tool that adds security requirements before code is generated.",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0"
+            },
+            {
               "name": "AgentSeal",
               "repo": "getagentseal/agentseal",
               "desc": "Agent-security CLI and runtime library for scanning MCP servers, skills, prompts, and configuration, plus local guard and monitoring workflows with optional model-assisted red teaming.",
