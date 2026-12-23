@@ -249,6 +249,7 @@ Audit coding agents, skills and MCP servers, or compare standards and benchmarks
   - **Related:** [AIO Sandbox](https://github.com/agent-infra/sandbox)
 - **[Sandlock](https://github.com/multikernel/sandlock)** 🟢 — Unprivileged Linux process sandbox using Landlock, seccomp-BPF, and seccomp user notification to apply per-process filesystem, network, syscall, and execution policies without a container or VM. *(Multikernel)* — **note:** Linux-kernel process isolation rather than prompt-injection detection; protection depends on available Landlock and seccomp features and is not a multi-tenant VM boundary. *(★ 566 · updated 2026-10-12)*
   - **Related:** [Sandbox Probe](https://github.com/controlplaneio/sandbox-probe) · [AIO Sandbox](https://github.com/agent-infra/sandbox)
+- **[boxfork](https://github.com/mvplab-ai/boxfork)** 🟢 — Self-hosted Go sandbox daemon for AI agents that isolates each Linux sandbox under gVisor with filesystem snapshot, fork and reset, optional single-GPU passthrough via nvproxy, and CLI, Python, TypeScript, HTTP and MCP interfaces. **Caveat:** Snapshot, fork and reset copy filesystem state only, not memory or running processes. gVisor isolation runs on Linux hosts only (the macOS daemon runs plain containers without gVisor and is for trusted code only). No built-in egress allowlist or per-user API keys yet.
 
 ### Runtime Enforcement, Monitoring & Audit
 

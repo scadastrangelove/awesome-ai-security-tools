@@ -2405,6 +2405,19 @@
                 "updated": "2026-10-12",
                 "snapshot": "2026-10-13"
               }
+            },
+            {
+              "name": "boxfork",
+              "repo": "mvplab-ai/boxfork",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "flags": [
+                "early_stage"
+              ],
+              "desc": "Self-hosted Go sandbox daemon for AI agents that isolates each Linux sandbox under gVisor with filesystem snapshot, fork and reset, optional single-GPU passthrough via nvproxy, and CLI, Python, TypeScript, HTTP and MCP interfaces.",
+              "note": "**Caveat:** Snapshot, fork and reset copy filesystem state only, not memory or running processes. gVisor isolation runs on Linux hosts only (the macOS daemon runs plain containers without gVisor and is for trusted code only). No built-in egress allowlist or per-user API keys yet."
             }
           ]
         },
