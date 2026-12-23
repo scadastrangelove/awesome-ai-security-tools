@@ -9,7 +9,7 @@
 
 **Type legend:** 🟢 public source / open-source · 🔬 research (paper / benchmark / dataset / framework) · 🟠 commercial with open components · ⚠️ restrictive, non-commercial, or unclear/no license — check before use.
 
-GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-22. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
+GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-23. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
 
 ---
 
@@ -379,6 +379,8 @@ Audit coding agents, skills and MCP servers, or compare standards and benchmarks
   - **Related:** [agentgateway](https://github.com/agentgateway/agentgateway) · [Bifrost](https://github.com/maximhq/bifrost)
 - **[Tenuo](https://github.com/tenuo-ai/tenuo)** 🟢🟠 — Capability-based authorization for agent tool calls using signed, holder-bound warrants that constrain tools and arguments, verify locally, and narrow authority across delegation. — **note:** the Rust core, SDKs, and authorizer sidecar are Apache-2.0; the managed control plane is commercial. Enforcement requires trusted verification on every effecting tool path, outside agent control when bypass is possible; this is not a sandbox. The stateless core permits identical-call replay within its proof-of-possession window, so state-changing operations need application-level nonce or idempotency controls. *(★ 103 · updated 2026-10-12)*
   - **Related:** [Agentgateway](https://github.com/agentgateway/agentgateway) · [AgentLock](https://github.com/webpro255/agentlock)
+- **[MartLLM](https://github.com/AL-Global-Org/martllm)** 🟠 — Hosted MCP server and OpenAI-compatible API for media models where a quote call prices a request first and a spend ceiling refuses the call if it would exceed it. *(MartLLM)* **Caveat:** the ceiling bounds each call, not the running total; per-key spend limits are what cap overall spend. Media links expire, so finished files must be downloaded. Models are supplied by third-party sellers and may be pulled, so ids used in a workflow can vanish. Commercial: prepaid credit, no free tier. *(★ 1 · updated 2026-12-23)*
+  - **Sources:** [Quote and spend ceiling tools](https://github.com/AL-Global-Org/martllm/blob/81e28f08706d2628c7dbd5806cce34f517e75011/README.md) · [OAuth door and protected-resource metadata](https://api.martllm.com/.well-known/oauth-protected-resource/mcp/connect)
 
 > **See also: Policy and delegation.** [Dogwood](https://github.com/dogwood-policy/dogwood) extends Cedar with conditions over past events. Its reference interpreter illustrates the language; the [local engine](https://github.com/dogwood-policy/dogwood-local-engine) relies on the history it receives. The [OpenID AAuth working group](https://github.com/openid/aauth) develops agent authentication specifications. [Verifiable Intent](https://github.com/agent-intent/verifiable-intent) describes delegated purchase authority in commerce.
 
