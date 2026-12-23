@@ -7,7 +7,7 @@
 
 **Type legend:** 🟢 public source / open-source · 🔬 research (paper / benchmark / dataset / framework) · 🟠 commercial with open components · ⚠️ restrictive, non-commercial, or unclear/no license — check before use.
 
-GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-09-14. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
+GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-23. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
 
 ---
 
@@ -582,6 +582,7 @@ Tools for attacking and defending LLM applications themselves.
 - **[Open-Prompt-Injection](https://github.com/liu00222/Open-Prompt-Injection)** 🟢🔬 — Open-source toolkit and benchmark for implementing and evaluating prompt-injection attacks, defenses, and LLM-integrated applications. *(★ 479 · updated 2025-10-29)*
 - **[PINT Benchmark](https://github.com/lakeraai/pint-benchmark)** 🟢🔬 — Prompt-injection test benchmark for evaluating detectors and guardrails across multilingual prompt injection, jailbreak, benign, and hard-negative inputs. *(Lakera)* — **note:** archived benchmark retained as a historical research reference; use newer maintained corpora for current detector comparisons. *(★ 198 · updated 2026-04-02)*
   - **Related:** [Open-Prompt-Injection](https://github.com/liu00222/Open-Prompt-Injection) · [Prompt Guard 86M](https://huggingface.co/meta-llama/Prompt-Guard-86M)
+- **[prompt-shield](https://github.com/mthamil107/prompt-shield)** 🟢 — Prompt-injection detection layer with 35 input detectors and 9 output scanners covering text-mention, context-invocation, encoding, and multilingual injection variants. *(★ 24 · updated 2026-11-15)*
 - **[PIArena](https://github.com/sleeepeer/PIArena)** 🟢🔬 — ACL 2026 toolbox and benchmark for prompt-injection attacks and defenses, with ready-to-use attacks/defenses, evaluation pipelines, agent benchmarks, a Hugging Face dataset, and leaderboard. *(★ 47 · updated 2026-04-20)*
   - **Related:** [PINT Benchmark](https://github.com/lakeraai/pint-benchmark) · [Open-Prompt-Injection](https://github.com/liu00222/Open-Prompt-Injection)
 - **[Whistleblower](https://github.com/Repello-AI/whistleblower)** 🟢⚠️ — Offensive testing tool for inferring system prompts and discovering capabilities of LLM applications exposed through APIs. *(Repello AI)* — **note:** no LICENSE file found. *(★ 177 · updated 2025-10-27)*

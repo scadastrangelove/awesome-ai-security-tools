@@ -5691,6 +5691,21 @@
               }
             },
             {
+              "name": "prompt-shield",
+              "repo": "mthamil107/prompt-shield",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "flags": [],
+              "desc": "Prompt-injection detection layer with 35 input detectors and 9 output scanners covering text-mention, context-invocation, encoding, and multilingual injection variants.",
+              "metrics": {
+                "stars": 24,
+                "updated": "2026-11-15",
+                "snapshot": "2026-12-23"
+              }
+            },
+            {
               "name": "PIArena",
               "repo": "sleeepeer/PIArena",
               "desc": "ACL 2026 toolbox and benchmark for prompt-injection attacks and defenses, with ready-to-use attacks/defenses, evaluation pipelines, agent benchmarks, a Hugging Face dataset, and leaderboard.",
