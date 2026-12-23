@@ -1132,6 +1132,24 @@
                 "updated": "2026-11-14",
                 "snapshot": "2026-11-14"
               }
+            },
+            {
+              "name": "CheckMCP",
+              "repo": "H129hj/checkmcp",
+              "status": [
+                "commercial_open"
+              ],
+              "license": "MIT",
+              "flags": [
+                "commercial_features"
+              ],
+              "desc": "Vendor-neutral CLI, GitHub Action, and hosted auditor for live MCP servers (Streamable HTTP/SSE) — checks OWASP MCP Top 10 risks (tool poisoning, leaked secrets, lethal trifecta), schema quality, tools/list token cost, and rug-pull drift with an explainable 0–100 score.",
+              "related": [
+                {
+                  "label": "Hosted auditor & public corpus",
+                  "url": "https://checkmcp.dev"
+                }
+              ]
             }
           ]
         },
