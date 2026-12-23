@@ -3544,6 +3544,34 @@
                 "updated": "2026-12-22",
                 "snapshot": "2026-12-22"
               }
+            },
+            {
+              "name": "RevertX",
+              "repo": "NANDA072007/revertX",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "flags": [
+                "early_stage"
+              ],
+              "desc": "Sits between an AI agent and its database: pre-state snapshots kept outside the agent's context, fail-closed policy classification of every write, and OCC-guarded deterministic rollbacks on failure.",
+              "note": "**Caveat:** Early-stage: Python + PostgreSQL only; single-node local ledger; no independent security audit.",
+              "sources": [
+                {
+                  "label": "Security model",
+                  "url": "https://github.com/NANDA072007/revertX/blob/fc96d099f86760081872a412774894b42f9b26d3/SECURITY.md"
+                },
+                {
+                  "label": "Fail-closed policy",
+                  "url": "https://github.com/NANDA072007/revertX/blob/fc96d099f86760081872a412774894b42f9b26d3/policies/policy.yaml"
+                }
+              ],
+              "metrics": {
+                "stars": 1,
+                "updated": "2026-12-18",
+                "snapshot": "2026-12-23"
+              }
             }
           ]
         },
