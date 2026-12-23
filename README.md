@@ -9,7 +9,7 @@
 
 **Type legend:** 🟢 public source / open-source · 🔬 research (paper / benchmark / dataset / framework) · 🟠 commercial with open components · ⚠️ restrictive, non-commercial, or unclear/no license — check before use.
 
-GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-22. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
+GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-23. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
 
 ---
 
@@ -334,6 +334,8 @@ Audit coding agents, skills and MCP servers, or compare standards and benchmarks
   - **Sources:** [Defaults, privacy and fail-open](https://github.com/gendigitalinc/sage/blob/263e023e88b7089f88a70a476846385594aa4370/docs/user-guide.md) · [Detection rule license](https://github.com/gendigitalinc/sage/blob/263e023e88b7089f88a70a476846385594aa4370/threats/LICENSE)
 - **[Skylos](https://github.com/duriantaco/skylos)** 🟢 — Hooks for Claude Code, Codex and Cursor check package installs and reads of files containing secrets; `skylos done` flags deleted, skipped or weakened tests. **Caveat:** Hooks fail open on internal errors and report unchecked actions. Core checks need no model or account. Dependency checks can send package names to registries and OSV. The PyPI update check is disabled in CI or with `SKYLOS_NO_TELEMETRY`. Optional AI reviews can send code to the configured model provider. *(★ 967 · updated 2026-12-22)*
   - **Sources:** [Hook failures](https://github.com/duriantaco/skylos/blob/a4acef549e3582c74e6c342eb73661c41b94bb07/docs/agent-hooks.md#L857-L875) · [Test integrity checks](https://github.com/duriantaco/skylos/blob/a4acef549e3582c74e6c342eb73661c41b94bb07/docs/done-gate.md#L51-L62) · [Update check](https://github.com/duriantaco/skylos/blob/a4acef549e3582c74e6c342eb73661c41b94bb07/skylos/core/update_check.py#L64-L67)
+- **[QWED](https://github.com/QWED-AI/qwed-verification)** 🟢 — Python library and self-hosted server that checks AI-generated SQL, Python, math and logic with parsers and solvers (SQLGlot, Python AST, SymPy, Z3), and agent shell commands, file paths and MCP tool definitions with fixed rules, before they are used. **Caveat:** returns a decision; the calling application must enforce it, and only what is sent to it is checked. A pass from a rule-based guard means that no known pattern matched, not that the action is safe. SQL is checked against a schema only when one is supplied. Plain-language and logic routes use a configured model to translate the question; that translation is not verified, and prompts go to that provider. Server traces go to a local OTLP endpoint by default (`OTEL_ENABLED=false` disables them). *(★ 83 · updated 2026-12-23)*
+  - **Sources:** [What QWED does not do](https://github.com/QWED-AI/qwed-verification/blob/29d9671622cc880382f4f0ad41bb650ebd58f800/README.md#L54-L60) · [Tool-call guards](https://github.com/QWED-AI/qwed-verification/blob/29d9671622cc880382f4f0ad41bb650ebd58f800/README.md#L66) · [Past soundness advisories](https://github.com/QWED-AI/qwed-verification/security/advisories)
 
 ### Agent Identity, Credentials & Delegation
 

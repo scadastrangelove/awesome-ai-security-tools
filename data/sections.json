@@ -3544,6 +3544,39 @@
                 "updated": "2026-12-22",
                 "snapshot": "2026-12-22"
               }
+            },
+            {
+              "name": "QWED",
+              "repo": "QWED-AI/qwed-verification",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "flags": [
+                "telemetry",
+                "model_dependent"
+              ],
+              "desc": "Python library and self-hosted server that checks AI-generated SQL, Python, math and logic with parsers and solvers (SQLGlot, Python AST, SymPy, Z3), and agent shell commands, file paths and MCP tool definitions with fixed rules, before they are used.",
+              "note": "**Caveat:** returns a decision; the calling application must enforce it, and only what is sent to it is checked. A pass from a rule-based guard means that no known pattern matched, not that the action is safe. SQL is checked against a schema only when one is supplied. Plain-language and logic routes use a configured model to translate the question; that translation is not verified, and prompts go to that provider. Server traces go to a local OTLP endpoint by default (`OTEL_ENABLED=false` disables them).",
+              "sources": [
+                {
+                  "label": "What QWED does not do",
+                  "url": "https://github.com/QWED-AI/qwed-verification/blob/29d9671622cc880382f4f0ad41bb650ebd58f800/README.md#L54-L60"
+                },
+                {
+                  "label": "Tool-call guards",
+                  "url": "https://github.com/QWED-AI/qwed-verification/blob/29d9671622cc880382f4f0ad41bb650ebd58f800/README.md#L66"
+                },
+                {
+                  "label": "Past soundness advisories",
+                  "url": "https://github.com/QWED-AI/qwed-verification/security/advisories"
+                }
+              ],
+              "metrics": {
+                "stars": 83,
+                "updated": "2026-12-23",
+                "snapshot": "2026-12-23"
+              }
             }
           ]
         },
