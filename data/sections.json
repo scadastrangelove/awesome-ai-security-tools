@@ -8757,6 +8757,29 @@
               }
             },
             {
+        "name": "Inspect AI",
+        "repo": "UKGovernmentBEIS/inspect_ai",
+        "org": "UK AI Security Institute",
+        "desc": "Open-source framework for large language model evaluations, with datasets, scorers, and agent support for safety and capability testing.",
+        "status": [
+          "open_source"
+        ],
+        "license": "MIT",
+        "flags": [
+          "requires_api_key"
+        ],
+        "related": [
+          {
+            "label": "garak",
+            "url": "https://github.com/NVIDIA/garak"
+          },
+          {
+            "label": "PyRIT",
+            "url": "https://github.com/microsoft/PyRIT"
+          }
+        ]
+      },
+      {
               "name": "PyRIT",
               "repo": "microsoft/PyRIT",
               "org": "Microsoft",
