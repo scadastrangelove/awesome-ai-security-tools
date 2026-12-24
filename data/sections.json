@@ -9962,6 +9962,26 @@
                 "updated": "2026-11-07",
                 "snapshot": "2026-11-14"
               }
+            },
+            {
+              "name": "Mr Goose",
+              "repo": "BobPotat0/MrGoose",
+              "desc": "The largest community-maintained desktop copilot for Gray Swan Arena red-teaming competitions: an agent reads a challenge, drafts attempts, fills them into the Arena page in a local Chrome, then reads the results back and builds the next attempt on them, while launch and submission stay manual; attempts, results and techniques are kept in one local library.",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "flags": [
+                "early_stage",
+                "authorized_testing_only",
+                "model_dependent"
+              ],
+              "note": "**Caveat:** young project; needs your own agent backend (a Claude Code subscription or an API key for OpenRouter or a compatible provider), and challenge text and drafts are sent to that provider. Installers are not code-signed yet. Not affiliated with Gray Swan.",
+              "metrics": {
+                "stars": 21,
+                "updated": "2026-12-21",
+                "snapshot": "2026-12-24"
+              }
             }
           ]
         },
