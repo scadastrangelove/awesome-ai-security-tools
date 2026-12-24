@@ -3551,6 +3551,21 @@
           "title": "Agent Identity, Credentials & Delegation",
           "entries": [
             {
+              "name": "trstctl",
+              "repo": "ctlplne/trstctl",
+              "org": "ctlplne studio",
+              "status": [
+                "commercial_open"
+              ],
+              "license": "BUSL-1.1",
+              "flags": [
+                "license_caveat",
+                "early_stage"
+              ],
+              "desc": "Checks each delegation step before issuing a short-lived agent credential and rejects requests that exceed the parent’s authority.",
+              "note": "— **note:** Alpha. Source-available BUSL-1.1 core with paid editions."
+            },
+            {
               "name": "ZeroID",
               "repo": "highflame-ai/zeroid",
               "org": "Highflame",

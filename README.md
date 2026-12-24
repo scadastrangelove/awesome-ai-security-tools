@@ -337,6 +337,7 @@ Audit coding agents, skills and MCP servers, or compare standards and benchmarks
 
 ### Agent Identity, Credentials & Delegation
 
+- **[trstctl](https://github.com/ctlplne/trstctl)** 🟠⚠️ — Checks each delegation step before issuing a short-lived agent credential and rejects requests that exceed the parent’s authority. *(ctlplne studio)* — **note:** Alpha. Source-available BUSL-1.1 core with paid editions.
 - **[ZeroID](https://github.com/highflame-ai/zeroid)** 🟢 — Registers agent identities and narrows delegated scopes using per-identity ceilings and credential policies. *(Highflame)* **Caveat:** Resource servers must validate the token and enforce the required audience and scopes for each operation. *(★ 219 · updated 2026-12-19)*
   - **Sources:** [Scope ceilings](https://github.com/highflame-ai/zeroid/blob/9b4877dde29ecbc8a2304c2c66307ea25d10dbdc/docs/scope-ceilings.md) · [Identity model](https://github.com/highflame-ai/zeroid/blob/9b4877dde29ecbc8a2304c2c66307ea25d10dbdc/docs/identity-model.md)
 - **[kube-agentic-networking](https://github.com/kubernetes-sigs/kube-agentic-networking)** 🟢 — Defines Kubernetes authorization policies for agent traffic, with an Envoy reference implementation, MCP tool-level rules, SPIFFE identities and conformance tests. *(Kubernetes SIGs)* **Caveat:** The gateway must enforce the policy on the traffic path. These rules do not isolate the agent process. *(★ 127 · updated 2026-12-18)*
