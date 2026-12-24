@@ -9,7 +9,7 @@
 
 **Type legend:** 🟢 public source / open-source · 🔬 research (paper / benchmark / dataset / framework) · 🟠 commercial with open components · ⚠️ restrictive, non-commercial, or unclear/no license — check before use.
 
-GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-22. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
+GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-23. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
 
 ---
 
@@ -192,6 +192,10 @@ Audit coding agents, skills and MCP servers, or compare standards and benchmarks
   - **Related:** [AgentDojo](https://github.com/ethz-spylab/agentdojo) · [Agent Security Bench (ASB)](https://github.com/agiresearch/ASB)
 - **[Skill-Inject](https://github.com/aisa-group/skill-inject)** 🟢🔬 — Benchmark for measuring prompt-injection vulnerabilities carried by agent skill files across Claude Code, Codex CLI, and Gemini CLI under multiple safety-policy conditions. — **note:** benchmark artifact that executes controlled malicious skill scenarios; run only in an isolated test environment with synthetic data and accounts. *(★ 99 · updated 2026-07-01)*
   - **Related:** [SkillSpector](https://github.com/NVIDIA/SkillSpector) · [AgentDojo](https://github.com/ethz-spylab/agentdojo)
+- **[RedCode](https://github.com/AI-secure/RedCode)** 🟢🔬 — NeurIPS 2024 benchmark for code-agent safety with 4,050 risky code-execution test cases evaluated in Docker and 160 harmful code-generation prompts. — **note:** the benchmark dataset is licensed separately under CC BY 4.0; run test cases only in the provided Docker environment. *(★ 97 · updated 2026-10-20)*
+  - **Related:** [AgentDojo](https://github.com/ethz-spylab/agentdojo)
+- **[DecodingTrust-Agent Platform (DTap)](https://github.com/AI-secure/DecodingTrust-Agent-Platform)** 🟢🔬 — Red-teaming platform and benchmark for AI agents with 50+ simulated environments across 14 domains and an autonomous agent that searches prompt, tool, skill, and environment injection vectors. — **note:** research platform rather than a production control; evaluations require configured model backends. *(★ 156 · updated 2026-12-23)*
+  - **Related:** [AgentDojo](https://github.com/ethz-spylab/agentdojo)
 - **[AI Security Verification Standard (AISVS)](https://github.com/OWASP/AISVS)** 🔬⚠️ — Stable verification standard defining testable security requirements for AI applications across model lifecycle, supply chain, data handling, agentic systems, and MCP integrations. *(OWASP)* — **note:** security standard and checklist, not an executable scanner; share-alike terms apply to adapted material. *(★ 552 · updated 2026-10-09)*
   - **Related:** [asamm](https://github.com/scadastrangelove/asamm) · [Agent Threat Rules](https://github.com/Agent-Threat-Rule/agent-threat-rules) · [GenAI data-security guidance (CC BY-SA 4.0; separate scanner not included)](https://github.com/GenAI-Security-Project/GenAI-Data-Security-Initiative) · [OWASP LLMSVS (distinct documentation project; CC BY-SA 4.0)](https://github.com/OWASP/www-project-llm-verification-standard)
 - **[Autonomous Penetration Testing Standard (APTS)](https://github.com/OWASP/APTS)** 🔬⚠️ — Defines requirements for scope enforcement, human oversight, safe stopping and accountability in autonomous penetration testing platforms. *(OWASP)* **Caveat:** OWASP Incubator standard, not a scanner or certification. Cite the applicable version; CC BY-SA 4.0 applies to adaptations. *(★ 730 · updated 2026-12-15)*

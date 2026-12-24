@@ -1629,6 +1629,57 @@
               }
             },
             {
+              "name": "RedCode",
+              "repo": "AI-secure/RedCode",
+              "desc": "NeurIPS 2024 benchmark for code-agent safety with 4,050 risky code-execution test cases evaluated in Docker and 160 harmful code-generation prompts.",
+              "license": "MIT",
+              "status": [
+                "open_source",
+                "research"
+              ],
+              "flags": [
+                "authorized_testing_only"
+              ],
+              "note": "— **note:** the benchmark dataset is licensed separately under CC BY 4.0; run test cases only in the provided Docker environment.",
+              "related": [
+                {
+                  "label": "AgentDojo",
+                  "url": "https://github.com/ethz-spylab/agentdojo"
+                }
+              ],
+              "metrics": {
+                "stars": 97,
+                "updated": "2026-10-20",
+                "snapshot": "2026-12-23"
+              }
+            },
+            {
+              "name": "DecodingTrust-Agent Platform (DTap)",
+              "repo": "AI-secure/DecodingTrust-Agent-Platform",
+              "desc": "Red-teaming platform and benchmark for AI agents with 50+ simulated environments across 14 domains and an autonomous agent that searches prompt, tool, skill, and environment injection vectors.",
+              "license": "Apache-2.0",
+              "status": [
+                "open_source",
+                "research"
+              ],
+              "flags": [
+                "requires_api_key",
+                "authorized_testing_only"
+              ],
+              "note": "— **note:** research platform rather than a production control; evaluations require configured model backends.",
+              "related": [
+                {
+                  "label": "AgentDojo",
+                  "url": "https://github.com/ethz-spylab/agentdojo"
+                }
+              ],
+              "metrics": {
+                "stars": 156,
+                "updated": "2026-12-23",
+                "snapshot": "2026-12-23"
+              }
+            },
+            {
               "name": "AI Security Verification Standard (AISVS)",
               "repo": "OWASP/AISVS",
               "org": "OWASP",
