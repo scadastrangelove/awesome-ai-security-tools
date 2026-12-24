@@ -3544,6 +3544,16 @@
                 "updated": "2026-12-22",
                 "snapshot": "2026-12-22"
               }
+            },
+            {
+              "name": "Alook Claude Code Guardrails Builder",
+              "repo": "alookai/alook",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "desc": "Client-side builder and command simulator at https://alook.ai/tools/claude-code-guardrails-builder for auditing and generating Claude Code `.claude/settings.json` allow, ask, and deny guardrails with secret-blocking presets.",
+              "url": "https://alook.ai/tools/claude-code-guardrails-builder"
             }
           ]
         },
