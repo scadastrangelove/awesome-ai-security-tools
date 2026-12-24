@@ -1656,7 +1656,7 @@
             {
               "name": "DecodingTrust-Agent Platform (DTap)",
               "repo": "AI-secure/DecodingTrust-Agent-Platform",
-              "desc": "Red-teaming platform and benchmark for AI agents with 50+ simulated environments across 14 domains and an autonomous agent that searches prompt, tool, skill, and environment injection vectors.",
+              "desc": "ICLR 2027 red-teaming platform and benchmark for AI agents with 50+ simulated environments across 14 domains and an autonomous agent that searches prompt, tool, skill, and environment injection vectors.",
               "license": "Apache-2.0",
               "status": [
                 "open_source",
