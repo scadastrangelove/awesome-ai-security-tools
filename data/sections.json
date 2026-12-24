@@ -1132,6 +1132,18 @@
                 "updated": "2026-11-14",
                 "snapshot": "2026-11-14"
               }
+            },
+            {
+              "name": "RemMap MCP Scan",
+              "repo": "remmapai/remmap-mcp-scan",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "flags": [
+                "early_stage"
+              ],
+              "desc": "Offline static security scanner for MCP servers, tool manifests, tools/list snapshots and mcp.json configurations, with SARIF v2.1.0 output and a GitHub Action."
             }
           ]
         },
