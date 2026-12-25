@@ -1132,6 +1132,24 @@
                 "updated": "2026-11-14",
                 "snapshot": "2026-11-14"
               }
+            },
+            {
+              "name": "Tricut",
+              "repo": "S3096/tricut",
+              "desc": "Zero-CGO Go static security auditor and runtime MCP/LLM firewall covering 17+ coding-agent ecosystems with a 5-tier capability attack graph, exact Min-Cut remediation, 4-hop de-obfuscation, IFC/slow-drip runtime proxy, and client-side Go WASM playground.",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "flags": [
+                "early_stage"
+              ],
+              "note": "**Caveat:** Early-stage project; benchmark and 50-repo audit results are project-reported. Core scanning is offline and zero-execution; optional `--probe-mcp`, `--check-osv`, `--llm-judge`, and `rules update` flags make outbound requests, and runtime enforcement applies only to traffic routed through `tricut proxy` or `tricut run`.",
+              "metrics": {
+                "stars": 1,
+                "updated": "2026-12-25",
+                "snapshot": "2026-12-25"
+              }
             }
           ]
         },
