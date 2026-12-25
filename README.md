@@ -9,7 +9,7 @@
 
 **Type legend:** 🟢 public source / open-source · 🔬 research (paper / benchmark / dataset / framework) · 🟠 commercial with open components · ⚠️ restrictive, non-commercial, or unclear/no license — check before use.
 
-GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-22. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
+GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-25. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
 
 ---
 
@@ -154,6 +154,7 @@ Audit coding agents, skills and MCP servers, or compare standards and benchmarks
   - **Sources:** [Post-stop checks](https://github.com/roy-tong/Verovo/blob/d999292ff747ef63b71e64f9863070a52e27196a/healthcheck/verovo_healthcheck/control_coverage.py#L94-L118) · [Receipt scope](https://github.com/roy-tong/Verovo/blob/d999292ff747ef63b71e64f9863070a52e27196a/healthcheck/verovo_healthcheck/control_receipt.py#L15-L37)
 - **[cfgaudit](https://github.com/cfgaudit/cfgaudit)** 🟢 — Local deterministic CLI auditing coding-agent permissions, hooks, MCP configuration, instruction files and skills, with JSON/SARIF findings. **Caveat:** Early-stage static configuration analysis, not runtime enforcement or complete prompt-injection detection. A scanned repository's `.cfgaudit.yml` can suppress rules; use operator-controlled configuration when reviewing untrusted projects. Optional ShellCheck adds an external analysis dependency. *(★ 26 · updated 2026-11-14)*
   - **Sources:** [Agent-run threat model](https://github.com/cfgaudit/cfgaudit/blob/203205862bfc44f8a5dca23449eb4c1d3ae65fe6/docs/agent-run-threat-model.md)
+- **[Tricut](https://github.com/S3096/tricut)** 🟢 — Zero-CGO Go static security auditor and runtime MCP/LLM firewall covering 17+ coding-agent ecosystems with a 5-tier capability attack graph, exact Min-Cut remediation, 4-hop de-obfuscation, IFC/slow-drip runtime proxy, and client-side Go WASM playground. **Caveat:** Early-stage project; benchmark and 50-repo audit results are project-reported. Core scanning is offline and zero-execution; optional `--probe-mcp`, `--check-osv`, `--llm-judge`, and `rules update` flags make outbound requests, and runtime enforcement applies only to traffic routed through `tricut proxy` or `tricut run`. *(★ 1 · updated 2026-12-25)*
 
 ### Frameworks, Rule Standards & Benchmarks
 
