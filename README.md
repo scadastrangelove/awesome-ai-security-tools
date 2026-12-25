@@ -9,7 +9,7 @@
 
 **Type legend:** 🟢 public source / open-source · 🔬 research (paper / benchmark / dataset / framework) · 🟠 commercial with open components · ⚠️ restrictive, non-commercial, or unclear/no license — check before use.
 
-GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-22. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
+GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-25. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
 
 ---
 
@@ -198,6 +198,8 @@ Audit coding agents, skills and MCP servers, or compare standards and benchmarks
   - **Sources:** [Project page](https://owasp.org/projects/autonomous-penetration-testing-standard/) · [License](https://github.com/OWASP/APTS/blob/a9c95a20eddf7cbad350cd23c6f3446d845fe314/LICENSE.md)
 - **[OWASP Agent Security Regression Harness](https://github.com/OWASP/Agent-Security-Regression-Harness)** 🟢 — Vendor-neutral harness for running repeatable agent and MCP abuse scenarios, evaluating policy assertions over execution traces, and emitting machine-readable regression results for local development and CI. *(OWASP)* — **note:** early OWASP Incubator project; it is a regression harness for known abuse cases, not a scanner, leaderboard, general benchmark, or guarantee of agent security. *(★ 55 · updated 2026-07-27)*
   - **Related:** [Agent Security Bench (ASB)](https://github.com/agiresearch/ASB) · [AgentDojo](https://github.com/ethz-spylab/agentdojo)
+- **[ZTDS](https://github.com/moxno/ztds.ai)** 🟢🔬 — Open Zero-Trust Data Sanitization specification (RFC v1.0 / IETF draft-sibiryakov-ztds-protocol-02) with CLI auditor (ztds-audit), reference Python/MCP implementations, and an open 30-scenario benchmark for host-local pre-egress PII and credential tokenization in volatile RAM. *(ZTDS AI Consortium)* — **note:** early-stage open standard with limited independent GitHub adoption signal; reference packages (`ztds-mcp`, `ztds-python`) hold OpenSSF Best Practices Passing (100%) badges. *(★ 1 · updated 2026-12-25)*
+  - **Related:** [Specification (ztds.ai)](https://ztds.ai/) · [IETF draft](https://datatracker.ietf.org/doc/draft-sibiryakov-ztds-protocol/) · [ztds-mcp](https://github.com/moxno/ztds-mcp) · [HF benchmark](https://huggingface.co/datasets/ztds-ai/ztds-ai-safety-benchmark)
 
 ### Sandboxing & Execution Isolation
 
