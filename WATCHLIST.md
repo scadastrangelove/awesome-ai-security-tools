@@ -745,6 +745,8 @@ Runtime security review: 2026-12-20, eighteen candidates from [Awesome Agent Run
 
 - [agent-leash](https://github.com/tonydzi/agent-leash) - MIT reference repository defining the LEASH-8 delegated-agent control scorecard, approval-design checklist and plan-versus-authorize pattern. Watch as a reference resource pending broader independent adoption, not an installable enforcement tool or an established industry standard. Its examples document the maintainer's own operating patterns. *Metadata 2026-11-05: 5 stars · created 2026-07-04 · last commit 2026-10-11.*
 
+- [citation-integrity-benchmark-2026](https://github.com/lewis-hue/citation-integrity-benchmark-2026) - MIT open benchmark dataset (v1.1.0 with 9-page empirical report) and zero-dependency Python evaluator for testing LLM citation hallucination, author/year metadata drift, and scholarly prose integrity against Crossref and OpenAlex. Early-stage project queued for watchlist review pending wider independent adoption. *Metadata 2026-12-25: 0 stars, created 2026-12-24, last commit 2026-12-25.*
+
 ## Unavailable at Last Check
 
 - [agentguard](https://github.com/GoPlusSecurity/agentguard) - Coding-agent security hooks. GitHub returned 404 on 2026-12-19; no canonical successor confirmed. [PR #353](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/353).
