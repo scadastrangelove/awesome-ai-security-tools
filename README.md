@@ -9,7 +9,7 @@
 
 **Type legend:** 🟢 public source / open-source · 🔬 research (paper / benchmark / dataset / framework) · 🟠 commercial with open components · ⚠️ restrictive, non-commercial, or unclear/no license — check before use.
 
-GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-22. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
+GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-24. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
 
 ---
 
@@ -736,6 +736,7 @@ AI agents for SOC alert triage, investigation, and incident response.
 - **[SOCBench](https://github.com/DeepTempo/socbench)** 🟢🔬 — Evaluates agents on NetFlow detection with read-only tools, measuring quality, cost and latency, with a separate PatchLoop evaluation for code fixes. *(DeepTempo)* **Caveat:** Triage and DFIR are roadmap items. Real model runs can send selected telemetry to providers and incur charges. *(★ 71 · updated 2026-11-30)*
 - **[ExCyTIn-Bench (SecRL)](https://github.com/microsoft/SecRL)** 🟢🔬 — ICML 2026 benchmark for evaluating LLM agents on cyber-threat investigation and threat hunting through security question-answering over eight anonymized incident databases. *(Microsoft)* — **note:** evaluation requires model-provider credentials, Dockerized MySQL incident databases, and roughly 10 GB for the standard eight-container setup (up to 33 GB for the combined database). *(★ 159 · updated 2026-08-27)*
   - **Related:** [CTIBench](https://github.com/maveryn/cti-bench) · [Google Security Operations MCP](https://github.com/google/mcp-security)
+- **[agenticSOC](https://github.com/nbajpai-code/agenticSOC)** 🟢 — Multi-agent SOC reference architecture (Triage, Investigation, Response) built with LangGraph & LangChain, featuring HITL containment gates, MITRE ATT&CK mapping, optional Sentinel/Splunk/Elastic SIEM and Slack/Jira/ServiceNow SOAR connectors with mock fallbacks, and a 16-alert triage benchmark suite. **Caveat:** Hosted LLM providers receive alert context unless configured with local Ollama; enable `--hitl` before attaching live containment or SOAR credentials. *(★ 3 · updated 2026-12-24)*
 
 ---
 

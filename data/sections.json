@@ -8033,6 +8033,24 @@
             "updated": "2026-08-27",
             "snapshot": "2026-10-13"
           }
+        },
+        {
+          "name": "agenticSOC",
+          "repo": "nbajpai-code/agenticSOC",
+          "desc": "Multi-agent SOC reference architecture (Triage, Investigation, Response) built with LangGraph & LangChain, featuring HITL containment gates, MITRE ATT&CK mapping, optional Sentinel/Splunk/Elastic SIEM and Slack/Jira/ServiceNow SOAR connectors with mock fallbacks, and a 16-alert triage benchmark suite.",
+          "status": [
+            "open_source"
+          ],
+          "license": "MIT",
+          "flags": [
+            "early_stage"
+          ],
+          "note": "**Caveat:** Hosted LLM providers receive alert context unless configured with local Ollama; enable `--hitl` before attaching live containment or SOAR credentials.",
+          "metrics": {
+            "stars": 3,
+            "updated": "2026-12-24",
+            "snapshot": "2026-12-24"
+          }
         }
       ]
     },
