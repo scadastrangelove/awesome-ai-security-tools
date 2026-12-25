@@ -1132,6 +1132,23 @@
                 "updated": "2026-11-14",
                 "snapshot": "2026-11-14"
               }
+            },
+            {
+              "name": "Litmiq Agent & MCP Security Scan",
+              "repo": "litmiq/mcp-security-scanner",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "flags": [
+                "early_stage"
+              ],
+              "desc": "MIT-licensed CLI and GitHub Action that runs static security analysis on MCP server and AI agent repositories, outputting SARIF findings and an A+ to F scorecard.",
+              "metrics": {
+                "stars": 0,
+                "updated": "2026-12-24",
+                "snapshot": "2026-12-25"
+              }
             }
           ]
         },
