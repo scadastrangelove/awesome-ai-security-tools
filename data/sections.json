@@ -9962,6 +9962,19 @@
                 "updated": "2026-11-07",
                 "snapshot": "2026-11-14"
               }
+            },
+            {
+              "name": "ai-red-team-roe",
+              "repo": "BlackCat-cyber-creator/ai-red-team-roe",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "flags": [
+                "early_stage"
+              ],
+              "desc": "Standard-library Python CLI and templates for writing, validating and rendering rules of engagement and scope files for authorized LLM, agent and MCP red-team engagements.",
+              "note": "**Caveat:** validates and renders scope documents only - it does not run tests against any target, grant authorization or provide legal advice."
             }
           ]
         },
