@@ -3544,6 +3544,45 @@
                 "updated": "2026-12-22",
                 "snapshot": "2026-12-22"
               }
+            },
+            {
+              "name": "Wireseal",
+              "repo": "arshiaxbt/wireseal",
+              "desc": "Self-hostable OpenAI, Anthropic, and Streamable HTTP MCP gateway with in-RAM secret redaction (`:redact`), fail-closed zero-data-retention routing (`:zdr`), declared-schema streaming tool-call filtering, and offline-verifiable Ed25519 receipts backed by an RFC 6962 C2SP Merkle transparency log.",
+              "status": [
+                "open_source"
+              ],
+              "license": "AGPL-3.0-only server; Apache-2.0 SDKs and verifier CLI",
+              "flags": [
+                "early_stage",
+                "copyleft",
+                "license_caveat",
+                "requires_api_key"
+              ],
+              "note": "**Caveat:** Server packages (`apps/gateway`, `apps/verifier`, `apps/web`, `packages/db`) are AGPL-3.0-only; client SDKs and `wireseal-verify` are Apache-2.0. Controls apply only to mediated HTTP and MCP requests and do not sandbox local agent processes or shell commands. Pattern-based `:redact` masking is heuristic, `:zdr` enforces declared provider retention policies rather than cryptographic remote attestation, and default Merkle log persistence samples 1% of non-incident receipts unless `X-Wireseal-Persist-Receipt: true` is sent. Cryptographic verifier and conformance tests are first-party with no independent audit.",
+              "sources": [
+                {
+                  "label": "Security boundaries",
+                  "url": "https://github.com/arshiaxbt/wireseal/blob/main/SECURITY.md"
+                },
+                {
+                  "label": "Receipts and Merkle sampling",
+                  "url": "https://github.com/arshiaxbt/wireseal/blob/main/docs/CRYPTOGRAPHY.md"
+                },
+                {
+                  "label": "Streaming tool-call firewall",
+                  "url": "https://github.com/arshiaxbt/wireseal/blob/main/apps/gateway/src/lib/tool-safety.ts"
+                },
+                {
+                  "label": "Dual-license notice",
+                  "url": "https://github.com/arshiaxbt/wireseal/blob/main/NOTICE"
+                }
+              ],
+              "metrics": {
+                "stars": 3,
+                "updated": "2026-12-25",
+                "snapshot": "2026-12-25"
+              }
             }
           ]
         },
