@@ -949,44 +949,6 @@
               }
             },
             {
-              "name": "ZTDS",
-              "repo": "moxno/ztds.ai",
-              "org": "ZTDS AI Consortium",
-              "desc": "Open Zero-Trust Data Sanitization specification (RFC v1.0 / IETF draft-sibiryakov-ztds-protocol-02) with CLI auditor (ztds-audit), reference Python/MCP implementations, and an open 30-scenario benchmark for host-local pre-egress PII and credential tokenization in volatile RAM.",
-              "license": "Apache-2.0",
-              "status": [
-                "open_source"
-              ],
-              "flags": [
-                "early_stage",
-                "research"
-              ],
-              "note": "— **note:** early-stage open standard with limited independent GitHub adoption signal; reference packages (`ztds-mcp`, `ztds-python`) hold OpenSSF Best Practices Passing (100%) badges.",
-              "related": [
-                {
-                  "label": "Specification (ztds.ai)",
-                  "url": "https://ztds.ai/"
-                },
-                {
-                  "label": "IETF draft",
-                  "url": "https://datatracker.ietf.org/doc/draft-sibiryakov-ztds-protocol/"
-                },
-                {
-                  "label": "ztds-mcp",
-                  "url": "https://github.com/moxno/ztds-mcp"
-                },
-                {
-                  "label": "HF benchmark",
-                  "url": "https://huggingface.co/datasets/ztds-ai/ztds-ai-safety-benchmark"
-                }
-              ],
-              "metrics": {
-                "stars": 1,
-                "updated": "2026-12-25",
-                "snapshot": "2026-12-25"
-              }
-            },
-            {
               "name": "A2A Security Scanner",
               "repo": "cisco-ai-defense/a2a-scanner",
               "org": "Cisco AI Defense",
@@ -1760,6 +1722,44 @@
                 "stars": 55,
                 "updated": "2026-07-27",
                 "snapshot": "2026-10-13"
+              }
+            },
+            {
+              "name": "ZTDS",
+              "repo": "moxno/ztds.ai",
+              "org": "ZTDS AI Consortium",
+              "desc": "Open Zero-Trust Data Sanitization specification (RFC v1.0 / IETF draft-sibiryakov-ztds-protocol-02) with CLI auditor (ztds-audit), reference Python/MCP implementations, and an open 30-scenario benchmark for host-local pre-egress PII and credential tokenization in volatile RAM.",
+              "license": "Apache-2.0",
+              "status": [
+                "open_source"
+              ],
+              "flags": [
+                "early_stage",
+                "research"
+              ],
+              "note": "— **note:** early-stage open standard with limited independent GitHub adoption signal; reference packages (`ztds-mcp`, `ztds-python`) hold OpenSSF Best Practices Passing (100%) badges.",
+              "related": [
+                {
+                  "label": "Specification (ztds.ai)",
+                  "url": "https://ztds.ai/"
+                },
+                {
+                  "label": "IETF draft",
+                  "url": "https://datatracker.ietf.org/doc/draft-sibiryakov-ztds-protocol/"
+                },
+                {
+                  "label": "ztds-mcp",
+                  "url": "https://github.com/moxno/ztds-mcp"
+                },
+                {
+                  "label": "HF benchmark",
+                  "url": "https://huggingface.co/datasets/ztds-ai/ztds-ai-safety-benchmark"
+                }
+              ],
+              "metrics": {
+                "stars": 1,
+                "updated": "2026-12-25",
+                "snapshot": "2026-12-25"
               }
             }
           ]
