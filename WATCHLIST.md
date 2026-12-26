@@ -38,6 +38,8 @@ Runtime security review: 2026-12-20, eighteen candidates from [Awesome Agent Run
 
 ## Candidates
 
+- [a2ui-guard](https://github.com/chaladshop/a2ui-guard) - MIT Python validator for agent-generated A2UI descriptions. Its [rules](https://github.com/chaladshop/a2ui-guard/blob/17eefa20426129d15cbc0126bf4aafb587841cf9/src/a2ui_guard/rules.py) check structured UI data before rendering; they do not isolate the renderer or authorize actions. Revisit after independent use across renderers. [PR #486](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/486). *Metadata 2026-12-26: 0 stars · created 2026-12-24 · last commit 2026-12-24.*
+
 - [agenticSOC](https://github.com/nbajpai-code/agenticSOC) - MIT reference workflow for alert triage, investigation and response. The [response module](https://github.com/nbajpai-code/agenticSOC/blob/09dceef33c696bc29e87ff8cd225a65f8b378d0f/soc/agents/response_agent.py#L36-L48) distinguishes proposals from approvals. Hosted models receive alert context; check human approval settings before connecting live response systems. Limited external validation. [PR #483](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/483). *Metadata 2026-12-26: 4 stars · created 2026-01-28 · last commit 2026-12-25.*
 
 - [GuardVibe](https://github.com/goklab/guardvibe) - Apache-2.0 static checks for AI-written applications, including stack-specific patterns. Local rule evaluation is distinct from upstream advisory updates. Revisit after evidence of use outside the project. [PR #479](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/479). *Metadata 2026-12-26: 7 stars · created 2026-03-30 · last commit 2026-12-26.*
