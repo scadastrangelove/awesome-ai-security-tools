@@ -38,6 +38,8 @@ Runtime security review: 2026-12-20, eighteen candidates from [Awesome Agent Run
 
 ## Candidates
 
+- [GuardVibe](https://github.com/goklab/guardvibe) - Apache-2.0 static checks for AI-written applications, including stack-specific patterns. Local rule evaluation is distinct from upstream advisory updates. Revisit after evidence of use outside the project. [PR #479](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/479). *Metadata 2026-12-26: 7 stars · created 2026-03-30 · last commit 2026-12-26.*
+
 - [RemMap MCP Scan](https://github.com/remmapai/remmap-mcp-scan) - MIT local checks of saved MCP tool inventories, manifests and client configurations with SARIF output. These are static observations, not runtime monitoring. Revisit with comparative coverage data. [PR #477](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/477). *Metadata 2026-12-26: 0 stars · created 2026-12-23 · last commit 2026-12-25.*
 
 - [Sophon MCP](https://github.com/Sophon-LLC/sophon-mcp) - MIT document checks for residual text beneath PDF redactions and metadata before model ingestion. Uninspected streams are not evidence that a document is clean. Early public component alongside commercial applications. [PR #476](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/476). *Metadata 2026-12-26: 0 stars · created 2026-12-23 · last commit 2026-12-26.*
