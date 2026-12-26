@@ -38,6 +38,8 @@ Runtime security review: 2026-12-20, eighteen candidates from [Awesome Agent Run
 
 ## Candidates
 
+- [TxGuard](https://github.com/idioma/txguard) - MIT transaction policy checks and simulation before an agent signs a transaction. Remote RPC or hosted checks can expose transaction details. The signing application must act on the decision. Revisit after independent use. [PR #453](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/453). *Metadata 2026-12-26: 0 stars · created 2026-12-16 · last commit 2026-12-26.*
+
 - [taintwall](https://github.com/avinashgaurav/taintwall) - MIT TypeScript library that marks agent sessions after untrusted input and [requests approval](https://github.com/avinashgaurav/taintwall/blob/e897366c643de3a577596d85c5900cf02351889e/src/guard.ts#L1-L18) for sensitive actions on mediated tool paths. Coverage depends on adapter integration; published results need independent confirmation. [PR #452](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/452). *Metadata 2026-12-26: 0 stars · created 2026-12-22 · last commit 2026-12-23.*
 
 - [patchlabs-cli](https://github.com/manra399/patchlabs-cli) - Apache-2.0 static checks of access policies, exposed configuration and handling of model inputs in AI-built apps. Dependency lookups send package names and versions to OSV unless offline. Answering an optional interactive question sends an anonymous count. Revisit with independent adoption. [PR #449](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/449). *Metadata 2026-12-26: 0 stars · created 2026-11-11 · last commit 2026-12-25.*
