@@ -8946,6 +8946,41 @@
               }
             },
             {
+              "name": "Inspect AI",
+              "repo": "UKGovernmentBEIS/inspect_ai",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "flags": [
+                "model_dependent"
+              ],
+              "desc": "Builds reproducible model and agent evaluations from datasets, tasks, solvers and scorers.",
+              "note": "**Caveat:** Model access depends on the provider. Local adapters are available; hosted inference can send evaluation data to a provider.",
+              "sources": [
+                {
+                  "label": "Local model adapter",
+                  "url": "https://github.com/UKGovernmentBEIS/inspect_ai/blob/f254f070f1ab4ce0e5c7edf873b5706495f3e373/src/inspect_ai/model/_providers/ollama.py"
+                }
+              ],
+              "org": "UK AI Security Institute",
+              "related": [
+                {
+                  "label": "inspect_evals",
+                  "url": "https://github.com/UKGovernmentBEIS/inspect_evals"
+                },
+                {
+                  "label": "Inspect Cyber",
+                  "url": "https://github.com/UKGovernmentBEIS/inspect_cyber"
+                }
+              ],
+              "metrics": {
+                "stars": 3670,
+                "updated": "2026-12-25",
+                "snapshot": "2026-12-26"
+              }
+            },
+            {
               "name": "Moonshot",
               "repo": "aiverify-foundation/moonshot",
               "org": "AI Verify Foundation",
