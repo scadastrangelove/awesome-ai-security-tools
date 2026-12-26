@@ -10584,6 +10584,33 @@
               "access": "open",
               "artifacts": "Safetensors, custom Transformers modeling code",
               "note": "**Caveat:** review and pin the Python code required by `trust_remote_code`. The 2,048-token window can truncate responses. `classify_stream` scores a supplied response before yielding verdicts; applications must handle buffering and stopping generation. Reported recall varies by language. [Model card](https://huggingface.co/astroware/HaloGuard2-MultiStream-0.8B/blob/bdf9862f993230b2b0e16f094bc83a6b7c071f2a/README.md) / [Implementation](https://huggingface.co/astroware/HaloGuard2-MultiStream-0.8B/blob/bdf9862f993230b2b0e16f094bc83a6b7c071f2a/modeling_stream_guard.py#L223-L229) / [Paper](https://arxiv.org/abs/2611.02134)."
+            },
+            {
+              "kind": "hf_model",
+              "name": "ARGUS Guard 4B",
+              "model": "jalendarreddy/argus-guard-4b",
+              "org": "Jalendar Reddy Maligireddy",
+              "desc": "Fine-tuned 4B guard that labels prompts, tool output, MCP tool descriptions and documents safe or unsafe; the accompanying wrapper returns allow, sanitize or block.",
+              "status": [
+                "open_source"
+              ],
+              "flags": [
+                "early_stage"
+              ],
+              "license": "Apache-2.0",
+              "access": "open",
+              "artifacts": "Safetensors, GGUF (Q8_0), LoRA adapter",
+              "note": "**Caveat:** new project with no independent adoption signal yet. It misses some attacks and blocks some safe text, so use it as one layer with permissions and human approval. Tested mostly in English. Results are author-reported.",
+              "related": [
+                {
+                  "label": "GitHub",
+                  "url": "https://github.com/Jalendar10/argus-guard"
+                },
+                {
+                  "label": "Ollama",
+                  "url": "https://ollama.com/jalendarreddy/argus-guard-4b"
+                }
+              ]
             }
           ]
         },
