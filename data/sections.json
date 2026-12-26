@@ -8988,6 +8988,30 @@
               }
             },
             {
+              "name": "prompt-shield",
+              "repo": "mthamil107/prompt-shield",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "flags": [
+                "model_dependent"
+              ],
+              "desc": "Checks prompts and model outputs for injection attempts and sensitive data using rules and a configurable classifier.",
+              "note": "**Caveat:** The default configuration enables a DeBERTa classifier. Some policy checks are opt-in, and a clean result does not establish safety.",
+              "sources": [
+                {
+                  "label": "Classifier settings",
+                  "url": "https://github.com/mthamil107/prompt-shield/blob/dc37f2dbc2bda266ef40dbc0ad43f0863ba95737/src/prompt_shield/config/default.yaml#L158-L163"
+                }
+              ],
+              "metrics": {
+                "stars": 25,
+                "updated": "2026-12-10",
+                "snapshot": "2026-12-26"
+              }
+            },
+            {
               "name": "Giskard",
               "repo": "Giskard-AI/giskard-oss",
               "org": "Giskard AI",

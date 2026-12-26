@@ -9,7 +9,7 @@
 
 **Type legend:** 🟢 public source / open-source · 🔬 research (paper / benchmark / dataset / framework) · 🟠 commercial with open components · ⚠️ restrictive, non-commercial, or unclear/no license — check before use.
 
-GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-22. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
+GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-26. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
 
 ---
 
@@ -820,6 +820,8 @@ Tools for attacking and defending LLM applications themselves.
 - **[Moonshot](https://github.com/aiverify-foundation/moonshot)** 🟢 — Modular tool for benchmarking, red-teaming, and evaluating LLM applications with custom connectors and recipes. *(AI Verify Foundation)* *(★ 356 · updated 2026-02-05)*
 - **[Guardrails AI](https://github.com/guardrails-ai/guardrails)** 🟢 — Python framework for adding input/output guards, validators, structured-output controls, and Guardrails Hub checks to LLM applications. *(Guardrails AI)* *(★ 7,511 · updated 2026-08-26)*
   - **Related:** [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) · [LLM Guard](https://github.com/protectai/llm-guard) · [Pydantic AI Shields integration (README recommends a successor)](https://github.com/vstorm-co/pydantic-ai-shields)
+- **[prompt-shield](https://github.com/mthamil107/prompt-shield)** 🟢 — Checks prompts and model outputs for injection attempts and sensitive data using rules and a configurable classifier. **Caveat:** The default configuration enables a DeBERTa classifier. Some policy checks are opt-in, and a clean result does not establish safety. *(★ 25 · updated 2026-12-10)*
+  - **Sources:** [Classifier settings](https://github.com/mthamil107/prompt-shield/blob/dc37f2dbc2bda266ef40dbc0ad43f0863ba95737/src/prompt_shield/config/default.yaml#L158-L163)
 - **[Giskard](https://github.com/Giskard-AI/giskard-oss)** 🟢 — Open-source evaluation, testing, and red-teaming framework for LLM agents, including agent vulnerability scanning and RAG evaluation workflows. *(Giskard AI)* *(★ 5,892 · updated 2026-10-09)*
   - **Related:** [Moonshot](https://github.com/aiverify-foundation/moonshot) · [promptfoo](https://github.com/promptfoo/promptfoo)
 - **[LangKit](https://github.com/whylabs/langkit)** 🟢 — LLM monitoring toolkit extracting safety/security signals such as jailbreak similarity, prompt-injection similarity, hallucination checks, PII patterns, toxicity, and refusal metrics. *(WhyLabs)* *(★ 999 · updated 2024-11-22)*
