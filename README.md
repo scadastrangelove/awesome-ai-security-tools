@@ -156,6 +156,7 @@ Audit coding agents, skills and MCP servers, or compare standards and benchmarks
   - **Sources:** [Agent-run threat model](https://github.com/cfgaudit/cfgaudit/blob/203205862bfc44f8a5dca23449eb4c1d3ae65fe6/docs/agent-run-threat-model.md)
 - **[Alook Claude Code Guardrails Builder](https://alook.ai/tools/claude-code-guardrails-builder)** 🟢 — Builds Claude Code permission settings and previews how allow, ask and deny rules would apply to sample commands. **Caveat:** A simulator, not an enforcement mechanism. Metrics refer to the full Alook repository. *(★ 1,703 · updated 2026-12-26)*
   - **Sources:** [Rule evaluation](https://github.com/alookai/alook/blob/244824d90e0d1d670c4aa59bba95f3a432f955f4/src/web/src/lib/tools/claude-guardrails-builder.ts#L60-L99) · [Simulator tests](https://github.com/alookai/alook/blob/244824d90e0d1d670c4aa59bba95f3a432f955f4/src/web/src/lib/tools/claude-guardrails-builder.test.ts)
+- **[zero-egress-compliance-gate](https://github.com/Liebreich-Software/zero-egress-compliance-gate)** 🟢 — Offline CI/CD compliance and secret/PII scanner enforcing EU DORA, NIS2, and ISO 27001 checks locally with zero external egress. **Caveat:** Early-stage static rule-based scanner with limited independent adoption signal; automated checks do not constitute legal certification. *(★ 0 · updated 2026-12-26)*
 
 ### Frameworks, Rule Standards & Benchmarks
 
