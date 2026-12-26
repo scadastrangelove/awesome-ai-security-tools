@@ -5514,6 +5514,19 @@
             "updated": "2026-11-13",
             "snapshot": "2026-11-14"
           }
+        },
+        {
+          "name": "Decepticon",
+          "repo": "BitterSecurity/Decepticon",
+          "desc": "Open-source autonomous red-team agent harness for authorized security testing.",
+          "status": [
+            "open_source"
+          ],
+          "flags": [
+            "telemetry",
+            "authorized_testing_only"
+          ],
+          "note": "**Caveat:** Telemetry is enabled by default. Use only for authorized security testing."
         }
       ]
     },
