@@ -38,6 +38,8 @@ Runtime security review: 2026-12-20, eighteen candidates from [Awesome Agent Run
 
 ## Candidates
 
+- [agenticSOC](https://github.com/nbajpai-code/agenticSOC) - MIT reference workflow for alert triage, investigation and response. The [response module](https://github.com/nbajpai-code/agenticSOC/blob/09dceef33c696bc29e87ff8cd225a65f8b378d0f/soc/agents/response_agent.py#L36-L48) distinguishes proposals from approvals. Hosted models receive alert context; check human approval settings before connecting live response systems. Limited external validation. [PR #483](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/483). *Metadata 2026-12-26: 4 stars · created 2026-01-28 · last commit 2026-12-25.*
+
 - [GuardVibe](https://github.com/goklab/guardvibe) - Apache-2.0 static checks for AI-written applications, including stack-specific patterns. Local rule evaluation is distinct from upstream advisory updates. Revisit after evidence of use outside the project. [PR #479](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/479). *Metadata 2026-12-26: 7 stars · created 2026-03-30 · last commit 2026-12-26.*
 
 - [RemMap MCP Scan](https://github.com/remmapai/remmap-mcp-scan) - MIT local checks of saved MCP tool inventories, manifests and client configurations with SARIF output. These are static observations, not runtime monitoring. Revisit with comparative coverage data. [PR #477](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/477). *Metadata 2026-12-26: 0 stars · created 2026-12-23 · last commit 2026-12-25.*
