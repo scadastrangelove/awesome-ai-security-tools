@@ -38,6 +38,8 @@ Runtime security review: 2026-12-20, eighteen candidates from [Awesome Agent Run
 
 ## Candidates
 
+- [preopen](https://github.com/lxap-dev/preopen) - MIT Node.js CLI, GitHub Action and browser page that lists what a repository would run by itself before it is opened: coding-agent hooks and MCP servers, VS Code tasks, dev containers, install scripts and git hooks. Static file checks only; it does not detect prompt injection or malicious dependencies. Very new, with project-reported results on [997 of the 1,000 most starred repositories](https://lxap-dev.github.io/preopen/top1000.html). *Metadata 2026-12-26: 1 star · created 2026-12-25 · last commit 2026-12-26.*
+
 - [Security Detections MCP](https://github.com/MHaggis/Security-Detections-MCP) - MCP integration for detection engineering and looking up detection rules. No clear root license at review time. Revisit after publication of explicit reuse terms. *Metadata 2026-12-26: 535 stars · created 2026-01-13 · last commit 2026-11-04.*
 
 - [OpenCTI MCP (zxzinn)](https://github.com/zxzinn/opencti-mcp) - MIT connector for querying intelligence from OpenCTI. [Access requires an instance and API token](https://github.com/zxzinn/opencti-mcp/blob/7cd0c1e568dc712570970e91d76dfd36366433b9/README.md#L27-L40). Revisit after confirming supported OpenCTI versions and minimum permissions. *Metadata 2026-12-26: 44 stars · created 2024-12-29 · last commit 2026-08-03.*
