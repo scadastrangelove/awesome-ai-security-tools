@@ -1132,6 +1132,32 @@
                 "updated": "2026-11-14",
                 "snapshot": "2026-11-14"
               }
+            },
+            {
+              "name": "Alook Claude Code Guardrails Builder",
+              "repo": "alookai/alook",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "desc": "Builds Claude Code permission settings and previews how allow, ask and deny rules would apply to sample commands.",
+              "note": "**Caveat:** A simulator, not an enforcement mechanism. Metrics refer to the full Alook repository.",
+              "sources": [
+                {
+                  "label": "Rule evaluation",
+                  "url": "https://github.com/alookai/alook/blob/244824d90e0d1d670c4aa59bba95f3a432f955f4/src/web/src/lib/tools/claude-guardrails-builder.ts#L60-L99"
+                },
+                {
+                  "label": "Simulator tests",
+                  "url": "https://github.com/alookai/alook/blob/244824d90e0d1d670c4aa59bba95f3a432f955f4/src/web/src/lib/tools/claude-guardrails-builder.test.ts"
+                }
+              ],
+              "url": "https://alook.ai/tools/claude-code-guardrails-builder",
+              "metrics": {
+                "stars": 1703,
+                "updated": "2026-12-26",
+                "snapshot": "2026-12-26"
+              }
             }
           ]
         },
