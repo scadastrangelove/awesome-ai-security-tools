@@ -38,6 +38,8 @@ Runtime security review: 2026-12-20, eighteen candidates from [Awesome Agent Run
 
 ## Candidates
 
+- [RevertX](https://github.com/NANDA072007/revertX) - MIT Python middleware that records database state for rollback of mediated PostgreSQL writes. The [ledger defaults to local SQLite](https://github.com/NANDA072007/revertX/blob/fc96d099f86760081872a412774894b42f9b26d3/src/revertx/core/config.py#L21-L23); recovery depends on the state captured and does not reverse external effects or replace backups. Revisit after independent recovery tests. [PR #463](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/463). *Metadata 2026-12-26: 1 star · created 2026-11-29 · last commit 2026-12-18.*
+
 - [Sovereign MCP Auditor](https://github.com/ShatteredSovereign/sovereign-mcp-auditor) - MIT editor extension that monitors proxied stdio MCP calls and flags changes to tool definitions. HTTP and SSE are outside that proxy. Treat logs as sensitive; warnings do not imply blocking. Limited adoption. [PR #457](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/457). *Metadata 2026-12-26: 0 stars · created 2026-12-06 · last commit 2026-12-26.*
 
 - [agentleak (Mayanknishad9)](https://github.com/Mayanknishad9/agentleak) - Apache-2.0 Go CLI for finding and masking potential secrets in local coding-agent session logs. Pattern matches can miss secrets. In-place redaction modifies the original evidence and does not revoke credentials. Young project, distinct from the AgentLeak benchmark. [PR #456](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/456). *Metadata 2026-12-26: 2 stars · created 2026-12-22 · last commit 2026-12-24.*
