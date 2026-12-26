@@ -2441,6 +2441,30 @@
               }
             },
             {
+              "name": "RigLock",
+              "repo": "Wilson1030/riglock",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "flags": [
+                "early_stage"
+              ],
+              "desc": "Coordinates coding-agent assignments and separates task approval from verification at dispatch and merge time.",
+              "note": "**Caveat:** Early-stage workflow control. Hooks are optional, local actors may share a trust boundary, and remote enforcement needs a required check on the protected branch.",
+              "sources": [
+                {
+                  "label": "Trust boundaries",
+                  "url": "https://github.com/Wilson1030/riglock/blob/21add3a7489667e5aae1f5ace7b799377590e339/SECURITY.md#L19-L26"
+                }
+              ],
+              "metrics": {
+                "stars": 105,
+                "updated": "2026-12-26",
+                "snapshot": "2026-12-26"
+              }
+            },
+            {
               "name": "Gryph",
               "repo": "safedep/gryph",
               "org": "SafeDep",
