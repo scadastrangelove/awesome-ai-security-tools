@@ -2309,6 +2309,37 @@
               }
             },
             {
+              "name": "E2B Runtime",
+              "repo": "e2b-dev/runtime",
+              "status": [
+                "open_source",
+                "commercial_open"
+              ],
+              "license": "Apache-2.0",
+              "flags": [
+                "heavy_runtime"
+              ],
+              "desc": "Runs agent workloads in Firecracker microVMs with per-sandbox networking and resource controls.",
+              "note": "**Caveat:** Self-hosting requires Linux with KVM. The managed E2B service is separate and requires an API key.",
+              "sources": [
+                {
+                  "label": "Runtime and deployment options",
+                  "url": "https://github.com/e2b-dev/runtime/blob/38f3b62a30492038d15d317651ad1ff0dbc8751d/README.md#L31-L64"
+                }
+              ],
+              "related": [
+                {
+                  "label": "E2B SDKs",
+                  "url": "https://github.com/e2b-dev/E2B"
+                }
+              ],
+              "metrics": {
+                "stars": 1990,
+                "updated": "2026-12-26",
+                "snapshot": "2026-12-26"
+              }
+            },
+            {
               "name": "Brig",
               "repo": "brig-sh/brig",
               "desc": "Runs coding-agent sessions in microVMs on supported macOS and Linux hosts with configurable network policies.",
@@ -3084,6 +3115,76 @@
                 "stars": 2753,
                 "updated": "2026-10-13",
                 "snapshot": "2026-10-13"
+              }
+            },
+            {
+              "name": "CC Safety Net",
+              "repo": "kenryu42/cc-safety-net",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "desc": "Checks shell commands from coding agents for destructive file or Git operations and sensitive file access before execution.",
+              "note": "**Caveat:** Static checks only cover supported client hooks and recognizable command forms. They do not provide process isolation.",
+              "sources": [
+                {
+                  "label": "Coverage limits",
+                  "url": "https://github.com/kenryu42/cc-safety-net/blob/8faf07666761e44aaa2bad63ed92b26596a6bbb1/docs/secret-protection-known-limitations.md#L1-L15"
+                }
+              ],
+              "metrics": {
+                "stars": 2295,
+                "updated": "2026-12-26",
+                "snapshot": "2026-12-26"
+              }
+            },
+            {
+              "name": "OpenGuardrail (Alibaba)",
+              "repo": "alibaba/open-guardrail",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "flags": [
+                "early_stage"
+              ],
+              "desc": "Checks evidence and approvals against policy before an agent action proceeds through a hook or MCP proxy.",
+              "note": "**Caveat:** Preview. Only configured channels are mediated. The local management interface needs separate access controls if shared.",
+              "sources": [
+                {
+                  "label": "Coverage",
+                  "url": "https://github.com/alibaba/open-guardrail/blob/59de15137d4b9218858c857388b562c901731400/README.md#L152-L154"
+                },
+                {
+                  "label": "Management access",
+                  "url": "https://github.com/alibaba/open-guardrail/blob/59de15137d4b9218858c857388b562c901731400/docs/access.md#L1-L12"
+                }
+              ],
+              "metrics": {
+                "stars": 292,
+                "updated": "2026-12-26",
+                "snapshot": "2026-12-26"
+              }
+            },
+            {
+              "name": "SolonGate",
+              "repo": "solongate/agent-security",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "desc": "Applies local file, command and network policies to coding-agent actions and checks outbound data for secrets.",
+              "note": "**Caveat:** Controls depend on the client and integration. Detection and redaction are distinct from blocking, and hooks alone do not isolate processes.",
+              "sources": [
+                {
+                  "label": "Policy modes",
+                  "url": "https://github.com/solongate/agent-security/blob/dccceb88de0d0c19e2fdbebde3a277c769fe7776/README.md#L96-L115"
+                }
+              ],
+              "metrics": {
+                "stars": 692,
+                "updated": "2026-12-19",
+                "snapshot": "2026-12-26"
               }
             },
             {
@@ -7526,6 +7627,62 @@
           }
         },
         {
+          "name": "Watcher",
+          "repo": "thalesgroup-cert/Watcher",
+          "status": [
+            "open_source"
+          ],
+          "license": "AGPL-3.0",
+          "flags": [
+            "copyleft",
+            "model_dependent"
+          ],
+          "desc": "Monitors security feeds and domains, highlights emerging topics and drafts intelligence summaries.",
+          "note": "**Caveat:** AGPL-3.0. Review the configured primary and fallback providers before sending sensitive context for summarization.",
+          "sources": [
+            {
+              "label": "Model providers",
+              "url": "https://github.com/thalesgroup-cert/Watcher/blob/2e4b24e5167ed89918cc3ba35e1a9677d048950a/README.md#L146-L154"
+            }
+          ],
+          "org": "Thales CERT",
+          "metrics": {
+            "stars": 1548,
+            "updated": "2026-12-18",
+            "snapshot": "2026-12-26"
+          }
+        },
+        {
+          "name": "Taranis AI",
+          "repo": "taranis-ai/taranis-ai",
+          "status": [
+            "open_source"
+          ],
+          "license": "EUPL-1.2",
+          "flags": [
+            "copyleft",
+            "heavy_runtime",
+            "model_dependent"
+          ],
+          "desc": "Groups incoming threat intelligence reports into stories for collaborative analysis and generates summaries.",
+          "note": "**Caveat:** EUPL-1.2. The full NLP stack has substantial resource requirements, and processing depends on the configured model backend.",
+          "sources": [
+            {
+              "label": "Summary worker",
+              "url": "https://github.com/taranis-ai/taranis-ai/blob/ee258fd2c1170b84d8e40b5dc9cbba395e5649c4/src/worker/worker/bots/summary_bot.py#L1-L18"
+            },
+            {
+              "label": "Resource requirements",
+              "url": "https://github.com/taranis-ai/taranis-ai/blob/ee258fd2c1170b84d8e40b5dc9cbba395e5649c4/README.md#L55-L78"
+            }
+          ],
+          "metrics": {
+            "stars": 1259,
+            "updated": "2026-12-22",
+            "snapshot": "2026-12-26"
+          }
+        },
+        {
           "name": "trs",
           "repo": "deadbits/trs",
           "desc": "LLM + ChromaDB tool to summarize threat reports and extract MITRE TTPs and IOCs.",
@@ -7874,6 +8031,57 @@
           }
         },
         {
+          "name": "Falcon MCP",
+          "repo": "CrowdStrike/falcon-mcp",
+          "status": [
+            "open_source",
+            "commercial_open"
+          ],
+          "license": "MIT",
+          "flags": [
+            "requires_api_key"
+          ],
+          "desc": "Connects assistants to CrowdStrike Falcon for alert triage and incident investigation.",
+          "note": "**Caveat:** Requires Falcon access and API credentials. Read-only mode is off by default; available actions depend on tool selection and API permissions.",
+          "sources": [
+            {
+              "label": "Access defaults",
+              "url": "https://github.com/CrowdStrike/falcon-mcp/blob/fe115726933d90db10f3fd94823bdfc5afabf872/docs/getting-started/configuration.md#L14-L32"
+            }
+          ],
+          "org": "CrowdStrike",
+          "metrics": {
+            "stars": 296,
+            "updated": "2026-12-22",
+            "snapshot": "2026-12-26"
+          }
+        },
+        {
+          "name": "GitGuardian MCP",
+          "repo": "GitGuardian/ggmcp",
+          "status": [
+            "open_source",
+            "commercial_open"
+          ],
+          "license": "MIT",
+          "flags": [
+            "requires_api_key"
+          ],
+          "desc": "Lets analysts triage secret exposure incidents and coordinate remediation through GitGuardian.",
+          "note": "**Caveat:** Requires GitGuardian access. Both hosted and local clients rely on service permissions; enabled tools can modify incidents and revoke credentials.",
+          "sources": [
+            {
+              "label": "Permissions and actions",
+              "url": "https://github.com/GitGuardian/ggmcp/blob/d9e35a5fc436fd8685975f393995ee0258e15bac/README.md#L11-L31"
+            }
+          ],
+          "metrics": {
+            "stars": 44,
+            "updated": "2026-12-09",
+            "snapshot": "2026-12-26"
+          }
+        },
+        {
           "name": "pfSense MCP Server",
           "desc": "Connects MCP clients to pfSense for firewall rule inspection, configuration changes and incident containment, including IP blocking.",
           "status": [
@@ -7932,6 +8140,56 @@
               "url": "https://github.com/Vigil-SOC/vigil/blob/c1866f684db53fa1ef828d1e1d8e9e8aee30cf02/core/integrations/agentgateway/tool.py"
             }
           ]
+        },
+        {
+          "name": "Argus (Sec-Link)",
+          "repo": "Sec-Link/Argus-Agentic-SOC-Platform",
+          "status": [
+            "open_source"
+          ],
+          "license": "Apache-2.0",
+          "flags": [
+            "heavy_runtime",
+            "model_dependent"
+          ],
+          "desc": "Combines event analysis, alert workflows and a security assistant that can call MCP tools.",
+          "note": "**Caveat:** Review model access to event data and permissions on connected systems. Tool approvals depend on the policy and interface.",
+          "sources": [
+            {
+              "label": "External tool policy",
+              "url": "https://github.com/Sec-Link/Argus-Agentic-SOC-Platform/blob/8bad3fe2dcc2fe7f4ee1344728b3f55da2a5956d/backend/ai_assistant/external_tool_policy.py#L9-L35"
+            }
+          ],
+          "metrics": {
+            "stars": 1659,
+            "updated": "2026-12-15",
+            "snapshot": "2026-12-26"
+          }
+        },
+        {
+          "name": "Agentic Threat Hunting Framework (ATHF)",
+          "repo": "Nebulock-Inc/agentic-threat-hunting-framework",
+          "status": [
+            "open_source"
+          ],
+          "license": "MIT",
+          "flags": [
+            "model_dependent"
+          ],
+          "desc": "Organizes investigation notes and previous findings into a searchable knowledge base for analysts and AI assistants.",
+          "note": "**Caveat:** A workflow and knowledge store, not a SIEM. Review which case notes and environment details are shared with a model.",
+          "sources": [
+            {
+              "label": "Investigation workflow",
+              "url": "https://github.com/Nebulock-Inc/agentic-threat-hunting-framework/blob/8f9eb711be4491997801cfa6170b0fd0cdbc36d1/README.md#L13-L29"
+            }
+          ],
+          "org": "Nebulock",
+          "metrics": {
+            "stars": 442,
+            "updated": "2026-12-18",
+            "snapshot": "2026-12-26"
+          }
         },
         {
           "name": "AiSOC",
@@ -9286,6 +9544,30 @@
               ]
             },
             {
+              "name": "OpenGuardrails",
+              "repo": "openguardrails/openguardrails",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "flags": [
+                "model_dependent"
+              ],
+              "desc": "Applies policies to prompts, responses and tool calls, with redaction, blocking and human approval options.",
+              "note": "**Caveat:** Detection-only mode does not block. By default a model judge can receive flagged content; review the configured endpoint and its data policy.",
+              "sources": [
+                {
+                  "label": "Model judge",
+                  "url": "https://github.com/openguardrails/openguardrails/blob/5310724ecd76ecc2df28c5271ba19ab9b21e64ab/README.md#L86-L92"
+                }
+              ],
+              "metrics": {
+                "stars": 400,
+                "updated": "2026-12-24",
+                "snapshot": "2026-12-26"
+              }
+            },
+            {
               "name": "PurpleLlama",
               "repo": "meta-llama/PurpleLlama",
               "org": "Meta",
@@ -9772,6 +10054,27 @@
                 "stars": 437,
                 "updated": "2026-09-14",
                 "snapshot": "2026-10-13"
+              }
+            },
+            {
+              "name": "Presidio",
+              "repo": "data-privacy-stack/presidio",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "desc": "Detects and de-identifies sensitive data in text, images and structured records before model ingestion.",
+              "note": "**Caveat:** Automated recognizers can miss personal data. Coverage depends on language, recognizers and model configuration.",
+              "sources": [
+                {
+                  "label": "Detection limits",
+                  "url": "https://github.com/data-privacy-stack/presidio/blob/3efad1328ddd9f94ffe20dccf4e181d1719ddcb3/README.MD#L44-L55"
+                }
+              ],
+              "metrics": {
+                "stars": 12772,
+                "updated": "2026-12-23",
+                "snapshot": "2026-12-26"
               }
             },
             {
@@ -11830,6 +12133,18 @@
             "stars": 139,
             "updated": "2026-11-09",
             "snapshot": "2026-12-19"
+          }
+        },
+        {
+          "kind": "awesome_list",
+          "name": "Awesome AI Security (brinhosa)",
+          "repo": "brinhosa/awesome-ai-security",
+          "desc": "Reference collection covering AI security standards, defensive guardrails, training and research.",
+          "license": "CC0-1.0",
+          "metrics": {
+            "stars": 52,
+            "updated": "2026-01-08",
+            "snapshot": "2026-12-26"
           }
         },
         {
