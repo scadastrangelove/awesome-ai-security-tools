@@ -38,6 +38,8 @@ Runtime security review: 2026-12-20, eighteen candidates from [Awesome Agent Run
 
 ## Candidates
 
+- [toolshield-audit](https://github.com/lazarus426666/toolshield-audit) - [Standard MIT](https://github.com/lazarus426666/toolshield-audit/blob/main/LICENSE) CLI for static configuration checks. **Local:** `npx toolshield-audit` checks MCP tool manifests on the user’s machine. **Hosted:** The [scanner](https://app.toolshield-audit.workers.dev/) receives pasted MCP config or agent rules and an optional work email; for public repo scans it receives `owner/repo` and fetches selected public files. **Paid:** [Pro Deep Audit](https://app.toolshield-audit.workers.dev/pricing) uses one-time credits (from $2 for one audit) for reports with prioritized fixes and remediation downloads. [PR #472](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/472). *Metadata 2026-12-26: 0 stars · created 2026-12-15 · last commit 2026-12-26.*
+
 - [Security Detections MCP](https://github.com/MHaggis/Security-Detections-MCP) - MCP integration for detection engineering and looking up detection rules. No clear root license at review time. Revisit after publication of explicit reuse terms. *Metadata 2026-12-26: 535 stars · created 2026-01-13 · last commit 2026-11-04.*
 
 - [OpenCTI MCP (zxzinn)](https://github.com/zxzinn/opencti-mcp) - MIT connector for querying intelligence from OpenCTI. [Access requires an instance and API token](https://github.com/zxzinn/opencti-mcp/blob/7cd0c1e568dc712570970e91d76dfd36366433b9/README.md#L27-L40). Revisit after confirming supported OpenCTI versions and minimum permissions. *Metadata 2026-12-26: 44 stars · created 2024-12-29 · last commit 2026-08-03.*
