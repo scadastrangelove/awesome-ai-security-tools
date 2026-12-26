@@ -38,6 +38,8 @@ Runtime security review: 2026-12-20, eighteen candidates from [Awesome Agent Run
 
 ## Candidates
 
+- [Sovereign MCP Auditor](https://github.com/ShatteredSovereign/sovereign-mcp-auditor) - MIT editor extension that monitors proxied stdio MCP calls and flags changes to tool definitions. HTTP and SSE are outside that proxy. Treat logs as sensitive; warnings do not imply blocking. Limited adoption. [PR #457](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/457). *Metadata 2026-12-26: 0 stars · created 2026-12-06 · last commit 2026-12-26.*
+
 - [agentleak (Mayanknishad9)](https://github.com/Mayanknishad9/agentleak) - Apache-2.0 Go CLI for finding and masking potential secrets in local coding-agent session logs. Pattern matches can miss secrets. In-place redaction modifies the original evidence and does not revoke credentials. Young project, distinct from the AgentLeak benchmark. [PR #456](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/456). *Metadata 2026-12-26: 2 stars · created 2026-12-22 · last commit 2026-12-24.*
 
 - [TxGuard](https://github.com/idioma/txguard) - MIT transaction policy checks and simulation before an agent signs a transaction. Remote RPC or hosted checks can expose transaction details. The signing application must act on the decision. Revisit after independent use. [PR #453](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/453). *Metadata 2026-12-26: 0 stars · created 2026-12-16 · last commit 2026-12-26.*
