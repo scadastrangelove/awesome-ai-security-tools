@@ -2762,6 +2762,31 @@
               }
             },
             {
+              "name": "QWED",
+              "repo": "QWED-AI/qwed-verification",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "flags": [
+                "telemetry",
+                "model_dependent"
+              ],
+              "desc": "Checks model-generated SQL, Python, tool definitions and proposed agent actions with parsers, solvers and policy rules.",
+              "note": "**Caveat:** The caller enforces decisions. Natural-language translation can send prompts to the configured model. Server tracing defaults to local OTLP; `OTEL_ENABLED=false` disables it.",
+              "sources": [
+                {
+                  "label": "Tracing defaults",
+                  "url": "https://github.com/QWED-AI/qwed-verification/blob/aeac8c9ad12b32443f6e96a184299057f89ba5ce/src/qwed_new/core/telemetry.py#L28-L42"
+                }
+              ],
+              "metrics": {
+                "stars": 83,
+                "updated": "2026-12-26",
+                "snapshot": "2026-12-26"
+              }
+            },
+            {
               "name": "mcp-context-protector",
               "repo": "trailofbits/mcp-context-protector",
               "org": "Trail of Bits",
