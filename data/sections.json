@@ -1527,6 +1527,32 @@
               }
             },
             {
+              "name": "RedCode",
+              "repo": "AI-secure/RedCode",
+              "status": [
+                "open_source",
+                "research"
+              ],
+              "license": "MIT (code); CC BY 4.0 (dataset)",
+              "desc": "Research dataset for evaluating whether coding agents recognize unsafe requests and decline risky code execution.",
+              "note": "**Caveat:** Use as an evaluation reference, not a runtime safeguard. Dataset terms (CC BY 4.0) differ from the code license (MIT).",
+              "sources": [
+                {
+                  "label": "Licensing",
+                  "url": "https://github.com/AI-secure/RedCode/blob/664e4793dc7309f98b8271baed5bbc04d6ef4c39/README.md#L103-L107"
+                },
+                {
+                  "label": "Dataset terms",
+                  "url": "https://github.com/AI-secure/RedCode/blob/664e4793dc7309f98b8271baed5bbc04d6ef4c39/dataset/LICENSE#L1-L12"
+                }
+              ],
+              "metrics": {
+                "stars": 97,
+                "updated": "2026-10-20",
+                "snapshot": "2026-12-26"
+              }
+            },
+            {
               "name": "Agent3Sigma-Canary",
               "repo": "inclusionAI/Agent3Sigma-Canary",
               "org": "inclusionAI",
