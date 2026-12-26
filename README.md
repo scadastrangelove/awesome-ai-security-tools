@@ -202,6 +202,8 @@ Audit coding agents, skills and MCP servers, or compare standards and benchmarks
   - **Sources:** [Project page](https://owasp.org/projects/autonomous-penetration-testing-standard/) · [License](https://github.com/OWASP/APTS/blob/a9c95a20eddf7cbad350cd23c6f3446d845fe314/LICENSE.md)
 - **[OWASP Agent Security Regression Harness](https://github.com/OWASP/Agent-Security-Regression-Harness)** 🟢 — Vendor-neutral harness for running repeatable agent and MCP abuse scenarios, evaluating policy assertions over execution traces, and emitting machine-readable regression results for local development and CI. *(OWASP)* — **note:** early OWASP Incubator project; it is a regression harness for known abuse cases, not a scanner, leaderboard, general benchmark, or guarantee of agent security. *(★ 62 · updated 2026-12-13)*
   - **Related:** [Agent Security Bench (ASB)](https://github.com/agiresearch/ASB) · [AgentDojo](https://github.com/ethz-spylab/agentdojo)
+- **[What 33,724 public MCP servers let an agent do](https://breakpass.dev/reports/mcp-tool-definitions-2026-12/)** 🔬 — Static reading of 468,356 tool definitions from 22,509 publishers in the official MCP Registry, measuring how many expose delete, send, publish, run-code or payment tools with no confirmation or dry-run input. *(Breakpass)* — **note:** report, not a scanner; it reads definitions without calling any tool, so a match is not a confirmed vulnerability. Hand-read precision samples are published per pattern.
+  - **Related:** [2027 MCP and AI agent attack checklist](https://github.com/breakpass/mcp-security-checklist-2027)
 
 ### Sandboxing & Execution Isolation
 
