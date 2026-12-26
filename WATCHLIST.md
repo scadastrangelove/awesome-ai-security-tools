@@ -38,6 +38,8 @@ Runtime security review: 2026-12-20, eighteen candidates from [Awesome Agent Run
 
 ## Candidates
 
+- [Tricut](https://github.com/S3096/tricut) - Apache-2.0 static checks for coding-agent configurations with an optional runtime proxy. Remote checks, model review and rule updates can use the network; only mediated traffic is subject to proxy policy. Very new, with project-reported benchmarks. [PR #491](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/491). *Metadata 2026-12-26: 4 stars · created 2026-12-25 · last commit 2026-12-26.*
+
 - [Wireseal](https://github.com/arshiaxbt/wireseal) - Self-hosted gateway with redaction, routing policies and receipts. [Licenses vary by component](https://github.com/arshiaxbt/wireseal/blob/2a486c16df7177d512773241b6d3b89f3f642fc2/NOTICE#L1-L23): AGPL-3.0 for the server and Apache-2.0 for client SDKs and the verifier CLI. A receipt does not prove upstream data deletion. Revisit after independent evaluation. [PR #490](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/490). *Metadata 2026-12-26: 4 stars · created 2026-12-21 · last commit 2026-12-26.*
 
 - [MCP-Guard (saintose1)](https://github.com/saintose1/mcp-guard) - MIT Go proxy for mediated MCP traffic. The [example policy](https://github.com/saintose1/mcp-guard/blob/a3c4d52d8718ea2c2391e17b4ba5f9c6359ca0e6/mcp-guard.example.yaml#L1-L24) uses a default allow action and trust on first use; review modes separately before assuming approval is required. Very new, with limited adoption. [PR #487](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/487). *Metadata 2026-12-26: 1 star · created 2026-12-24 · last commit 2026-12-24.*
