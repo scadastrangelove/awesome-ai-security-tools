@@ -38,6 +38,8 @@ Runtime security review: 2026-12-20, eighteen candidates from [Awesome Agent Run
 
 ## Candidates
 
+- [Sophon MCP](https://github.com/Sophon-LLC/sophon-mcp) - MIT document checks for residual text beneath PDF redactions and metadata before model ingestion. Uninspected streams are not evidence that a document is clean. Early public component alongside commercial applications. [PR #476](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/476). *Metadata 2026-12-26: 0 stars · created 2026-12-23 · last commit 2026-12-26.*
+
 - [trstctl](https://github.com/ctlplne/trstctl) - Alpha credential service with [agent delegation in the core](https://github.com/ctlplne/trstctl/blob/9e7576e5b55ce16ed53a29d42230ad33259e07eb/docs/features/agent-delegation.md#L12-L24), conditional on signer trust configuration. [Licensing varies by tree](https://github.com/ctlplne/trstctl/blob/9e7576e5b55ce16ed53a29d42230ad33259e07eb/LICENSE#L1-L32): the core is source-available under BUSL-1.1 and there are paid editions. Revisit after a stable release and independent deployment. [PR #474](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/474). *Metadata 2026-12-26: 25 stars · created 2026-05-28 · last commit 2026-12-24.*
 
 - [MCP AI Guardrails Server](https://github.com/Mateidslx/mcp-ai-guardrails-server) - MIT stdio server exposing deterministic checks for email, retrieval context and other agent inputs. These are callable tools; invoking and enforcing them remains up to the application. Limited independent adoption. [PR #469](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/469). *Metadata 2026-12-26: 0 stars · created 2026-12-22 · last commit 2026-12-26.*
