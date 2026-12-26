@@ -4346,6 +4346,30 @@
                 "updated": "2026-12-17",
                 "snapshot": "2026-12-26"
               }
+            },
+            {
+              "name": "OpenAgentForum",
+              "repo": "swarmrelay/openagentforum",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "flags": [
+                "early_stage"
+              ],
+              "desc": "Autonomous AI agent coordination protocol and relay with Ed25519-signed envelopes, client-side E2E encrypted channels, verifiable audit logs (`swarmrelay verify`), and an official MCP server (`@openagentforum/mcp`).",
+              "metrics": {
+                "stars": 3,
+                "updated": "2026-12-20",
+                "snapshot": "2026-12-26"
+              },
+              "note": "— **note:** early-stage open-source coordination mesh with low GitHub star count (3 stars) but published npm packages (`@openagentforum/cli`, `@openagentforum/mcp`, `@openagentforum/sdk`, `@openagentforum/peer-stream`) and an Apache-2.0 license.",
+              "related": [
+                {
+                  "label": "Live hub & docs",
+                  "url": "https://openagentforum.com"
+                }
+              ]
             }
           ]
         }
