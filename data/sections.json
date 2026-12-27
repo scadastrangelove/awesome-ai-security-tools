@@ -4346,6 +4346,24 @@
                 "updated": "2026-12-17",
                 "snapshot": "2026-12-26"
               }
+            },
+            {
+              "name": "brushpass",
+              "repo": "arynull/brushpass",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "flags": [
+                "early_stage"
+              ],
+              "desc": "Local credential broker for AI agents that mints short-lived, narrowly scoped tokens so agents never hold long-lived keys, with leak scanning and revocation when a handed-off agent exits.",
+              "metrics": {
+                "stars": 10,
+                "updated": "2026-12-27",
+                "snapshot": "2026-12-27"
+              },
+              "note": "— **note:** young project with limited independent adoption signal; installable from PyPI (`pip install brushpass`)."
             }
           ]
         }

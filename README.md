@@ -9,7 +9,7 @@
 
 **Type legend:** 🟢 public source / open-source · 🔬 research (paper / benchmark / dataset / framework) · 🟠 commercial with open components · ⚠️ restrictive, non-commercial, or unclear/no license — check before use.
 
-GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-26. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
+GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-27. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
 
 ---
 
@@ -396,6 +396,7 @@ Audit coding agents, skills and MCP servers, or compare standards and benchmarks
   - **Related:** [agentgateway](https://github.com/agentgateway/agentgateway) · [Bifrost](https://github.com/maximhq/bifrost)
 - **[Tenuo](https://github.com/tenuo-ai/tenuo)** 🟢🟠 — Capability-based authorization for agent tool calls using signed, holder-bound warrants that constrain tools and arguments, verify locally, and narrow authority across delegation. — **note:** the Rust core, SDKs, and authorizer sidecar are Apache-2.0; the managed control plane is commercial. Enforcement requires trusted verification on every effecting tool path, outside agent control when bypass is possible; this is not a sandbox. The stateless core permits identical-call replay within its proof-of-possession window, so state-changing operations need application-level nonce or idempotency controls. *(★ 116 · updated 2026-12-17)*
   - **Related:** [Agentgateway](https://github.com/agentgateway/agentgateway) · [AgentLock](https://github.com/webpro255/agentlock)
+- **[brushpass](https://github.com/arynull/brushpass)** 🟢 — Local credential broker for AI agents that mints short-lived, narrowly scoped tokens so agents never hold long-lived keys, with leak scanning and revocation when a handed-off agent exits. — **note:** young project with limited independent adoption signal; installable from PyPI (`pip install brushpass`). *(★ 10 · updated 2026-12-27)*
 
 > **See also: Policy and delegation.** [Dogwood](https://github.com/dogwood-policy/dogwood) extends Cedar with conditions over past events. Its reference interpreter illustrates the language; the [local engine](https://github.com/dogwood-policy/dogwood-local-engine) relies on the history it receives. The [OpenID AAuth working group](https://github.com/openid/aauth) develops agent authentication specifications. [Verifiable Intent](https://github.com/agent-intent/verifiable-intent) describes delegated purchase authority in commerce.
 
