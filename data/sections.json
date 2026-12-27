@@ -3746,6 +3746,38 @@
                 "updated": "2026-12-26",
                 "snapshot": "2026-12-26"
               }
+            },
+            {
+              "name": "SteerPlane",
+              "repo": "vijaym2k6/SteerPlane",
+              "desc": "Python and TypeScript library that stops an agent run at limits on cost, steps, time or repeated actions, and checks tool calls against allow/deny rules.",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "flags": [
+                "early_stage"
+              ],
+              "note": "**Caveat:** Runs inside the agent's own process, so it is not a sandbox or a boundary against hostile code. Tool rules match action names, not arguments. Cost comes from token usage and a bundled price table, so it is an estimate. Run records go to the configured API (`http://localhost:8000` by default); local limits still apply when it is unreachable.",
+              "sources": [
+                {
+                  "label": "Limits and defaults",
+                  "url": "https://github.com/vijaym2k6/SteerPlane/blob/963176e21c0750f3b12206eb1ffe93b6649e23e6/sdk/steerplane/guard.py"
+                },
+                {
+                  "label": "Behavior without the API",
+                  "url": "https://github.com/vijaym2k6/SteerPlane/blob/963176e21c0750f3b12206eb1ffe93b6649e23e6/docs/sdk-usage.md#graceful-degradation"
+                },
+                {
+                  "label": "Price table",
+                  "url": "https://github.com/vijaym2k6/SteerPlane/blob/963176e21c0750f3b12206eb1ffe93b6649e23e6/sdk/steerplane/pricing.py"
+                }
+              ],
+              "metrics": {
+                "stars": 8,
+                "updated": "2026-12-24",
+                "snapshot": "2026-12-27"
+              }
             }
           ]
         },
