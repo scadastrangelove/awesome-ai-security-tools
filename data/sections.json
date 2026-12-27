@@ -1158,6 +1158,20 @@
                 "updated": "2026-12-26",
                 "snapshot": "2026-12-26"
               }
+            },
+            {
+              "name": "AiEnsured agentest",
+              "repo": "srpadmanabhuni/agentest",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "desc": "Agentic AI Testing platform that runs deterministic offline CI checks on recorded agent traces for prompt injection in tool outputs, PII in tool arguments, tool loops, and unsupported success claims without API keys or an LLM judge.",
+              "metrics": {
+                "stars": 129,
+                "updated": "2026-12-27",
+                "snapshot": "2026-12-27"
+              }
             }
           ]
         },
