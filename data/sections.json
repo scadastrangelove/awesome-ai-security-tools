@@ -2524,6 +2524,30 @@
               }
             },
             {
+              "name": "AIGov Core",
+              "repo": "AIGovDev/aigov-core",
+              "status": [
+                "open_source"
+              ],
+              "license": "AGPL-3.0-only",
+              "flags": [
+                "copyleft",
+                "early_stage"
+              ],
+              "desc": "Rust runtime authorization service for agent tool actions, with deterministic policy decisions, signed execution grants, approval workflows, and ledger-backed evidence verification.",
+              "note": "**Caveat:** Early-stage, AGPL-licensed project; enforcement requires a cooperating trusted executor and a protected action path, so direct or unmediated actions are not covered. Independent reproduction checks synthetic ticket effects, not production deployments.",
+              "sources": [
+                {
+                  "label": "Pinned installable reproduction snapshot",
+                  "url": "https://github.com/AIGovDev/aigov-integrations/releases/tag/core-repro-b5c898ec"
+                },
+                {
+                  "label": "Independent synthetic fixture reproduction",
+                  "url": "https://github.com/huggingface/smolagents/issues/2117#issuecomment-7838179045"
+                }
+              ]
+            },
+            {
               "name": "RigLock",
               "repo": "Wilson1030/riglock",
               "status": [
