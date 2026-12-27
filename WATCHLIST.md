@@ -38,6 +38,8 @@ Runtime security review: 2026-12-20, eighteen candidates from [Awesome Agent Run
 
 ## Candidates
 
+- [GZAL GODLIKE](https://github.com/Yousofalali/gzal-godlike) - TypeScript coding-agent CLI with git-worktree lane dispatch, a typed loop-output contract, and Claude Code [Stop/PreToolUse hook guards](https://github.com/Yousofalali/gzal-godlike/blob/6bd6533c22ab8c166aaa546456b7fb895877d60e/hooks/README.md) (spend budget, per-session tool-call cap, destructive-Bash deny-list, outside-cwd write protection). No root license at the 2026-12-27 snapshot, and the README carries unverified "better than" comparison claims; the [hooks are fail-open](https://github.com/Yousofalali/gzal-godlike/blob/6bd6533c22ab8c166aaa546456b7fb895877d60e/hooks/README.md). P0 public slice, own tests only. Revisit when a root license, independent review and adoption exist. *Metadata 2026-12-27: 0 stars · created 2026-12-27 · last commit 2026-12-27.*
+
 - [Security Detections MCP](https://github.com/MHaggis/Security-Detections-MCP) - MCP integration for detection engineering and looking up detection rules. No clear root license at review time. Revisit after publication of explicit reuse terms. *Metadata 2026-12-26: 535 stars · created 2026-01-13 · last commit 2026-11-04.*
 
 - [OpenCTI MCP (zxzinn)](https://github.com/zxzinn/opencti-mcp) - MIT connector for querying intelligence from OpenCTI. [Access requires an instance and API token](https://github.com/zxzinn/opencti-mcp/blob/7cd0c1e568dc712570970e91d76dfd36366433b9/README.md#L27-L40). Revisit after confirming supported OpenCTI versions and minimum permissions. *Metadata 2026-12-26: 44 stars · created 2024-12-29 · last commit 2026-08-03.*
