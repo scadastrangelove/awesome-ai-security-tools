@@ -9,7 +9,7 @@
 
 **Type legend:** 🟢 public source / open-source · 🔬 research (paper / benchmark / dataset / framework) · 🟠 commercial with open components · ⚠️ restrictive, non-commercial, or unclear/no license — check before use.
 
-GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-26. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
+GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-27. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
 
 ---
 
@@ -202,6 +202,8 @@ Audit coding agents, skills and MCP servers, or compare standards and benchmarks
   - **Sources:** [Project page](https://owasp.org/projects/autonomous-penetration-testing-standard/) · [License](https://github.com/OWASP/APTS/blob/a9c95a20eddf7cbad350cd23c6f3446d845fe314/LICENSE.md)
 - **[OWASP Agent Security Regression Harness](https://github.com/OWASP/Agent-Security-Regression-Harness)** 🟢 — Vendor-neutral harness for running repeatable agent and MCP abuse scenarios, evaluating policy assertions over execution traces, and emitting machine-readable regression results for local development and CI. *(OWASP)* — **note:** early OWASP Incubator project; it is a regression harness for known abuse cases, not a scanner, leaderboard, general benchmark, or guarantee of agent security. *(★ 62 · updated 2026-12-13)*
   - **Related:** [Agent Security Bench (ASB)](https://github.com/agiresearch/ASB) · [AgentDojo](https://github.com/ethz-spylab/agentdojo)
+- **[REVENANT](https://github.com/Insider77Circle/REVENANT)** 🟢🔬⚠️ — Defensive research layer over autonomous red-team frameworks: studies the ARTEX fork ecosystem clean-room and adopts only techniques held-out benchmarks prove, under a mechanical governor, to build detection and countermeasures. — **note:** young project with limited independent adoption signal; AGPL-3.0 copyleft. Nothing executes against targets; the overlay ships disabled. *(★ 17 · updated 2026-12-27)*
+  - **Related:** [DECEPTICON TWIN (mock console, simulation)](https://github.com/Insider77Circle/decepticon-twin) · [WINDTUNNEL (mock console, simulation)](https://github.com/Insider77Circle/windtunnel)
 
 ### Sandboxing & Execution Isolation
 
