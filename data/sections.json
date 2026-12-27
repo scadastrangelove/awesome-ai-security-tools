@@ -11651,6 +11651,37 @@
             "updated": "2026-12-18",
             "snapshot": "2026-12-26"
           }
+        },
+        {
+          "name": "BB-Huge Pro",
+          "repo": "ShulkwiSEC/bb-huge-pro",
+          "org": "ShulkwiSEC",
+          "status": [
+            "open_source"
+          ],
+          "license": "MIT",
+          "flags": [
+            "authorized_testing_only",
+            "model_dependent",
+            "early_stage"
+          ],
+          "desc": "Self-hosted bug bounty workbench for AI agents with a program policy gate, 24-stage resumable deterministic recon, typed Knowledge Graph v9 exploit-chain inference, 3-layer FalkorDB GraphRAG, 121 MCP tools, and a Practice Lab.",
+          "note": "**Caveat:** authorized bug bounty testing only; LLM reasoning quality depends on the connected MCP agent/model (Claude Code, OpenCode, Codex, Gemini CLI) while recon and scope checks run deterministically offline.",
+          "related": [
+            {
+              "label": "BB-Huge (Public starter edition)",
+              "url": "https://github.com/ShulkwiSEC/bb-huge"
+            },
+            {
+              "label": "Docs & case studies",
+              "url": "https://shulkwisec.github.io/bb-huge-pro/"
+            }
+          ],
+          "metrics": {
+            "stars": 1,
+            "updated": "2026-12-27",
+            "snapshot": "2026-12-27"
+          }
         }
       ],
       "footer": "> **See also / Related evaluation resources:** [AssetOpsBench](https://github.com/IBM/AssetOpsBench) (IBM, Apache-2.0) benchmarks tool-using agents in industrial asset operations and maintenance. **Scope:** evaluates task execution and operational reliability, not dedicated adversarial security; benchmark scores alone do not establish safe deployment. [Research paper](https://arxiv.org/abs/2506.03828)."

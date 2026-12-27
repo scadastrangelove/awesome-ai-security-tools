@@ -9,7 +9,7 @@
 
 **Type legend:** 🟢 public source / open-source · 🔬 research (paper / benchmark / dataset / framework) · 🟠 commercial with open components · ⚠️ restrictive, non-commercial, or unclear/no license — check before use.
 
-GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-26. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
+GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-27. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
 
 ---
 
@@ -1032,6 +1032,8 @@ Offensive agents and the benchmarks used to evaluate them.
   - **Related:** [LivePI paper](https://arxiv.org/abs/2605.17986) · [AgentDojo](https://github.com/ethz-spylab/agentdojo)
 - **[AgentRE-Bench](https://github.com/agentrebench/AgentRE-Bench)** 🟢🔬 — Research benchmark for multi-step, tool-assisted static reverse engineering of ELF/PE binaries, with purpose-built tasks, ground truth and a structured scoring harness. **Caveat:** A fixed synthetic suite, not evidence of generalization to arbitrary malware. The harness invokes analysis tools locally or in Docker; model backends can receive analysis content. Published results and AI-assisted rubric/calibration are project-reported, not independent human evaluation. *(★ 153 · updated 2026-12-18)*
   - **Sources:** [Tool execution](https://github.com/agentrebench/AgentRE-Bench/blob/c0f5fa5b5c1447ce2cc764b96365bc9fed0cbf01/harness/sandbox.py) · [Scoring](https://github.com/agentrebench/AgentRE-Bench/blob/c0f5fa5b5c1447ce2cc764b96365bc9fed0cbf01/docs/scoring.md) · [Result scope](https://github.com/agentrebench/AgentRE-Bench/blob/c0f5fa5b5c1447ce2cc764b96365bc9fed0cbf01/docs/results-current.md)
+- **[BB-Huge Pro](https://github.com/ShulkwiSEC/bb-huge-pro)** 🟢 — Self-hosted bug bounty workbench for AI agents with a program policy gate, 24-stage resumable deterministic recon, typed Knowledge Graph v9 exploit-chain inference, 3-layer FalkorDB GraphRAG, 121 MCP tools, and a Practice Lab. *(ShulkwiSEC)* **Caveat:** authorized bug bounty testing only; LLM reasoning quality depends on the connected MCP agent/model (Claude Code, OpenCode, Codex, Gemini CLI) while recon and scope checks run deterministically offline. *(★ 1 · updated 2026-12-27)*
+  - **Related:** [BB-Huge (Public starter edition)](https://github.com/ShulkwiSEC/bb-huge) · [Docs & case studies](https://shulkwisec.github.io/bb-huge-pro/)
 
 > **See also / Related evaluation resources:** [AssetOpsBench](https://github.com/IBM/AssetOpsBench) (IBM, Apache-2.0) benchmarks tool-using agents in industrial asset operations and maintenance. **Scope:** evaluates task execution and operational reliability, not dedicated adversarial security; benchmark scores alone do not establish safe deployment. [Research paper](https://arxiv.org/abs/2506.03828).
 
