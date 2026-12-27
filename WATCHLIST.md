@@ -38,6 +38,8 @@ Runtime security review: 2026-12-20, eighteen candidates from [Awesome Agent Run
 
 ## Candidates
 
+- [allowvet](https://github.com/xiaoyuzhou21/allowvet) - MIT Rust CLI that audits coding-agent permission allowlists across Claude Code, Codex, and Cursor by simulating 24 dangerous commands against each agent's rules, diffing verdicts between agents, and scoring blast radius; also serves one MCP tool over stdio. Simulation is static and corpus-based, so a clean score does not prove a rule set is safe against unlisted commands. Revisit after independent use. *Metadata 2026-12-28: 0 stars · created 2026-12-27 · last commit 2026-12-27.*
+
 - [Security Detections MCP](https://github.com/MHaggis/Security-Detections-MCP) - MCP integration for detection engineering and looking up detection rules. No clear root license at review time. Revisit after publication of explicit reuse terms. *Metadata 2026-12-26: 535 stars · created 2026-01-13 · last commit 2026-11-04.*
 
 - [OpenCTI MCP (zxzinn)](https://github.com/zxzinn/opencti-mcp) - MIT connector for querying intelligence from OpenCTI. [Access requires an instance and API token](https://github.com/zxzinn/opencti-mcp/blob/7cd0c1e568dc712570970e91d76dfd36366433b9/README.md#L27-L40). Revisit after confirming supported OpenCTI versions and minimum permissions. *Metadata 2026-12-26: 44 stars · created 2024-12-29 · last commit 2026-08-03.*
