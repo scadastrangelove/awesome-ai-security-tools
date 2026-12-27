@@ -1775,6 +1775,36 @@
                 "updated": "2026-12-13",
                 "snapshot": "2026-12-26"
               }
+            },
+            {
+              "name": "REVENANT",
+              "repo": "Insider77Circle/REVENANT",
+              "status": [
+                "open_source",
+                "research"
+              ],
+              "license": "AGPL-3.0",
+              "flags": [
+                "copyleft",
+                "early_stage"
+              ],
+              "desc": "Defensive research layer over autonomous red-team frameworks: studies the ARTEX fork ecosystem clean-room and adopts only techniques held-out benchmarks prove, under a mechanical governor, to build detection and countermeasures.",
+              "metrics": {
+                "stars": 17,
+                "updated": "2026-12-27",
+                "snapshot": "2026-12-27"
+              },
+              "note": "— **note:** young project with limited independent adoption signal; AGPL-3.0 copyleft. Nothing executes against targets; the overlay ships disabled.",
+              "related": [
+                {
+                  "label": "DECEPTICON TWIN (mock console, simulation)",
+                  "url": "https://github.com/Insider77Circle/decepticon-twin"
+                },
+                {
+                  "label": "WINDTUNNEL (mock console, simulation)",
+                  "url": "https://github.com/Insider77Circle/windtunnel"
+                }
+              ]
             }
           ]
         },
