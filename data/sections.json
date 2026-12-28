@@ -1158,6 +1158,24 @@
                 "updated": "2026-12-26",
                 "snapshot": "2026-12-26"
               }
+            },
+            {
+              "name": "agent-incidenttest",
+              "repo": "sasiel/agent-incidenttest",
+              "desc": "Local CLI and Claude Code plugin that checks Claude Code and Devin CLI permission settings against ten commands from five public incidents in which a coding agent destroyed data, and reports for each whether the settings deny it, ask first, or let it run.",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "flags": [
+                "early_stage"
+              ],
+              "note": "**Caveat:** Very new project with no independent adoption signal. Static approximation of each agent's documented rule matching, not runtime enforcement: hooks, organisation-managed settings and decisions made while the agent runs are not evaluated, and ten commands are not a coverage guarantee. `check` and `fix` read local files and make no network requests; `fix --apply` writes the project's Claude Code settings file.",
+              "metrics": {
+                "stars": 0,
+                "updated": "2026-12-28",
+                "snapshot": "2026-12-28"
+              }
             }
           ]
         },
