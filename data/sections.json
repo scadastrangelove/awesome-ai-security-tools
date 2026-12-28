@@ -5716,6 +5716,27 @@
             "updated": "2026-12-26",
             "snapshot": "2026-12-26"
           }
+        },
+        {
+          "name": "Rootscan MCP",
+          "repo": "saahilgoel/rootscan-mcp",
+          "url": "https://rootscan.ai/mcp",
+          "org": "Rootscan",
+          "status": [
+            "commercial_open"
+          ],
+          "license": "MIT",
+          "flags": [
+            "early_stage",
+            "commercial_features"
+          ],
+          "desc": "Remote MCP server that runs a free, passive security check on a public website (headers, exposed files, leaked client-side keys) and returns a grade, prioritized findings, and fix guidance.",
+          "note": "— **note:** young MIT-licensed MCP server wrapping a hosted passive-check endpoint; deeper signed-in AI pentests are a separate paid service on rootscan.ai.",
+          "metrics": {
+            "stars": 0,
+            "updated": "2026-12-16",
+            "snapshot": "2026-12-28"
+          }
         }
       ]
     },
