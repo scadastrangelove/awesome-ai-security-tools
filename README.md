@@ -9,7 +9,7 @@
 
 **Type legend:** 🟢 public source / open-source · 🔬 research (paper / benchmark / dataset / framework) · 🟠 commercial with open components · ⚠️ restrictive, non-commercial, or unclear/no license — check before use.
 
-GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-26. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
+GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-28. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
 
 ---
 
@@ -638,6 +638,8 @@ Static analysis and secure code review enhanced with LLMs.
   - **Sources:** [Audit workflow](https://github.com/pashov/skills/blob/eacfc09b365d2697b83355909d0300607e596ffc/solidity-auditor/SKILL.md) · [Fuzzing workflow](https://github.com/pashov/skills/blob/eacfc09b365d2697b83355909d0300607e596ffc/fizz/SKILL.md)
 - **[OpenCodeReview](https://github.com/alibaba/open-code-review)** 🟢 — Code-review harness combining deterministic rule selection with tool-using LLM review of diffs or complete files, including security rules and structured line-level comments. *(Alibaba)* **Caveat:** General code-quality and security review, not a proof of vulnerability coverage. Selected source and context go to the configured model or delegated coding agent. OpenTelemetry is opt-in via `OCR_ENABLE_TELEMETRY` and disabled by default. *(★ 61,626 · updated 2026-12-25)*
   - **Sources:** [Telemetry defaults](https://github.com/alibaba/open-code-review/blob/0e9060da66af36a96a15516e76a001953095318b/internal/telemetry/config.go)
+- **[OpenAPI Security MCP](https://github.com/R7lab/openapi-security-mcp)** 🟢 — Zero-dependency MCP server for auditing OpenAPI specs against the OWASP API Security Top 10, inspecting HTTP security headers, exporting SARIF reports, and profiling endpoint latency over stdio, HTTP, or OCI. *(R7lab)* **Caveat:** Deterministic static/HTTP checks with no embedded LLM; intended to be invoked by AI agents on authorized API targets. Optional live header/latency checks send HTTP requests to the specified target. *(★ 0 · updated 2026-12-28)*
+  - **Sources:** [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.R7lab/openapi-security-mcp)
 
 ---
 

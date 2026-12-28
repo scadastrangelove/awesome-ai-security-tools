@@ -7062,6 +7062,32 @@
             "updated": "2026-12-25",
             "snapshot": "2026-12-26"
           }
+        },
+        {
+          "name": "OpenAPI Security MCP",
+          "repo": "R7lab/openapi-security-mcp",
+          "org": "R7lab",
+          "status": [
+            "open_source"
+          ],
+          "license": "MIT",
+          "flags": [
+            "early_stage",
+            "authorized_testing_only"
+          ],
+          "desc": "Zero-dependency MCP server for auditing OpenAPI specs against the OWASP API Security Top 10, inspecting HTTP security headers, exporting SARIF reports, and profiling endpoint latency over stdio, HTTP, or OCI.",
+          "note": "**Caveat:** Deterministic static/HTTP checks with no embedded LLM; intended to be invoked by AI agents on authorized API targets. Optional live header/latency checks send HTTP requests to the specified target.",
+          "sources": [
+            {
+              "label": "MCP Registry",
+              "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.R7lab/openapi-security-mcp"
+            }
+          ],
+          "metrics": {
+            "stars": 0,
+            "updated": "2026-12-28",
+            "snapshot": "2026-12-28"
+          }
         }
       ]
     },
