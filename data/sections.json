@@ -1158,6 +1158,24 @@
                 "updated": "2026-12-26",
                 "snapshot": "2026-12-26"
               }
+            },
+            {
+              "name": "ward",
+              "repo": "whereisdw/ward",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "flags": [
+                "early_stage"
+              ],
+              "desc": "Local read-only Rust CLI that audits Claude Code and Codex session logs for secret-file access, secrets sent to the model, destructive commands, and network-reaching commands.",
+              "note": "**Caveat:** retrospective, pattern-based checks of local logs; not runtime monitoring or enforcement.",
+              "metrics": {
+                "stars": 2,
+                "updated": "2026-12-29",
+                "snapshot": "2026-12-29"
+              }
             }
           ]
         },
