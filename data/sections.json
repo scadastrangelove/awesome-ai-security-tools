@@ -1158,6 +1158,20 @@
                 "updated": "2026-12-26",
                 "snapshot": "2026-12-26"
               }
+            },
+            {
+              "name": "MCP Agent Security Audit",
+              "repo": "NeuramanceHQ/mcp-agent-security-audit",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "desc": "Zero-dependency Node 24 GitHub Action using a freestanding 0-import Wasm64 policy kernel compiled from total Idris 2 to audit MCP manifests and agent instruction files for tool poisoning, hidden Unicode, hardcoded secrets, unsafe execution commands, and schema token bloat with SARIF 2.1.0 output.",
+              "metrics": {
+                "stars": 0,
+                "updated": "2026-12-28",
+                "snapshot": "2026-12-28"
+              }
             }
           ]
         },
