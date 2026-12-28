@@ -8114,7 +8114,7 @@
           "name": "Vigil SOC",
           "repo": "Vigil-SOC/vigil",
           "org": "Vigil SOC",
-          "desc": "Self-hosted SOC assistant that triages findings with MCP integrations and can apply an identity-specific deny policy through agentgateway.",
+          "desc": "Self-hosted agentic AI SOC whose specialist agents triage, investigate, hunt and propose response over MCP integrations with Markdown workflows, and which can apply an identity-specific deny policy through agentgateway.",
           "status": [
             "open_source"
           ],
