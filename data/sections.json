@@ -1158,6 +1158,15 @@
                 "updated": "2026-12-26",
                 "snapshot": "2026-12-26"
               }
+            },
+            {
+              "name": "cutoff",
+              "url": "https://github.com/anxkhn/cutoff",
+              "desc": "Kill switch CLI for rogue AI agents that discovers reachable API keys, revokes them at each provider, and writes a signed audit trail.",
+              "status": [
+                "open_source"
+              ],
+              "repo": "anxkhn/cutoff"
             }
           ]
         },
