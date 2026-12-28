@@ -2309,6 +2309,42 @@
               }
             },
             {
+              "name": "virtax",
+              "repo": "boxd-sh/virtax",
+              "org": "boxd",
+              "desc": "Self-hosted virtualization platform that runs untrusted code and agent sandboxes in KVM microVMs across your own servers, with a separate network per tenant and egress rules per machine.",
+              "license": "PolyForm-Noncommercial-1.0.0 (core), Apache-2.0 (SDKs, CLI, API)",
+              "status": [
+                "commercial_open"
+              ],
+              "flags": [
+                "license_caveat",
+                "noncommercial",
+                "telemetry",
+                "early_stage"
+              ],
+              "note": "**Caveat:** the core is source-available, not open source: free for noncommercial use and for companies under 25 people and $10M revenue, others need a commercial license. Clusters send boxd an hourly anonymous usage report, and turning it off needs a free license key. Outbound traffic is allowed until you add egress rules.",
+              "sources": [
+                {
+                  "label": "License",
+                  "url": "https://github.com/boxd-sh/virtax/blob/main/LICENSE"
+                },
+                {
+                  "label": "Isolation",
+                  "url": "https://docs.virtax.dev/build/isolate"
+                },
+                {
+                  "label": "Usage reports",
+                  "url": "https://docs.virtax.dev/setup/licenses"
+                }
+              ],
+              "metrics": {
+                "stars": 690,
+                "updated": "2026-12-28",
+                "snapshot": "2026-12-28"
+              }
+            },
+            {
               "name": "E2B Runtime",
               "repo": "e2b-dev/runtime",
               "status": [
