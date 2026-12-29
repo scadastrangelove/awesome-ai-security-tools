@@ -9,7 +9,7 @@
 
 **Type legend:** 🟢 public source / open-source · 🔬 research (paper / benchmark / dataset / framework) · 🟠 commercial with open components · ⚠️ restrictive, non-commercial, or unclear/no license — check before use.
 
-GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-26. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
+GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-29. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
 
 ---
 
@@ -351,6 +351,8 @@ Audit coding agents, skills and MCP servers, or compare standards and benchmarks
   - **Sources:** [Defaults, privacy and fail-open](https://github.com/gendigitalinc/sage/blob/263e023e88b7089f88a70a476846385594aa4370/docs/user-guide.md) · [Detection rule license](https://github.com/gendigitalinc/sage/blob/263e023e88b7089f88a70a476846385594aa4370/threats/LICENSE)
 - **[Skylos](https://github.com/duriantaco/skylos)** 🟢 — Hooks for Claude Code, Codex and Cursor check package installs and reads of files containing secrets; `skylos done` flags deleted, skipped or weakened tests. **Caveat:** Hooks fail open on internal errors and report unchecked actions. Core checks need no model or account. Dependency checks can send package names to registries and OSV. The PyPI update check is disabled in CI or with `SKYLOS_NO_TELEMETRY`. Optional AI reviews can send code to the configured model provider. *(★ 972 · updated 2026-12-26)*
   - **Sources:** [Hook failures](https://github.com/duriantaco/skylos/blob/a4acef549e3582c74e6c342eb73661c41b94bb07/docs/agent-hooks.md#L857-L875) · [Test integrity checks](https://github.com/duriantaco/skylos/blob/a4acef549e3582c74e6c342eb73661c41b94bb07/docs/done-gate.md#L51-L62) · [Update check](https://github.com/duriantaco/skylos/blob/a4acef549e3582c74e6c342eb73661c41b94bb07/skylos/core/update_check.py#L64-L67)
+- **[JEV Perspective & Video Safety Gate MCP](https://github.com/ldc861117/jev-perspective-video-safety-gate-mcp)** 🟢 — Fail-closed MCP server and Perspective API-compatible attributeScores text & multimodal video safety gate with 3-state guardrails (ALLOW/REVIEW/BLOCK) and hosted Glama/Apify endpoints. *(★ 0 · updated 2026-12-29)*
+  - **Related:** [Glama server](https://glama.ai/mcp/servers/ldc861117/jev-perspective-video-safety-gate-mcp) · [Apify Actor](https://apify.com/andy_lyu/jev-perspective-video-safety-gate-mcp)
 
 ### Agent Identity, Credentials & Delegation
 
