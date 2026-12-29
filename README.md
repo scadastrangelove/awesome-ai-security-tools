@@ -9,7 +9,7 @@
 
 **Type legend:** 🟢 public source / open-source · 🔬 research (paper / benchmark / dataset / framework) · 🟠 commercial with open components · ⚠️ restrictive, non-commercial, or unclear/no license — check before use.
 
-GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-26. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
+GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-29. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
 
 ---
 
@@ -156,6 +156,7 @@ Audit coding agents, skills and MCP servers, or compare standards and benchmarks
   - **Sources:** [Agent-run threat model](https://github.com/cfgaudit/cfgaudit/blob/203205862bfc44f8a5dca23449eb4c1d3ae65fe6/docs/agent-run-threat-model.md)
 - **[Alook Claude Code Guardrails Builder](https://alook.ai/tools/claude-code-guardrails-builder)** 🟢 — Builds Claude Code permission settings and previews how allow, ask and deny rules would apply to sample commands. **Caveat:** A simulator, not an enforcement mechanism. Metrics refer to the full Alook repository. *(★ 1,703 · updated 2026-12-26)*
   - **Sources:** [Rule evaluation](https://github.com/alookai/alook/blob/244824d90e0d1d670c4aa59bba95f3a432f955f4/src/web/src/lib/tools/claude-guardrails-builder.ts#L60-L99) · [Simulator tests](https://github.com/alookai/alook/blob/244824d90e0d1d670c4aa59bba95f3a432f955f4/src/web/src/lib/tools/claude-guardrails-builder.test.ts)
+- **[PinFence](https://github.com/NGrey9/pinfence)** 🟢 — Zero-dependency Node.js 24 static MCP tool-poisoning scanner, stealth Unicode Tag-Block/BiDi decoder, SARIF 2.1.0 exporter, and cryptographic SHA-256 mcp.lock.json rug-pull verifier. **Caveat:** Early-stage project; core static scanning, Unicode decoding, and `mcp.lock.json` verification run locally offline with zero runtime dependencies. *(★ 0 · updated 2026-12-29)*
 
 ### Frameworks, Rule Standards & Benchmarks
 

@@ -1158,6 +1158,24 @@
                 "updated": "2026-12-26",
                 "snapshot": "2026-12-26"
               }
+            },
+            {
+              "name": "PinFence",
+              "repo": "NGrey9/pinfence",
+              "desc": "Zero-dependency Node.js 24 static MCP tool-poisoning scanner, stealth Unicode Tag-Block/BiDi decoder, SARIF 2.1.0 exporter, and cryptographic SHA-256 mcp.lock.json rug-pull verifier.",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "flags": [
+                "early_stage"
+              ],
+              "note": "**Caveat:** Early-stage project; core static scanning, Unicode decoding, and `mcp.lock.json` verification run locally offline with zero runtime dependencies.",
+              "metrics": {
+                "stars": 0,
+                "updated": "2026-12-29",
+                "snapshot": "2026-12-29"
+              }
             }
           ]
         },
