@@ -3746,6 +3746,35 @@
                 "updated": "2026-12-26",
                 "snapshot": "2026-12-26"
               }
+            },
+            {
+              "name": "JEV Perspective & Video Safety Gate MCP",
+              "repo": "ldc861117/jev-perspective-video-safety-gate-mcp",
+              "desc": "Fail-closed MCP server and Perspective API-compatible attributeScores text & multimodal video safety gate with 3-state guardrails (ALLOW/REVIEW/BLOCK) and hosted Glama/Apify endpoints.",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "flags": [
+                "early_stage",
+                "requires_api_key",
+                "model_dependent"
+              ],
+              "related": [
+                {
+                  "label": "Glama server",
+                  "url": "https://glama.ai/mcp/servers/ldc861117/jev-perspective-video-safety-gate-mcp"
+                },
+                {
+                  "label": "Apify Actor",
+                  "url": "https://apify.com/andy_lyu/jev-perspective-video-safety-gate-mcp"
+                }
+              ],
+              "metrics": {
+                "stars": 0,
+                "updated": "2026-12-29",
+                "snapshot": "2026-12-29"
+              }
             }
           ]
         },
