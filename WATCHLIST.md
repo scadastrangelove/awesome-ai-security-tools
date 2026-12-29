@@ -803,6 +803,8 @@ Runtime security review: 2026-12-20, eighteen candidates from [Awesome Agent Run
 
 - [agent-leash](https://github.com/tonydzi/agent-leash) - MIT reference repository defining the LEASH-8 delegated-agent control scorecard, approval-design checklist and plan-versus-authorize pattern. Watch as a reference resource pending broader independent adoption, not an installable enforcement tool or an established industry standard. Its examples document the maintainer's own operating patterns. *Metadata 2026-11-05: 5 stars · created 2026-07-04 · last commit 2026-10-11.*
 
+- [TaintWall](https://github.com/oscarjor/taintwall) - MIT Python (`pydantic` + stdlib) out-of-context Biba × Bell-LaPadula taint-tracking firewall, transparent MCP stdio proxy with canonical SHA-256 tool schema pinning (anti-rug-pull), static `SKILL.md`/MCP poisoning scanner, `taintwall audit` scorecard, and SARIF 2.1.0 exporter (`pip install taintwall`). Watch as a brand-new, zero-star project pending independent adoption. Controls mediate MCP JSON-RPC and configured agent hooks only: wrapped child servers retain host OS privileges unless separately sandboxed, and deterministic covert-channel and static checks are not complete semantic guarantees. *Metadata 2026-12-29: 0 stars · created 2026-12-28 · last commit 2026-12-29.*
+
 ## Unavailable at Last Check
 
 - [agentguard](https://github.com/GoPlusSecurity/agentguard) - Coding-agent security hooks. GitHub returned 404 on 2026-12-19; no canonical successor confirmed. [PR #353](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/353).
