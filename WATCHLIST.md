@@ -38,6 +38,7 @@ Runtime security review: 2026-12-20, eighteen candidates from [Awesome Agent Run
 
 ## Candidates
 
+- [ManifestSift](https://github.com/Ajayprakashk7/manifestsift) - MIT offline static scanner for MCP configs and Agent Skills (15 rules, CLI + GitHub Action, JSON/SARIF, zero runtime dependencies). Very new; revisit after independent adoption or a published npm package. *Metadata 2026-12-30: 0 stars · created 2026-12-26 · last commit 2026-12-30.*
 - [Security Detections MCP](https://github.com/MHaggis/Security-Detections-MCP) - MCP integration for detection engineering and looking up detection rules. No clear root license at review time. Revisit after publication of explicit reuse terms. *Metadata 2026-12-26: 535 stars · created 2026-01-13 · last commit 2026-11-04.*
 
 - [OpenCTI MCP (zxzinn)](https://github.com/zxzinn/opencti-mcp) - MIT connector for querying intelligence from OpenCTI. [Access requires an instance and API token](https://github.com/zxzinn/opencti-mcp/blob/7cd0c1e568dc712570970e91d76dfd36366433b9/README.md#L27-L40). Revisit after confirming supported OpenCTI versions and minimum permissions. *Metadata 2026-12-26: 44 stars · created 2024-12-29 · last commit 2026-08-03.*
