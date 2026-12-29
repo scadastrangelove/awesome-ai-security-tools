@@ -38,6 +38,8 @@ Runtime security review: 2026-12-20, eighteen candidates from [Awesome Agent Run
 
 ## Candidates
 
+- [llm-prompt-injection-test-pack](https://github.com/Fato07/llm-prompt-injection-test-pack) - MIT. Zero-dependency Python prompt-injection scanner with 59 diagnostic probes for OpenAI-compatible endpoints and an offline CI gate for 14 clean/challenged workflow pairs. Revisit after independent adoption beyond the author's synthetic DVLA case study. *Metadata 2026-12-29: 3 stars · created 2026-11-20 · last commit 2026-12-21.*
+
 - [Security Detections MCP](https://github.com/MHaggis/Security-Detections-MCP) - MCP integration for detection engineering and looking up detection rules. No clear root license at review time. Revisit after publication of explicit reuse terms. *Metadata 2026-12-26: 535 stars · created 2026-01-13 · last commit 2026-11-04.*
 
 - [OpenCTI MCP (zxzinn)](https://github.com/zxzinn/opencti-mcp) - MIT connector for querying intelligence from OpenCTI. [Access requires an instance and API token](https://github.com/zxzinn/opencti-mcp/blob/7cd0c1e568dc712570970e91d76dfd36366433b9/README.md#L27-L40). Revisit after confirming supported OpenCTI versions and minimum permissions. *Metadata 2026-12-26: 44 stars · created 2024-12-29 · last commit 2026-08-03.*
