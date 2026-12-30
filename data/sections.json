@@ -2488,6 +2488,21 @@
                 "updated": "2026-12-23",
                 "snapshot": "2026-12-26"
               }
+            },
+            {
+              "name": "ChronoVM",
+              "repo": "apenugon/chronovm",
+              "status": [
+                "commercial_open"
+              ],
+              "license": "Apache-2.0",
+              "desc": "Runs untrusted AI agent workloads in bare-metal Linux 6.12 KVM microVMs and Tier-0 Wasm capability isolates inside per-tenant user/mount/PID namespaces with seccomp-bpf, a virtio-net SSRF egress firewall, Split-TCB brokered secrets, and offline-verifiable Ed25519 execution receipts.",
+              "sources": [
+                {
+                  "label": "Security whitepaper",
+                  "url": "https://github.com/apenugon/chronovm/blob/main/docs/SECURITY_WHITEPAPER.md"
+                }
+              ]
             }
           ]
         },

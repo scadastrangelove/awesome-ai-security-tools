@@ -256,6 +256,8 @@ Audit coding agents, skills and MCP servers, or compare standards and benchmarks
   - **Related:** [AIO Sandbox](https://github.com/agent-infra/sandbox)
 - **[Sandlock](https://github.com/multikernel/sandlock)** 🟢 — Unprivileged Linux process sandbox using Landlock, seccomp-BPF, and seccomp user notification to apply per-process filesystem, network, syscall, and execution policies without a container or VM. *(Multikernel)* — **note:** Linux-kernel process isolation rather than prompt-injection detection; protection depends on available Landlock and seccomp features and is not a multi-tenant VM boundary. *(★ 669 · updated 2026-12-23)*
   - **Related:** [Sandbox Probe](https://github.com/controlplaneio/sandbox-probe) · [AIO Sandbox](https://github.com/agent-infra/sandbox)
+- **[ChronoVM](https://github.com/apenugon/chronovm)** 🟠 — Runs untrusted AI agent workloads in bare-metal Linux 6.12 KVM microVMs and Tier-0 Wasm capability isolates inside per-tenant user/mount/PID namespaces with seccomp-bpf, a virtio-net SSRF egress firewall, Split-TCB brokered secrets, and offline-verifiable Ed25519 execution receipts.
+  - **Sources:** [Security whitepaper](https://github.com/apenugon/chronovm/blob/main/docs/SECURITY_WHITEPAPER.md)
 
 ### Runtime Enforcement, Monitoring & Audit
 
