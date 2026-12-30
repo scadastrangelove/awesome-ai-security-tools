@@ -803,6 +803,8 @@ Runtime security review: 2026-12-20, eighteen candidates from [Awesome Agent Run
 
 - [agent-leash](https://github.com/tonydzi/agent-leash) - MIT reference repository defining the LEASH-8 delegated-agent control scorecard, approval-design checklist and plan-versus-authorize pattern. Watch as a reference resource pending broader independent adoption, not an installable enforcement tool or an established industry standard. Its examples document the maintainer's own operating patterns. *Metadata 2026-11-05: 5 stars · created 2026-07-04 · last commit 2026-10-11.*
 
+- [skillvet](https://github.com/wasabihu/skillvet) - MIT zero-dependency Python 3.9+ supply-chain firewall for AI agent skills (`PreToolUse` install guard, host forensics for self-deleting loaders, bare-git in-memory `safe-add`, SHA-256 Merkle lockfile, and offline static scanner; 259 offline unit tests, benchmarked across 240 public repos / 13,193 skills). Watch as a young project pending broader independent adoption. *Metadata 2026-12-30: 1 star · created 2026-12-25 · last commit 2026-12-30.*
+
 ## Unavailable at Last Check
 
 - [agentguard](https://github.com/GoPlusSecurity/agentguard) - Coding-agent security hooks. GitHub returned 404 on 2026-12-19; no canonical successor confirmed. [PR #353](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/353).
