@@ -299,6 +299,18 @@
           "title": "Scanners & Auditors",
           "entries": [
             {
+              "name": "agent-skill-auditor",
+              "repo": "3141156041-create/agent-skill-auditor",
+              "desc": "Zero-dependency offline static auditor for AI agent skills; SARIF + GitHub Action, never executes scanned code.",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "flags": [
+                "early_stage"
+              ]
+            },
+            {
               "name": "Geiger",
               "repo": "Atomburstofficial/geiger",
               "status": [
