@@ -3716,6 +3716,16 @@
               }
             },
             {
+              "name": "ShieldCortex",
+              "repo": "Drakon-Systems-Ltd/ShieldCortex",
+              "org": "Drakon Systems",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "desc": "Local memory firewall and tool gate for AI agents that scans memory writes for injection and leaked credentials, screens standing instructions written into agent memory, and gates risky tool calls on Claude Code, OpenClaw and Hermes."
+            },
+            {
               "name": "Skylos",
               "repo": "duriantaco/skylos",
               "desc": "Hooks for Claude Code, Codex and Cursor check package installs and reads of files containing secrets; `skylos done` flags deleted, skipped or weakened tests.",
