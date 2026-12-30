@@ -3746,6 +3746,29 @@
                 "updated": "2026-12-26",
                 "snapshot": "2026-12-26"
               }
+            },
+            {
+              "name": "bastionlab-guard",
+              "repo": "Bastion-Lab/guardrail-benchmarks",
+              "org": "BastionLab",
+              "desc": "CPU-first local runtime guardrail SDK (ONNX INT8 + zero-pickle SafeTensors) with pre-call tool gating, secret redaction, indirect prompt-injection scanning, and bundled adapters for MCP, LangGraph, PydanticAI, and LiteLLM.",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "flags": [
+                "early_stage"
+              ],
+              "related": [
+                {
+                  "label": "PyPI",
+                  "url": "https://pypi.org/project/bastionlab-guard/"
+                },
+                {
+                  "label": "watchtower-ai",
+                  "url": "https://github.com/Bastion-Lab/watchtower"
+                }
+              ]
             }
           ]
         },
@@ -10504,6 +10527,22 @@
               ],
               "flags": [
                 "license_caveat"
+              ]
+            },
+            {
+              "kind": "hf_model",
+              "name": "Bastion-Sentinel",
+              "model": "BastionLab/bastion-sentinel",
+              "org": "BastionLab",
+              "desc": "Multilingual INT8 ONNX classifier (141 MB) for direct and indirect prompt-injection detection across 16 European languages and 8 security categories.",
+              "license": "Apache-2.0",
+              "access": "open",
+              "artifacts": "ONNX INT8",
+              "status": [
+                "open_source"
+              ],
+              "flags": [
+                "early_stage"
               ]
             }
           ]
