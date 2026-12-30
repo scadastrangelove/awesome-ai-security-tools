@@ -351,6 +351,8 @@ Audit coding agents, skills and MCP servers, or compare standards and benchmarks
   - **Sources:** [Defaults, privacy and fail-open](https://github.com/gendigitalinc/sage/blob/263e023e88b7089f88a70a476846385594aa4370/docs/user-guide.md) · [Detection rule license](https://github.com/gendigitalinc/sage/blob/263e023e88b7089f88a70a476846385594aa4370/threats/LICENSE)
 - **[Skylos](https://github.com/duriantaco/skylos)** 🟢 — Hooks for Claude Code, Codex and Cursor check package installs and reads of files containing secrets; `skylos done` flags deleted, skipped or weakened tests. **Caveat:** Hooks fail open on internal errors and report unchecked actions. Core checks need no model or account. Dependency checks can send package names to registries and OSV. The PyPI update check is disabled in CI or with `SKYLOS_NO_TELEMETRY`. Optional AI reviews can send code to the configured model provider. *(★ 972 · updated 2026-12-26)*
   - **Sources:** [Hook failures](https://github.com/duriantaco/skylos/blob/a4acef549e3582c74e6c342eb73661c41b94bb07/docs/agent-hooks.md#L857-L875) · [Test integrity checks](https://github.com/duriantaco/skylos/blob/a4acef549e3582c74e6c342eb73661c41b94bb07/docs/done-gate.md#L51-L62) · [Update check](https://github.com/duriantaco/skylos/blob/a4acef549e3582c74e6c342eb73661c41b94bb07/skylos/core/update_check.py#L64-L67)
+- **[bastionlab-guard](https://github.com/Bastion-Lab/guardrail-benchmarks)** 🟢 — CPU-first local runtime guardrail SDK (ONNX INT8 + zero-pickle SafeTensors) with pre-call tool gating, secret redaction, indirect prompt-injection scanning, and bundled adapters for MCP, LangGraph, PydanticAI, and LiteLLM. *(BastionLab)*
+  - **Related:** [PyPI](https://pypi.org/project/bastionlab-guard/) · [watchtower-ai](https://github.com/Bastion-Lab/watchtower)
 
 ### Agent Identity, Credentials & Delegation
 
@@ -936,6 +938,7 @@ Tools for attacking and defending LLM applications themselves.
 - **[PromptGuard](https://huggingface.co/codeintegrity-ai/promptguard)** 🟢⚠️ — ModernBERT-based prompt-injection and jailbreak classifier. *(CodeIntegrity AI)* *license: Apache-2.0 · access: gated auto · artifacts: Safetensors.*
 - **[Llama Prompt Guard 2 86M](https://huggingface.co/meta-llama/Llama-Prompt-Guard-2-86M)** 🟠⚠️ — Meta's multilingual binary classifier for detecting explicit prompt-injection and jailbreak attempts. *(Meta)* *license: Llama 4 Community License · access: gated manual · artifacts: Safetensors.* — **note:** 512-token context window requires segmentation of longer inputs; adaptive attacks and application-specific distribution shifts can bypass detection, so use as one defense layer rather than a security boundary.
 - **[prompt-injection-sentinel](https://huggingface.co/qualifire/prompt-injection-sentinel)** 🔬⚠️ — ModernBERT-large classifier for prompt-injection and jailbreak detection. *(Qualifire)* *license: other · access: gated auto · artifacts: Safetensors.*
+- **[Bastion-Sentinel](https://huggingface.co/BastionLab/bastion-sentinel)** 🟢 — Multilingual INT8 ONNX classifier (141 MB) for direct and indirect prompt-injection detection across 16 European languages and 8 security categories. *(BastionLab)* *license: Apache-2.0 · access: open · artifacts: ONNX INT8.*
 
 ### Input & Output Safety Classifier Models
 
