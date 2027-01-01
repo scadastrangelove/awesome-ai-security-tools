@@ -3746,6 +3746,29 @@
                 "updated": "2026-12-26",
                 "snapshot": "2026-12-26"
               }
+            },
+            {
+              "name": "agent-execution-firewall",
+              "repo": "usnam1280/agent-execution-firewall",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "flags": [
+                "early_stage"
+              ],
+              "desc": "15-point checklist, JSON policy template, and dependency-free Python validator that grades a proposed AI-agent action before execution as GREEN (auto-run), YELLOW (log for review), AMBER (human approval) or RED (block), recording the rule IDs and reasons for each decision.",
+              "note": "**Caveat:** local CLI validator that the caller runs before an action; it does not intercept or block tool calls itself, does not detect prompt injection, and is not legal advice or a security certification. v0.1.0 (2026-12-20), zero stars, with no independent adoption yet; the README also points to an optional expert diagnostic review outside the repository.",
+              "sources": [
+                {
+                  "label": "Validator (standard library only, rules R-01 to R-06)",
+                  "url": "https://github.com/usnam1280/agent-execution-firewall/blob/1e4058cb15769fd5b2289f03c51d602129be87cf/validator.py"
+                },
+                {
+                  "label": "Decision grades",
+                  "url": "https://github.com/usnam1280/agent-execution-firewall/blob/1e4058cb15769fd5b2289f03c51d602129be87cf/docs/decision-grades.md"
+                }
+              ]
             }
           ]
         },
