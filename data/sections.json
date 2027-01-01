@@ -1158,6 +1158,20 @@
                 "updated": "2026-12-26",
                 "snapshot": "2026-12-26"
               }
+            },
+            {
+              "name": "agent-config-guard",
+              "repo": "vovanmix-oss/agent-config-guard",
+              "desc": "Audits AI coding-agent and MCP configurations across Claude Code, Cursor, Codex, Windsurf, and Goose for hook injection, risky auto-install commands, and inline secrets with SARIF 2.1.0 output.",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "metrics": {
+                "stars": 2,
+                "updated": "2027-01-01",
+                "snapshot": "2027-01-01"
+              }
             }
           ]
         },
@@ -3745,6 +3759,20 @@
                 "stars": 972,
                 "updated": "2026-12-26",
                 "snapshot": "2026-12-26"
+              }
+            },
+            {
+              "name": "otel-scrub",
+              "repo": "vovanmix-oss/otel-scrub",
+              "desc": "Redacts credentials, bearer tokens, and PII across OpenTelemetry GenAI spans, prompt/tool attributes, and structured logs before telemetry leaves an agent runtime.",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "metrics": {
+                "stars": 0,
+                "updated": "2027-01-01",
+                "snapshot": "2027-01-01"
               }
             }
           ]

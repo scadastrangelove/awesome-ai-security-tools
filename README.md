@@ -9,7 +9,7 @@
 
 **Type legend:** 🟢 public source / open-source · 🔬 research (paper / benchmark / dataset / framework) · 🟠 commercial with open components · ⚠️ restrictive, non-commercial, or unclear/no license — check before use.
 
-GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-26. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
+GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2027-01-01. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
 
 ---
 
@@ -156,6 +156,7 @@ Audit coding agents, skills and MCP servers, or compare standards and benchmarks
   - **Sources:** [Agent-run threat model](https://github.com/cfgaudit/cfgaudit/blob/203205862bfc44f8a5dca23449eb4c1d3ae65fe6/docs/agent-run-threat-model.md)
 - **[Alook Claude Code Guardrails Builder](https://alook.ai/tools/claude-code-guardrails-builder)** 🟢 — Builds Claude Code permission settings and previews how allow, ask and deny rules would apply to sample commands. **Caveat:** A simulator, not an enforcement mechanism. Metrics refer to the full Alook repository. *(★ 1,703 · updated 2026-12-26)*
   - **Sources:** [Rule evaluation](https://github.com/alookai/alook/blob/244824d90e0d1d670c4aa59bba95f3a432f955f4/src/web/src/lib/tools/claude-guardrails-builder.ts#L60-L99) · [Simulator tests](https://github.com/alookai/alook/blob/244824d90e0d1d670c4aa59bba95f3a432f955f4/src/web/src/lib/tools/claude-guardrails-builder.test.ts)
+- **[agent-config-guard](https://github.com/vovanmix-oss/agent-config-guard)** 🟢 — Audits AI coding-agent and MCP configurations across Claude Code, Cursor, Codex, Windsurf, and Goose for hook injection, risky auto-install commands, and inline secrets with SARIF 2.1.0 output. *(★ 2 · updated 2027-01-01)*
 
 ### Frameworks, Rule Standards & Benchmarks
 
@@ -351,6 +352,7 @@ Audit coding agents, skills and MCP servers, or compare standards and benchmarks
   - **Sources:** [Defaults, privacy and fail-open](https://github.com/gendigitalinc/sage/blob/263e023e88b7089f88a70a476846385594aa4370/docs/user-guide.md) · [Detection rule license](https://github.com/gendigitalinc/sage/blob/263e023e88b7089f88a70a476846385594aa4370/threats/LICENSE)
 - **[Skylos](https://github.com/duriantaco/skylos)** 🟢 — Hooks for Claude Code, Codex and Cursor check package installs and reads of files containing secrets; `skylos done` flags deleted, skipped or weakened tests. **Caveat:** Hooks fail open on internal errors and report unchecked actions. Core checks need no model or account. Dependency checks can send package names to registries and OSV. The PyPI update check is disabled in CI or with `SKYLOS_NO_TELEMETRY`. Optional AI reviews can send code to the configured model provider. *(★ 972 · updated 2026-12-26)*
   - **Sources:** [Hook failures](https://github.com/duriantaco/skylos/blob/a4acef549e3582c74e6c342eb73661c41b94bb07/docs/agent-hooks.md#L857-L875) · [Test integrity checks](https://github.com/duriantaco/skylos/blob/a4acef549e3582c74e6c342eb73661c41b94bb07/docs/done-gate.md#L51-L62) · [Update check](https://github.com/duriantaco/skylos/blob/a4acef549e3582c74e6c342eb73661c41b94bb07/skylos/core/update_check.py#L64-L67)
+- **[otel-scrub](https://github.com/vovanmix-oss/otel-scrub)** 🟢 — Redacts credentials, bearer tokens, and PII across OpenTelemetry GenAI spans, prompt/tool attributes, and structured logs before telemetry leaves an agent runtime. *(★ 0 · updated 2027-01-01)*
 
 ### Agent Identity, Credentials & Delegation
 
