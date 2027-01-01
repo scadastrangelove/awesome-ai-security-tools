@@ -1158,6 +1158,19 @@
                 "updated": "2026-12-26",
                 "snapshot": "2026-12-26"
               }
+            },
+            {
+              "name": "agent-secret-sweep",
+              "repo": "OsamehCode/agent-secret-sweep",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "flags": [
+                "early_stage"
+              ],
+              "desc": "Local Python CLI that finds and redacts secrets AI coding agents saved to disk, including Claude Code allow-rules, MCP configs, and transcripts; stdlib only, zero network.",
+              "note": "**Caveat:** young project with no independent adoption signal yet; install from source (not on PyPI yet), and detection is heuristic, so a clean scan is not proof no secret remains."
             }
           ]
         },
