@@ -9305,6 +9305,26 @@
               }
             },
             {
+              "name": "Scenario",
+              "repo": "langwatch/scenario",
+              "org": "LangWatch",
+              "desc": "Agent testing framework with simulated users and a red-team agent that runs multi-turn Crescendo and GOAT attacks from pytest or Vitest.",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "flags": [
+                "model_dependent",
+                "telemetry"
+              ],
+              "note": "**Caveat:** The attacker and the judge are LLMs, so results can vary and a hosted model receives the test conversations. Runs are reported to LangWatch only when `LANGWATCH_API_KEY` is set.",
+              "metrics": {
+                "stars": 1061,
+                "updated": "2026-12-29",
+                "snapshot": "2026-12-31"
+              }
+            },
+            {
               "name": "Inspect AI",
               "repo": "UKGovernmentBEIS/inspect_ai",
               "status": [

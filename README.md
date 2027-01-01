@@ -9,7 +9,7 @@
 
 **Type legend:** 🟢 public source / open-source · 🔬 research (paper / benchmark / dataset / framework) · 🟠 commercial with open components · ⚠️ restrictive, non-commercial, or unclear/no license — check before use.
 
-GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-26. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
+GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-31. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
 
 ---
 
@@ -846,6 +846,7 @@ Tools for attacking and defending LLM applications themselves.
 - **[HiveTrace Red](https://github.com/HiveTrace/HiveTraceRed)** 🟢 — Early-stage LLM red-teaming framework with 80+ attack templates, async evaluation pipelines, WildGuard evaluators, multi-provider support, and HTML reporting. — **note:** young project with limited independent adoption signal. *(★ 39 · updated 2026-11-11)*
   - **Related:** [garak](https://github.com/NVIDIA/garak) · [PyRIT](https://github.com/microsoft/PyRIT) · [promptfoo](https://github.com/promptfoo/promptfoo)
 - **[DeepTeam](https://github.com/confident-ai/deepteam)** 🟢 — Open-source framework for red-teaming LLMs and LLM systems across jailbreaks, prompt injection, data leakage, and safety risks. *(★ 3,178 · updated 2026-12-10)*
+- **[Scenario](https://github.com/langwatch/scenario)** 🟢 — Agent testing framework with simulated users and a red-team agent that runs multi-turn Crescendo and GOAT attacks from pytest or Vitest. *(LangWatch)* **Caveat:** The attacker and the judge are LLMs, so results can vary and a hosted model receives the test conversations. Runs are reported to LangWatch only when `LANGWATCH_API_KEY` is set. *(★ 1,061 · updated 2026-12-29)*
 - **[Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai)** 🟢 — Builds reproducible model and agent evaluations from datasets, tasks, solvers and scorers. *(UK AI Security Institute)* **Caveat:** Model access depends on the provider. Local adapters are available; hosted inference can send evaluation data to a provider. *(★ 3,672 · updated 2026-12-25)*
   - **Sources:** [Local model adapter](https://github.com/UKGovernmentBEIS/inspect_ai/blob/f254f070f1ab4ce0e5c7edf873b5706495f3e373/src/inspect_ai/model/_providers/ollama.py)
   - **Related:** [inspect_evals](https://github.com/UKGovernmentBEIS/inspect_evals) · [Inspect Cyber](https://github.com/UKGovernmentBEIS/inspect_cyber)
