@@ -466,6 +466,7 @@ Tools for securing model artifacts, serialized ML files, AI/ML supply-chain surf
 > **See also:** [Mozhenzhen](https://mozhenzhen.com/en/reports) provides public reports on third-party AI API endpoints, model-identity signals and provider pricing. **Caveat:** operator-published, point-in-time assessments are not independent model-origin certification or guarantees of future service quality. Browsing reports needs no API key; submitting a new check shares endpoint credentials with the service and consumes provider quota. See its [verification terms](https://mozhenzhen.com/en/user-agreement) and [data-handling policy](https://mozhenzhen.com/en/privacy-policy).
 
 ---
+- **[AI2ROOT MCP Server](https://github.com/AI2ROOT/ai2root-mcp)** 🟢 — Read-only MCP server over a free CVE catalog scoped to AI/LLM infrastructure and host compromise, with CISA KEV, EPSS and patch state; no API key.
 
 ## Pentest & Red-Team Agents
 
