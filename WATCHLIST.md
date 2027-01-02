@@ -38,6 +38,8 @@ Runtime security review: 2026-12-20, eighteen candidates from [Awesome Agent Run
 
 ## Candidates
 
+- [ward](https://github.com/whereisdw/ward) - MIT. Local review of Claude Code and Codex session logs for sensitive file access, possible secret exposure and destructive actions. Retrospective pattern matches need human review and do not establish that data left the host. [PR #530](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/530). *Metadata 2027-01-02: 2 stars · created 2026-12-18 · last commit 2027-01-02.*
+
 - [agent-incidenttest](https://github.com/sasiel/agent-incidenttest) - Apache-2.0. Compares Claude Code and Devin permissions with a small set of commands drawn from reported incidents. Static predictions of allow, ask or deny behavior do not test enforcement by a running client. [PR #531](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/531). *Metadata 2027-01-02: 0 stars · created 2026-12-21 · last commit 2026-12-28.*
 
 - [MirageWall](https://github.com/noahsh/miragewall) - MIT. User-space MCP proxy with schema pinning and decoy secrets. A disposable working copy does not isolate system calls or networking. Same-user processes can access local keys or stop the service. [PR #532](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/532). *Metadata 2027-01-02: 0 stars · created 2026-12-28 · last commit 2026-12-28.*
