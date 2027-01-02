@@ -1158,6 +1158,24 @@
                 "updated": "2026-12-26",
                 "snapshot": "2026-12-26"
               }
+            },
+            {
+              "name": "zero-egress-compliance-gate",
+              "repo": "Liebreich-Software/zero-egress-compliance-gate",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "flags": [
+                "early_stage"
+              ],
+              "desc": "Offline CI/CD compliance and secret/PII scanner enforcing EU DORA, NIS2, and ISO 27001 checks locally with zero external egress.",
+              "note": "**Caveat:** Early-stage static rule-based scanner with limited independent adoption signal; automated checks do not constitute legal certification.",
+              "metrics": {
+                "stars": 0,
+                "updated": "2026-12-26",
+                "snapshot": "2026-12-26"
+              }
             }
           ]
         },
