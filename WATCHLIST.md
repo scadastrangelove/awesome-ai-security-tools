@@ -38,6 +38,8 @@ Runtime security review: 2026-12-20, eighteen candidates from [Awesome Agent Run
 
 ## Candidates
 
+- [skillvet](https://github.com/wasabihu/skillvet) - MIT. Static skill review that correlates credential access with outbound data paths and tracks changes to installed skills. Heuristics can miss runtime behavior. Published coverage results are project-reported. [PR #545](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/545). *Metadata 2027-01-02: 4 stars · created 2026-12-25 · last commit 2026-12-30.*
+
 - [Bastion-Sentinel](https://huggingface.co/BastionLab/bastion-sentinel) - Apache-2.0. Multilingual prompt-injection classifier with ONNX INT8 and Safetensors weights. Published comparisons come from the authors. Revisit with independent evaluations across languages and benign traffic. [PR #547](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/547).
 
 - [Aegis (Aryanshanu)](https://github.com/Aryanshanu/aegis) - MIT. Go gateway for scoped credentials and tool-call policies. Behavior depends on the selected policy evaluator and fallback settings. Optional model review can send context to external providers. [PR #548](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/548). *Metadata 2027-01-02: 0 stars · created 2026-12-06 · last commit 2027-01-01.*
