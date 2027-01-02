@@ -38,6 +38,8 @@ Runtime security review: 2026-12-20, eighteen candidates from [Awesome Agent Run
 
 ## Candidates
 
+- [llm-prompt-injection-test-pack](https://github.com/Fato07/llm-prompt-injection-test-pack) - MIT. Regression tests comparing paired benign and challenged workflows. The local fixtures exercise known cases, not the general robustness of a deployed agent. Use live checks only with authorization. [PR #538](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/538). *Metadata 2027-01-02: 3 stars · created 2026-11-20 · last commit 2026-12-30.*
+
 - [TaintWall](https://github.com/oscarjor/taintwall) - MIT. Tracks data sensitivity and provenance across MCP calls outside the model context. Enforcement depends on correct source labels, session boundaries and routing relevant actions through the proxy. [PR #541](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/541). *Metadata 2027-01-02: 0 stars · created 2026-12-29 · last commit 2026-12-29.*
 
 - [mcp-moat (gencay-e)](https://github.com/gencay-e/mcp-moat) - MIT. Rust stdio proxy for MCP tool permissions, path checks, terminal approvals and masking known secret formats. Checks apply only to traffic routed through the proxy. [PR #542](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/542). *Metadata 2027-01-02: 0 stars · created 2026-10-31 · last commit 2026-12-31.*
