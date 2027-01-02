@@ -5812,6 +5812,19 @@
                 "updated": "2021-06-29",
                 "snapshot": "2026-12-26"
               }
+            },
+            {
+              "name": "Sumlator MCP",
+              "repo": "sumlator/sumlator-mcp",
+              "desc": "Zero-auth Streamable HTTP and STDIO 3-pillar MCP server (28 read-only tools, 7 live resources, 6 practitioner prompts) from Sumlator (sumlator.com) for web stack fingerprinting, reverse HTML/header/IP lookup, and passive TLS/SPF/DMARC/CVE posture analysis.",
+              "status": [
+                "open_source"
+              ],
+              "metrics": {
+                "stars": 1,
+                "updated": "2027-01-02",
+                "snapshot": "2027-01-02"
+              }
             }
           ]
         },
