@@ -38,6 +38,8 @@ Runtime security review: 2026-12-20, eighteen candidates from [Awesome Agent Run
 
 ## Candidates
 
+- [GUARDS.md](https://github.com/framerslab/guards.md) - Apache-2.0. Repository policy format with coding-agent hooks and a local MCP component. Hooks need to be enabled in the client. A policy file alone does not enforce access restrictions. [PR #563](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/563). *Metadata 2027-01-02: 2 stars · created 2026-12-27 · last commit 2027-01-02.*
+
 - [agent-secret-sweep](https://github.com/OsamehCode/agent-secret-sweep) - MIT. Local checks for credentials in agent transcripts, permission rules and MCP configuration. Optional in-place redaction changes files; keep backups. Removing a stored value does not revoke a leaked credential. [PR #564](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/564). *Metadata 2027-01-02: 0 stars · created 2026-12-31 · last commit 2026-12-31.*
 
 - [AI2ROOT MCP Server](https://github.com/AI2ROOT/ai2root-mcp) - MIT. Read-only client for a hosted vulnerability catalog covering AI infrastructure. Queries go to the provider. The catalog's coverage and update latency need independent assessment. [PR #565](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/565). *Metadata 2027-01-02: 64 stars · created 2027-01-01 · last commit 2027-01-02.*
