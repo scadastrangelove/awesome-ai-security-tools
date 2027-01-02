@@ -38,6 +38,8 @@ Runtime security review: 2026-12-20, eighteen candidates from [Awesome Agent Run
 
 ## Candidates
 
+- [Beacon Firewall](https://github.com/thefrostdev/beacon) - AGPL-3.0. Local Rust policy engine that can hold agent and MCP actions for review. Only integrated paths are covered. Optional mobile approvals involve a separate communication channel; the project also offers a commercial license. [PR #513](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/513). *Metadata 2027-01-02: 8 stars · created 2026-12-25 · last commit 2026-12-28.*
+
 - [SteerPlane](https://github.com/vijaym2k6/SteerPlane) - MIT. In-process SDK for agent budgets, loop detection and tool permissions. Tool rules check names rather than arguments, and spending limits depend on estimated costs. This is not a sandbox. [PR #514](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/514). *Metadata 2027-01-02: 8 stars · created 2026-07-14 · last commit 2027-01-01.*
 
 - [secops-mcp-server](https://github.com/bergvictor/secops-mcp-server) - MIT. Read-only MCP connector for public data including CISA KEV, NVD and SEC cybersecurity disclosures. Lookups contact external providers. Check coverage and freshness against the original feeds. [PR #515](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/515). *Metadata 2027-01-02: 0 stars · created 2026-12-16 · last commit 2026-12-27.*
