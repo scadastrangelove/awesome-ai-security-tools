@@ -38,6 +38,8 @@ Runtime security review: 2026-12-20, eighteen candidates from [Awesome Agent Run
 
 ## Candidates
 
+- [allowvet](https://github.com/xiaoyuzhou21/allowvet) - MIT. Static comparison of coding-agent permission rules against a fixed command corpus. Codex and Cursor parsing is approximate. Simulated verdicts do not establish how the installed client will enforce a policy. [PR #521](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/521). *Metadata 2027-01-02: 0 stars · created 2026-12-27 · last commit 2026-12-31.*
+
 - [brushpass](https://github.com/arynull/brushpass) - MIT. Local broker for short-lived credentials. Revoking a handoff token is separate from rotating the underlying secret; some providers require manual rotation. See the [trust assumptions](https://github.com/arynull/brushpass/blob/main/THREAT_MODEL.md). [PR #523](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/523). *Metadata 2027-01-02: 15 stars · created 2026-10-01 · last commit 2027-01-01.*
 
 - [cutoff](https://github.com/anxkhn/cutoff) - Apache-2.0. Incident-response CLI for halting agent activity and requesting credential revocation from supported providers. Successful revocations are irreversible and affect every user of a shared key. Individual requests can fail. [PR #528](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/528). *Metadata 2027-01-02: 0 stars · created 2026-11-28 · last commit 2026-12-03.*
