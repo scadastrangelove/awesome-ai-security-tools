@@ -38,6 +38,8 @@ Runtime security review: 2026-12-20, eighteen candidates from [Awesome Agent Run
 
 ## Candidates
 
+- [agentiam](https://github.com/sushant-me/agentiam) - MIT. Python broker for delegation, scoped workload tokens and revocation. Relies on trustworthy identity inputs, the issuing service and an executor that validates grants before acting. [PR #554](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/554). *Metadata 2027-01-02: 0 stars · created 2026-12-25 · last commit 2026-12-31.*
+
 - [AgentFuse](https://github.com/vishalm/agentfuse) - MIT. API proxy for masking personal data, estimating spend and requesting approval for selected tool calls. Covers routed traffic only. Pattern matching can miss sensitive data and cost estimates can differ from provider billing. [PR #555](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/555). *Metadata 2027-01-02: 1 star · created 2026-12-31 · last commit 2026-12-31.*
 
 - [bawbel-gate](https://github.com/bawbel/gate) - Apache-2.0. Pre-release stdio MCP proxy with explicit tool grants, schema pinning and session policies. Only mediated calls are checked. Calls requiring interactive approval are denied without a terminal. [PR #559](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/559). *Metadata 2027-01-02: 2 stars · created 2026-07-05 · last commit 2026-12-31.*
