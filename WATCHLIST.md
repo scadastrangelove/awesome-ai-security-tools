@@ -38,6 +38,8 @@ Runtime security review: 2026-12-20, eighteen candidates from [Awesome Agent Run
 
 ## Candidates
 
+- [ARGUS Guard 4B](https://github.com/Jalendar10/argus-guard) - [Apache-2.0 classifier](https://huggingface.co/jalendarreddy/argus-guard-4b) for prompts, tool outputs and documents (Safetensors, GGUF and adapter). The [wrapper](https://github.com/Jalendar10/argus-guard/blob/0c6ff1fa7b/argus/guard.py#L65-L73) returns the original text: `sanitize` recommends redaction but does not perform it. Results are author-reported; independent false-positive measurements would help. [PR #505](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/505). *Metadata 2027-01-02: 5 stars · created 2026-12-26 · last commit 2026-12-26.*
+
 - [AgentTraceLab](https://github.com/Maffiay/agent-tracelab) - MIT Node.js harness for replaying agent failures and inspecting telemetry. Its [tool-boundary scenario](https://github.com/Maffiay/agent-tracelab/blob/c69ea53f83/src/scenarios/s5-injection-escalation.mjs#L156-L171) scripts the proposed call, testing policy decisions rather than a live model's resistance to injection. Traces are local by default; setting `SENTRY_DSN` enables external export. [PR #507](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/507). *Metadata 2027-01-02: 0 stars · created 2026-12-26 · last commit 2026-12-26.*
 
 - [Security Detections MCP](https://github.com/MHaggis/Security-Detections-MCP) - MCP integration for detection engineering and looking up detection rules. No clear root license at review time. Revisit after publication of explicit reuse terms. *Metadata 2026-12-26: 535 stars · created 2026-01-13 · last commit 2026-11-04.*
