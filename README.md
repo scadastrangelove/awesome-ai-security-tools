@@ -9,7 +9,7 @@
 
 **Type legend:** 🟢 public source / open-source · 🔬 research (paper / benchmark / dataset / framework) · 🟠 commercial with open components · ⚠️ restrictive, non-commercial, or unclear/no license — check before use.
 
-GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-26. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
+GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2027-01-02. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
 
 ---
 
@@ -532,6 +532,7 @@ Hyper-specific AI/ML tools for a single offensive-security, recon, or detection 
 ### Software / Tech Fingerprinting
 
 - **[GyoiThon](https://github.com/gyoisamurai/GyoiThon)** 🟢🔬 — 🅐 Machine-learning-assisted web intelligence tool that fingerprints products, versions, CVEs, login pages, debug messages, and related web-server signals from HTTP responses. — **note:** historical research reference; Apache-2.0 licensed, but maintenance is low. *(★ 833 · updated 2021-06-29)*
+- **[Sumlator MCP](https://github.com/sumlator/sumlator-mcp)** 🟢 — Zero-auth Streamable HTTP and STDIO 3-pillar MCP server (28 read-only tools, 7 live resources, 6 practitioner prompts) from Sumlator (sumlator.com) for web stack fingerprinting, reverse HTML/header/IP lookup, and passive TLS/SPF/DMARC/CVE posture analysis. *(★ 1 · updated 2027-01-02)*
 
 ### AI-Assisted Fuzzing
 
