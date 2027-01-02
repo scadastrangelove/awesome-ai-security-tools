@@ -38,6 +38,8 @@ Runtime security review: 2026-12-20, eighteen candidates from [Awesome Agent Run
 
 ## Candidates
 
+- [toolshield-audit](https://github.com/lazarus426666/toolshield-audit) - MIT CLI for local static checks of MCP manifests and agent rules. The optional hosted scanner receives pasted inputs or fetches selected public files for a supplied repository. Do not send secrets. Extended reporting and remediation features are paid. [PR #472](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/472). *Metadata 2027-01-02: 0 stars · created 2026-12-15 · last commit 2026-12-30.*
+
 - [Holdshort](https://github.com/ImReallyDoc/holdshort) - Apache-2.0 coding-agent hooks and MCP proxy that can request approval before selected actions. Only mediated actions are covered; this is not process isolation. Local by default, with optional [cloud sync](https://github.com/ImReallyDoc/holdshort/blob/92b7e3fba3/holdshort/cloud.py#L213-L225) of event details, tool names, decisions and risk ratings. [PR #499](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/499). *Metadata 2027-01-02: 0 stars · created 2026-12-19 · last commit 2026-12-26.*
 
 - [preopen](https://github.com/lxap-dev/preopen) - MIT static inventory of potential execution triggers before opening a repository: editor tasks, dev containers, agent hooks, MCP configuration and install scripts. The CLI clones remote repositories. It does not assess dependency safety or detect prompt injection in prose. [PR #501](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/501). *Metadata 2027-01-02: 1 star · created 2026-12-25 · last commit 2026-12-26.*
