@@ -9367,6 +9367,32 @@
               }
             },
             {
+              "name": "Scenario",
+              "repo": "langwatch/scenario",
+              "org": "LangWatch",
+              "desc": "Tests agent behavior across multi-turn conversations using simulated users, scripted checks and model-based judges.",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "flags": [
+                "model_dependent",
+                "telemetry"
+              ],
+              "note": "**Caveat:** Model judgments can vary. Hosted providers receive test conversations. Reporting to LangWatch depends on a configured API key, which can also be supplied through the SDK.",
+              "sources": [
+                {
+                  "label": "Reporting configuration",
+                  "url": "https://github.com/langwatch/scenario/blob/f77c9b257ee0d77d8ab5827645d9206b03c4ee3d/python/scenario/_events/event_reporter.py#L118-L125"
+                }
+              ],
+              "metrics": {
+                "stars": 1061,
+                "updated": "2027-01-02",
+                "snapshot": "2027-01-02"
+              }
+            },
+            {
               "name": "DeepTeam",
               "repo": "confident-ai/deepteam",
               "desc": "Open-source framework for red-teaming LLMs and LLM systems across jailbreaks, prompt injection, data leakage, and safety risks.",
