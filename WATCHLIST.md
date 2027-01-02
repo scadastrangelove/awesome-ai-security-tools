@@ -38,6 +38,8 @@ Runtime security review: 2026-12-20, eighteen candidates from [Awesome Agent Run
 
 ## Candidates
 
+- [Litmiq Agent & MCP Security Scan](https://github.com/litmiq/mcp-security-scanner) - MIT. Static checks of MCP client configurations, server repositories and dependency manifests. Local scans can run offline; fetching a remote repo, PR comments, SARIF upload and Slack or Discord summaries involve external services. Grades summarize matched rules, not exploitability. [PR #492](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/492). *Metadata 2027-01-02: 0 stars · created 2026-12-25 · last commit 2027-01-01.*
+
 - [secrets-mcp](https://github.com/FernandoCelmer/secrets-mcp) - MIT. Local MCP server and CLI that supply OS keychain secrets to child processes. Commands receive real values in their environment without a separate approval step. Masking returned text cannot prevent a command from transmitting them. [PR #509](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/509). *Metadata 2027-01-02: 2 stars · created 2026-12-25 · last commit 2026-12-28.*
 
 - [Mirage](https://github.com/kagexai/mirage) - MIT. Browser extension for evaluating AI chat interfaces in an active tab or via an API. Use only on authorized systems. The selected model provider may receive conversation content; model-based assessments can vary. [PR #512](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/512). *Metadata 2027-01-02: 10 stars · created 2026-07-13 · last commit 2026-10-30.*
