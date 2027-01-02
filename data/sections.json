@@ -1775,6 +1775,23 @@
                 "updated": "2026-12-13",
                 "snapshot": "2026-12-26"
               }
+            },
+            {
+              "name": "What 33,724 public MCP servers let an agent do",
+              "repo": "breakpass/mcp-security-checklist-2027",
+              "url": "https://breakpass.dev/reports/mcp-tool-definitions-2026-12/",
+              "org": "Breakpass",
+              "desc": "Static reading of 468,356 tool definitions from 22,509 publishers in the official MCP Registry, measuring how many expose delete, send, publish, run-code or payment tools with no confirmation or dry-run input.",
+              "status": [
+                "research"
+              ],
+              "note": "— **note:** report, not a scanner; it reads definitions without calling any tool, so a match is not a confirmed vulnerability. Hand-read precision samples are published per pattern.",
+              "related": [
+                {
+                  "label": "2027 MCP and AI agent attack checklist",
+                  "url": "https://github.com/breakpass/mcp-security-checklist-2027"
+                }
+              ]
             }
           ]
         },
