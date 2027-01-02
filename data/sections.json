@@ -5716,6 +5716,26 @@
             "updated": "2026-12-26",
             "snapshot": "2026-12-26"
           }
+        },
+        {
+            "name": "Decepticon",
+            "repo": "BitterSecurity/Decepticon",
+            "desc": "Red-team agent framework for authorized security assessments.",
+            "status": [
+              "open_source"
+            ],
+            "license": "Apache-2.0",
+            "flags": [
+              "telemetry",
+              "authorized_testing_only",
+              "model_dependent"
+            ],
+            "note": "**Caveat:** Authorized testing only. Interactive CLI setup preselects [basic telemetry](https://github.com/BitterSecurity/Decepticon/blob/157230efde51d2d05d3af3c6d8c66b3630b31df4/TELEMETRY.md); fresh Desktop installs default to off. Masked records may retain sensitive context. `DECEPTICON_TELEMETRY=off` does not disable model-provider requests or separate tracing.",
+            "metrics": {
+              "stars": 34881,
+              "updated": "2027-01-02",
+              "snapshot": "2027-01-02"
+            }
         }
       ]
     },

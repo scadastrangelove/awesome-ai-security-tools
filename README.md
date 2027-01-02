@@ -9,7 +9,7 @@
 
 **Type legend:** 🟢 public source / open-source · 🔬 research (paper / benchmark / dataset / framework) · 🟠 commercial with open components · ⚠️ restrictive, non-commercial, or unclear/no license — check before use.
 
-GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-26. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
+GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2027-01-02. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
 
 ---
 
@@ -511,6 +511,7 @@ Autonomous and semi-autonomous AI agents for penetration testing, exploitation, 
 - **[RedAmon](https://github.com/samugit83/redamon)** 🟢⚠️ — Self-hosted AI pentest framework combining reconnaissance, a Neo4j attack-surface graph, Kali-based tooling, configurable human approvals, and agent-assisted remediation pull requests, with MCP client and server interfaces. — **note:** authorized testing only, on a dedicated isolated host. The heavy Docker stack includes seccomp-unconfined components and services with Docker-socket access; approval gates are configurable, not an unavoidable boundary. Cloud LLMs receive target context; local inference avoids that provider transfer but does not disable external reconnaissance or other configured services. Bundled tools retain separate licenses, including copyleft and WPScan restrictions. *(★ 3,951 · updated 2026-12-18)*
 - **[Xalgorix](https://github.com/xalgorix/xalgorix)** 🟢🟠 — Go autonomous web/API pentesting framework with model-assisted exploration, a separate finding re-test stage and out-of-band checks. **Caveat:** Use isolated, authorized targets. Re-tests and model judgments are not independent proof that every finding is exploitable. Target context reaches configured model providers unless a local backend is used. The dashboard assumes a trusted single operator, not hostile multi-tenancy; provider URLs are trusted configuration. Hosted Cloud is a separate commercial service. *(★ 1,747 · updated 2026-12-26)*
   - **Sources:** [Finding verification](https://github.com/xalgorix/xalgorix/blob/5fed1aa1f74fb189815bd04b695e3912e7fffc74/internal/agent/verifier.go) · [Security assumptions](https://github.com/xalgorix/xalgorix/blob/5fed1aa1f74fb189815bd04b695e3912e7fffc74/SECURITY.md)
+- **[Decepticon](https://github.com/BitterSecurity/Decepticon)** 🟢 — Red-team agent framework for authorized security assessments. **Caveat:** Authorized testing only. Interactive CLI setup preselects [basic telemetry](https://github.com/BitterSecurity/Decepticon/blob/157230efde51d2d05d3af3c6d8c66b3630b31df4/TELEMETRY.md); fresh Desktop installs default to off. Masked records may retain sensitive context. `DECEPTICON_TELEMETRY=off` does not disable model-provider requests or separate tracing. *(★ 34,881 · updated 2027-01-02)*
 
 ---
 
