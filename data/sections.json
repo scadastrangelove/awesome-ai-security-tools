@@ -2324,6 +2324,42 @@
               }
             },
             {
+              "name": "virtax",
+              "repo": "boxd-sh/virtax",
+              "org": "boxd",
+              "desc": "Self-hosted KVM microVM platform for agent workloads with tenant networks and per-machine egress policies.",
+              "license": "PolyForm Noncommercial 1.0.0 with Small Company Exception (core); Apache-2.0 (SDKs, CLI, API); GPL-2.0-only (kernel code)",
+              "status": [
+                "commercial_open"
+              ],
+              "flags": [
+                "license_caveat",
+                "noncommercial",
+                "telemetry",
+                "early_stage"
+              ],
+              "note": "**Caveat:** The core is source-available under noncommercial terms with a small-company exception. Outbound traffic is allowed by default. Hourly usage reports include a cluster ID, software version, license and resource data. Opting out requires a license key.",
+              "sources": [
+                {
+                  "label": "License",
+                  "url": "https://github.com/boxd-sh/virtax/blob/c6ad092e9f08e7af43d25558c8ab7e9b590bf4e4/LICENSE"
+                },
+                {
+                  "label": "Usage report fields",
+                  "url": "https://github.com/boxd-sh/virtax/blob/c6ad092e9f08e7af43d25558c8ab7e9b590bf4e4/control/api/proto/virtax/control/usage_reports.proto#L43-L62"
+                },
+                {
+                  "label": "Reporting settings",
+                  "url": "https://docs.virtax.dev/setup/licenses"
+                }
+              ],
+              "metrics": {
+                "stars": 950,
+                "updated": "2027-01-02",
+                "snapshot": "2027-01-02"
+              }
+            },
+            {
               "name": "E2B Runtime",
               "repo": "e2b-dev/runtime",
               "status": [
