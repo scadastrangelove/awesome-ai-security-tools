@@ -8149,7 +8149,7 @@
           "name": "Vigil SOC",
           "repo": "Vigil-SOC/vigil",
           "org": "Vigil SOC",
-          "desc": "Self-hosted SOC assistant that triages findings with MCP integrations and can apply an identity-specific deny policy through agentgateway.",
+          "desc": "Self-hosted SOC platform with specialist agents for alert triage, investigation, threat hunting and proposing responses through MCP integrations.",
           "status": [
             "open_source"
           ],
@@ -8160,16 +8160,20 @@
             }
           ],
           "metrics": {
-            "stars": 869,
-            "updated": "2026-12-26",
-            "snapshot": "2026-12-26"
+            "stars": 949,
+            "updated": "2027-01-02",
+            "snapshot": "2027-01-02"
           },
           "license": "Apache-2.0",
           "flags": [
             "model_dependent"
           ],
-          "note": "**Caveat:** Response depends on the configured approval and autonomy policy; the documented deny integration targets agentgateway with verified JWT identity, not arbitrary gateways. Hosted models receive selected investigation context.",
+          "note": "**Caveat:** The Response agent requires analyst approval. Identity-specific blocks through agentgateway depend on verified JWT identity. Hosted models receive selected investigation context.",
           "sources": [
+            {
+              "label": "Response approvals",
+              "url": "https://github.com/Vigil-SOC/vigil/blob/c1937e9b84fb20a20cfd65708baa066ca75dfb47/README.md#L30"
+            },
             {
               "label": "Agentgateway integration",
               "url": "https://github.com/Vigil-SOC/vigil/blob/c1866f684db53fa1ef828d1e1d8e9e8aee30cf02/core/integrations/agentgateway/tool.py"
