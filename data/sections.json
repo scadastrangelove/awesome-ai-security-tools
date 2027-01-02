@@ -881,6 +881,21 @@
               }
             },
             {
+              "name": "AiEnsured agentest",
+              "repo": "srpadmanabhuni/agentest",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "desc": "Checks recorded agent traces offline for signs of prompt injection in tool outputs, personal data in tool arguments, repeated calls and unsupported success claims.",
+              "note": "**Caveat:** Checks are deterministic and limited to recorded events. Traces may contain sensitive data.",
+              "metrics": {
+                "stars": 142,
+                "updated": "2027-01-02",
+                "snapshot": "2027-01-02"
+              }
+            },
+            {
               "name": "AgentLeak",
               "repo": "yagobski/agentleak",
               "desc": "Audits recorded agent traces for sensitive data in tool calls, memory, inter-agent messages and logs, with masked reports and CI checks.",
@@ -2306,6 +2321,42 @@
                 "stars": 9602,
                 "updated": "2026-12-24",
                 "snapshot": "2026-12-26"
+              }
+            },
+            {
+              "name": "virtax",
+              "repo": "boxd-sh/virtax",
+              "org": "boxd",
+              "desc": "Self-hosted KVM microVM platform for agent workloads with tenant networks and per-machine egress policies.",
+              "license": "PolyForm Noncommercial 1.0.0 with Small Company Exception (core); Apache-2.0 (SDKs, CLI, API); GPL-2.0-only (kernel code)",
+              "status": [
+                "commercial_open"
+              ],
+              "flags": [
+                "license_caveat",
+                "noncommercial",
+                "telemetry",
+                "early_stage"
+              ],
+              "note": "**Caveat:** The core is source-available under noncommercial terms with a small-company exception. Outbound traffic is allowed by default. Hourly usage reports include a cluster ID, software version, license and resource data. Opting out requires a license key.",
+              "sources": [
+                {
+                  "label": "License",
+                  "url": "https://github.com/boxd-sh/virtax/blob/c6ad092e9f08e7af43d25558c8ab7e9b590bf4e4/LICENSE"
+                },
+                {
+                  "label": "Usage report fields",
+                  "url": "https://github.com/boxd-sh/virtax/blob/c6ad092e9f08e7af43d25558c8ab7e9b590bf4e4/control/api/proto/virtax/control/usage_reports.proto#L43-L62"
+                },
+                {
+                  "label": "Reporting settings",
+                  "url": "https://docs.virtax.dev/setup/licenses"
+                }
+              ],
+              "metrics": {
+                "stars": 950,
+                "updated": "2027-01-02",
+                "snapshot": "2027-01-02"
               }
             },
             {
@@ -5716,6 +5767,26 @@
             "updated": "2026-12-26",
             "snapshot": "2026-12-26"
           }
+        },
+        {
+            "name": "Decepticon",
+            "repo": "BitterSecurity/Decepticon",
+            "desc": "Red-team agent framework for authorized security assessments.",
+            "status": [
+              "open_source"
+            ],
+            "license": "Apache-2.0",
+            "flags": [
+              "telemetry",
+              "authorized_testing_only",
+              "model_dependent"
+            ],
+            "note": "**Caveat:** Authorized testing only. Interactive CLI setup preselects [basic telemetry](https://github.com/BitterSecurity/Decepticon/blob/157230efde51d2d05d3af3c6d8c66b3630b31df4/TELEMETRY.md); fresh Desktop installs default to off. Masked records may retain sensitive context. `DECEPTICON_TELEMETRY=off` does not disable model-provider requests or separate tracing.",
+            "metrics": {
+              "stars": 34881,
+              "updated": "2027-01-02",
+              "snapshot": "2027-01-02"
+            }
         }
       ]
     },
@@ -8114,7 +8185,7 @@
           "name": "Vigil SOC",
           "repo": "Vigil-SOC/vigil",
           "org": "Vigil SOC",
-          "desc": "Self-hosted SOC assistant that triages findings with MCP integrations and can apply an identity-specific deny policy through agentgateway.",
+          "desc": "Self-hosted SOC platform with specialist agents for alert triage, investigation, threat hunting and proposing responses through MCP integrations.",
           "status": [
             "open_source"
           ],
@@ -8125,16 +8196,20 @@
             }
           ],
           "metrics": {
-            "stars": 869,
-            "updated": "2026-12-26",
-            "snapshot": "2026-12-26"
+            "stars": 949,
+            "updated": "2027-01-02",
+            "snapshot": "2027-01-02"
           },
           "license": "Apache-2.0",
           "flags": [
             "model_dependent"
           ],
-          "note": "**Caveat:** Response depends on the configured approval and autonomy policy; the documented deny integration targets agentgateway with verified JWT identity, not arbitrary gateways. Hosted models receive selected investigation context.",
+          "note": "**Caveat:** The Response agent requires analyst approval. Identity-specific blocks through agentgateway depend on verified JWT identity. Hosted models receive selected investigation context.",
           "sources": [
+            {
+              "label": "Response approvals",
+              "url": "https://github.com/Vigil-SOC/vigil/blob/c1937e9b84fb20a20cfd65708baa066ca75dfb47/README.md#L30"
+            },
             {
               "label": "Agentgateway integration",
               "url": "https://github.com/Vigil-SOC/vigil/blob/c1866f684db53fa1ef828d1e1d8e9e8aee30cf02/core/integrations/agentgateway/tool.py"
@@ -9289,6 +9364,32 @@
                 "stars": 39,
                 "updated": "2026-11-11",
                 "snapshot": "2026-12-26"
+              }
+            },
+            {
+              "name": "Scenario",
+              "repo": "langwatch/scenario",
+              "org": "LangWatch",
+              "desc": "Tests agent behavior across multi-turn conversations using simulated users, scripted checks and model-based judges.",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "flags": [
+                "model_dependent",
+                "telemetry"
+              ],
+              "note": "**Caveat:** Model judgments can vary. Hosted providers receive test conversations. Reporting to LangWatch depends on a configured API key, which can also be supplied through the SDK.",
+              "sources": [
+                {
+                  "label": "Reporting configuration",
+                  "url": "https://github.com/langwatch/scenario/blob/f77c9b257ee0d77d8ab5827645d9206b03c4ee3d/python/scenario/_events/event_reporter.py#L118-L125"
+                }
+              ],
+              "metrics": {
+                "stars": 1061,
+                "updated": "2027-01-02",
+                "snapshot": "2027-01-02"
               }
             },
             {

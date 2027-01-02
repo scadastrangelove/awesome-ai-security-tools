@@ -21,6 +21,12 @@ python3 gen_readme.py --check
 - Add a caveat flag and/or `note` when the project has a restrictive, non-commercial, unclear, missing, or copyleft license.
 - Very new repositories, zero-star projects, and projects without a clear root license may be tracked in `WATCHLIST.md` first instead of the main README; they can graduate once license, adoption, and maintenance signals are clearer.
 
+## Installation integrity
+
+Installers, setup scripts and package lifecycle hooks must not use a user's credentials or signed-in sessions to star repositories, follow accounts, or perform other unrelated promotional actions. This includes credentials already available through tools such as the GitHub CLI.
+
+Keep requests for community support separate from installation. A link in the project documentation is fine; leave the action to the user.
+
 ## Review follow-up
 
 If a maintainer asks for clarification or changes and receives no substantive reply or relevant update to the PR within **30 calendar days**, we may close it. The clock starts with the unanswered request, not when the PR was opened. A reminder about the same question does not restart the clock. A new review question gets its own 30 days.
