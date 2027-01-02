@@ -38,6 +38,8 @@ Runtime security review: 2026-12-20, eighteen candidates from [Awesome Agent Run
 
 ## Candidates
 
+- [SteerPlane](https://github.com/vijaym2k6/SteerPlane) - MIT. In-process SDK for agent budgets, loop detection and tool permissions. Tool rules check names rather than arguments, and spending limits depend on estimated costs. This is not a sandbox. [PR #514](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/514). *Metadata 2027-01-02: 8 stars · created 2026-07-14 · last commit 2027-01-01.*
+
 - [secops-mcp-server](https://github.com/bergvictor/secops-mcp-server) - MIT. Read-only MCP connector for public data including CISA KEV, NVD and SEC cybersecurity disclosures. Lookups contact external providers. Check coverage and freshness against the original feeds. [PR #515](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/515). *Metadata 2027-01-02: 0 stars · created 2026-12-16 · last commit 2026-12-27.*
 
 - [AIGov Core](https://github.com/AIGovDev/aigov-core) - AGPL-3.0. Policy service for agent actions with signed grants, approvals and audit records. A trusted executor must require grants on every protected path. Revisit after independent integration reports. [PR #516](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/516). *Metadata 2027-01-02: 5 stars · created 2026-05-22 · last commit 2027-01-01.*
