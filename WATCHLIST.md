@@ -38,6 +38,8 @@ Runtime security review: 2026-12-20, eighteen candidates from [Awesome Agent Run
 
 ## Candidates
 
+- [Treecreeper](https://github.com/treecreeper-dev/check) - MIT. Inventories agent components and compares them with a local lockfile. Hosted history and review require submitting component metadata. CI also uses this authenticated remote service. [PR #550](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/550). *Metadata 2027-01-02: 0 stars · created 2026-12-30 · last commit 2027-01-01.*
+
 - [ShieldCortex](https://github.com/Drakon-Systems-Ltd/ShieldCortex) - MIT. Memory screening and optional tool gating for coding agents. A fork of claude-cortex. Only mediated memory writes are checked, and Action Guard is off by default. Revisit after independent integration testing. [PR #551](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/551). *Metadata 2027-01-02: 25 stars · created 2026-01-31 · last commit 2027-01-02.*
 
 - [agentiam](https://github.com/sushant-me/agentiam) - MIT. Python broker for delegation, scoped workload tokens and revocation. Relies on trustworthy identity inputs, the issuing service and an executor that validates grants before acting. [PR #554](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/554). *Metadata 2027-01-02: 0 stars · created 2026-12-25 · last commit 2026-12-31.*
