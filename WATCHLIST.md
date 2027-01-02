@@ -38,6 +38,8 @@ Runtime security review: 2026-12-20, eighteen candidates from [Awesome Agent Run
 
 ## Candidates
 
+- [heretic-eval](https://github.com/HereticEvalBench/heretic-eval) - AGPL-3.0. Research CLI comparing refusal behavior, false refusals and capability retention across paired GGUF models. Local inference needs a compatible runtime. Results on a fixed panel are not a general safety assessment. [PR #568](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/568). *Metadata 2027-01-02: 1 star · created 2026-12-31 · last commit 2027-01-01.*
+
 - [Tenet Lab](https://github.com/mrAndreyIsachenko/tenet-lab) - Apache-2.0 CLI for local GGUF header and chat-template checks. In audit mode, source excerpts can reach the configured model endpoint. Validation runs tests as the host user in a temporary directory, not an OS sandbox. Interactive sessions may check PyPI for updates. [Author's explanation](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/451#issuecomment-8101041868). [PR #451](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/451). *Metadata 2027-01-02: 10 stars · created 2026-11-08 · last commit 2027-01-02.*
 
 - [Slopsquat CI/CD Guard](https://github.com/xiaomo945/slopsquat-cicd-guard) - MIT VS Code extension for inline checks of suggested npm/PyPI dependencies and risky GitHub Actions patterns, distinct from the MCP server in [#411](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/411). Registry and OSV lookups send package metadata externally. Batch checks and SARIF export require a paid license. [PR #455](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/455). *Metadata 2027-01-02: 0 stars · created 2026-12-17 · last commit 2026-12-17.*
