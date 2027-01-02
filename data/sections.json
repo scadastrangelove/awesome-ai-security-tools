@@ -10425,6 +10425,25 @@
                 "updated": "2026-12-15",
                 "snapshot": "2026-12-26"
               }
+            },
+            {
+              "name": "heretic-eval",
+              "repo": "HereticEvalBench/heretic-eval",
+              "org": "Heretic Eval Bench",
+              "desc": "Local CLI that runs a frozen public panel against paired GGUF builds (base vs. modified) to measure frank refusals, benign over-refusals, capability retention, perplexity drift and paired KL divergence.",
+              "status": [
+                "open_source"
+              ],
+              "license": "AGPL-3.0",
+              "flags": [
+                "copyleft",
+                "early_stage"
+              ],
+              "metrics": {
+                "stars": 1,
+                "updated": "2027-01-01",
+                "snapshot": "2027-01-02"
+              }
             }
           ]
         },

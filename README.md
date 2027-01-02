@@ -9,7 +9,7 @@
 
 **Type legend:** 🟢 public source / open-source · 🔬 research (paper / benchmark / dataset / framework) · 🟠 commercial with open components · ⚠️ restrictive, non-commercial, or unclear/no license — check before use.
 
-GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2026-12-26. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
+GitHub-hosted entries show static **★ stars** and **last-commit** snapshots; refresh them with `python3 scripts/update_github_metrics.py` before release. Most recently refreshed entry: 2027-01-02. Hugging Face model entries show license, access, and artifact metadata. Ordering within a section favors flagship and actively maintained projects.
 
 ---
 
@@ -928,6 +928,7 @@ Tools for attacking and defending LLM applications themselves.
   - **Related:** [AgentDojo](https://github.com/ethz-spylab/agentdojo) · [Meta SecAlign models](https://huggingface.co/meta-llama) · [SecAlign (historical predecessor; CC BY-NC 4.0, noncommercial)](https://github.com/facebookresearch/SecAlign) · [StruQ predecessor research (CC BY-NC 4.0; trained models/GPU, OpenAI utility evaluation)](https://github.com/Sizhe-Chen/StruQ)
 - **[dsh-jailbreak](https://github.com/xqpsec/dsh-jailbreak)** 🟢🔬⚠️ — Offensive DSH plugin that rewrites outbound OpenAI-, Anthropic- and Gemini-style requests for jailbreak experiments, with request transformation and per-call audit records. **Caveat:** AGPL-3.0-only plugin (gate component MIT); use only against explicitly authorized models. The shipped `gate.json` disables enforcement, uses target warnings and passes requests through on denial; do not assume default scope enforcement. Providers receive rewritten requests, audit records can retain sensitive context, and success rates are project-reported. *(★ 658 · updated 2026-12-15)*
   - **Sources:** [Shipped gate defaults](https://github.com/xqpsec/dsh-jailbreak/blob/d40fa84748d1f2e663b443078955b75a218cdb5c/gate.json) · [Scope and limitations](https://github.com/xqpsec/dsh-jailbreak/blob/d40fa84748d1f2e663b443078955b75a218cdb5c/SCOPE.md)
+- **[heretic-eval](https://github.com/HereticEvalBench/heretic-eval)** 🟢⚠️ — Local CLI that runs a frozen public panel against paired GGUF builds (base vs. modified) to measure frank refusals, benign over-refusals, capability retention, perplexity drift and paired KL divergence. *(Heretic Eval Bench)* *(★ 1 · updated 2027-01-01)*
 
 ### Prompt-Injection Classifier Models
 
