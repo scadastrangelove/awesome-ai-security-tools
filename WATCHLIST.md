@@ -38,6 +38,8 @@ Runtime security review: 2026-12-20, eighteen candidates from [Awesome Agent Run
 
 ## Candidates
 
+- [TaintWall](https://github.com/oscarjor/taintwall) - MIT. Tracks data sensitivity and provenance across MCP calls outside the model context. Enforcement depends on correct source labels, session boundaries and routing relevant actions through the proxy. [PR #541](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/541). *Metadata 2027-01-02: 0 stars · created 2026-12-29 · last commit 2026-12-29.*
+
 - [mcp-moat (gencay-e)](https://github.com/gencay-e/mcp-moat) - MIT. Rust stdio proxy for MCP tool permissions, path checks, terminal approvals and masking known secret formats. Checks apply only to traffic routed through the proxy. [PR #542](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/542). *Metadata 2027-01-02: 0 stars · created 2026-10-31 · last commit 2026-12-31.*
 
 - [skillvet](https://github.com/wasabihu/skillvet) - MIT. Static skill review that correlates credential access with outbound data paths and tracks changes to installed skills. Heuristics can miss runtime behavior. Published coverage results are project-reported. [PR #545](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/545). *Metadata 2027-01-02: 4 stars · created 2026-12-25 · last commit 2026-12-30.*
