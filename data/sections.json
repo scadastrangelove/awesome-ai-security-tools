@@ -3746,6 +3746,15 @@
                 "updated": "2026-12-26",
                 "snapshot": "2026-12-26"
               }
+            },
+            {
+              "name": "toolleash",
+              "repo": "zhaizhoux/toolleash",
+              "desc": "Sub-3ms zero-dependency Go PreToolUse execution firewall, workspace path jail, and SHA-256 hash-chained tamper-evident audit log for Claude Code, Cursor, and Codex CLI.",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT"
             }
           ]
         },
