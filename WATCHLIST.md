@@ -38,6 +38,8 @@ Runtime security review: 2026-12-20, eighteen candidates from [Awesome Agent Run
 
 ## Candidates
 
+- [ShieldCortex](https://github.com/Drakon-Systems-Ltd/ShieldCortex) - MIT. Memory screening and optional tool gating for coding agents. A fork of claude-cortex. Only mediated memory writes are checked, and Action Guard is off by default. Revisit after independent integration testing. [PR #551](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/551). *Metadata 2027-01-02: 25 stars · created 2026-01-31 · last commit 2027-01-02.*
+
 - [agentiam](https://github.com/sushant-me/agentiam) - MIT. Python broker for delegation, scoped workload tokens and revocation. Relies on trustworthy identity inputs, the issuing service and an executor that validates grants before acting. [PR #554](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/554). *Metadata 2027-01-02: 0 stars · created 2026-12-25 · last commit 2026-12-31.*
 
 - [AgentFuse](https://github.com/vishalm/agentfuse) - MIT. API proxy for masking personal data, estimating spend and requesting approval for selected tool calls. Covers routed traffic only. Pattern matching can miss sensitive data and cost estimates can differ from provider billing. [PR #555](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/555). *Metadata 2027-01-02: 1 star · created 2026-12-31 · last commit 2026-12-31.*
