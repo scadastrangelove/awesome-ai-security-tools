@@ -38,6 +38,8 @@ Runtime security review: 2026-12-20, eighteen candidates from [Awesome Agent Run
 
 ## Candidates
 
+- [MCP Sentinel (Aryanshanu)](https://github.com/Aryanshanu/mcp-sentinel) - MIT. Compares tool requests with observed outgoing HTTP traffic. The local proxy inspects request bodies using a temporary CA. Without OS isolation a process can ignore proxy settings; the [documented sandbox](https://github.com/Aryanshanu/mcp-sentinel/blob/main/sentinel/egress.py#L1-L9) is unavailable on Windows. [PR #549](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/549). *Metadata 2027-01-02: 0 stars · created 2026-12-26 · last commit 2027-01-01.*
+
 - [Treecreeper](https://github.com/treecreeper-dev/check) - MIT. Inventories agent components and compares them with a local lockfile. Hosted history and review require submitting component metadata. CI also uses this authenticated remote service. [PR #550](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/550). *Metadata 2027-01-02: 0 stars · created 2026-12-30 · last commit 2027-01-01.*
 
 - [ShieldCortex](https://github.com/Drakon-Systems-Ltd/ShieldCortex) - MIT. Memory screening and optional tool gating for coding agents. A fork of claude-cortex. Only mediated memory writes are checked, and Action Guard is off by default. Revisit after independent integration testing. [PR #551](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/551). *Metadata 2027-01-02: 25 stars · created 2026-01-31 · last commit 2027-01-02.*
