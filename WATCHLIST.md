@@ -38,6 +38,8 @@ Runtime security review: 2026-12-20, eighteen candidates from [Awesome Agent Run
 
 ## Candidates
 
+- [otel-scrub](https://github.com/vovanmix-oss/otel-scrub) - MIT. Redacts credentials and personal data from OpenTelemetry GenAI spans and tool attributes. Coverage depends on the fields and formats processed. Treat any reversible mapping and its keys as sensitive. [PR #560](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/560). *Metadata 2027-01-02: 0 stars · created 2026-12-31 · last commit 2027-01-02.*
+
 - [GUARDS.md](https://github.com/framerslab/guards.md) - Apache-2.0. Repository policy format with coding-agent hooks and a local MCP component. Hooks need to be enabled in the client. A policy file alone does not enforce access restrictions. [PR #563](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/563). *Metadata 2027-01-02: 2 stars · created 2026-12-27 · last commit 2027-01-02.*
 
 - [agent-secret-sweep](https://github.com/OsamehCode/agent-secret-sweep) - MIT. Local checks for credentials in agent transcripts, permission rules and MCP configuration. Optional in-place redaction changes files; keep backups. Removing a stored value does not revoke a leaked credential. [PR #564](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/564). *Metadata 2027-01-02: 0 stars · created 2026-12-31 · last commit 2026-12-31.*
