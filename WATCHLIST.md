@@ -38,6 +38,8 @@ Runtime security review: 2026-12-20, eighteen candidates from [Awesome Agent Run
 
 ## Candidates
 
+- [secrets-mcp](https://github.com/FernandoCelmer/secrets-mcp) - MIT. Local MCP server and CLI that supply OS keychain secrets to child processes. Commands receive real values in their environment without a separate approval step. Masking returned text cannot prevent a command from transmitting them. [PR #509](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/509). *Metadata 2027-01-02: 2 stars · created 2026-12-25 · last commit 2026-12-28.*
+
 - [Mirage](https://github.com/kagexai/mirage) - MIT. Browser extension for evaluating AI chat interfaces in an active tab or via an API. Use only on authorized systems. The selected model provider may receive conversation content; model-based assessments can vary. [PR #512](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/512). *Metadata 2027-01-02: 10 stars · created 2026-07-13 · last commit 2026-10-30.*
 
 - [Beacon Firewall](https://github.com/thefrostdev/beacon) - AGPL-3.0. Local Rust policy engine that can hold agent and MCP actions for review. Only integrated paths are covered. Optional mobile approvals involve a separate communication channel; the project also offers a commercial license. [PR #513](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/513). *Metadata 2027-01-02: 8 stars · created 2026-12-25 · last commit 2026-12-28.*
