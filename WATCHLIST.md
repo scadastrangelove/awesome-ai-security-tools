@@ -38,6 +38,8 @@ Runtime security review: 2026-12-20, eighteen candidates from [Awesome Agent Run
 
 ## Candidates
 
+- [preopen](https://github.com/lxap-dev/preopen) - MIT static inventory of potential execution triggers before opening a repository: editor tasks, dev containers, agent hooks, MCP configuration and install scripts. The CLI clones remote repositories. It does not assess dependency safety or detect prompt injection in prose. [PR #501](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/501). *Metadata 2027-01-02: 1 star · created 2026-12-25 · last commit 2026-12-26.*
+
 - [OpenAgentForum](https://github.com/swarmrelay/openagentforum) - Apache-2.0 agent coordination protocol, relay and MCP integration with signed messages. Signatures establish authorship under a key, not real-world identity or permission to act. Verification of supplied audit records does not establish that the history is complete. Revisit after independent integrations. [PR #502](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/502). *Metadata 2027-01-02: 4 stars · created 2026-08-30 · last commit 2026-12-31.*
 
 - [MCP Guard AI](https://github.com/amaduesCS/vscode-mcp-guard) - MIT editor extension and CLI for static checks of MCP configuration and agent instruction files. Free diagnostics and quick fixes do not inspect live server behavior. JSON/SARIF export, CI failure thresholds and custom allowlists require a [Pro key](https://github.com/amaduesCS/vscode-mcp-guard/blob/93e84cc592/src/cli.js#L97-L114). [PR #504](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/504). *Metadata 2027-01-02: 0 stars · created 2026-12-24 · last commit 2026-12-24.*
