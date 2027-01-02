@@ -38,6 +38,8 @@ Runtime security review: 2026-12-20, eighteen candidates from [Awesome Agent Run
 
 ## Candidates
 
+- [Aegis (Aryanshanu)](https://github.com/Aryanshanu/aegis) - MIT. Go gateway for scoped credentials and tool-call policies. Behavior depends on the selected policy evaluator and fallback settings. Optional model review can send context to external providers. [PR #548](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/548). *Metadata 2027-01-02: 0 stars · created 2026-12-06 · last commit 2027-01-01.*
+
 - [MCP Sentinel (Aryanshanu)](https://github.com/Aryanshanu/mcp-sentinel) - MIT. Compares tool requests with observed outgoing HTTP traffic. The local proxy inspects request bodies using a temporary CA. Without OS isolation a process can ignore proxy settings; the [documented sandbox](https://github.com/Aryanshanu/mcp-sentinel/blob/main/sentinel/egress.py#L1-L9) is unavailable on Windows. [PR #549](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/549). *Metadata 2027-01-02: 0 stars · created 2026-12-26 · last commit 2027-01-01.*
 
 - [Treecreeper](https://github.com/treecreeper-dev/check) - MIT. Inventories agent components and compares them with a local lockfile. Hosted history and review require submitting component metadata. CI also uses this authenticated remote service. [PR #550](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/550). *Metadata 2027-01-02: 0 stars · created 2026-12-30 · last commit 2027-01-01.*
