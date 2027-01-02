@@ -38,6 +38,8 @@ Runtime security review: 2026-12-20, eighteen candidates from [Awesome Agent Run
 
 ## Candidates
 
+- [agent-secret-sweep](https://github.com/OsamehCode/agent-secret-sweep) - MIT. Local checks for credentials in agent transcripts, permission rules and MCP configuration. Optional in-place redaction changes files; keep backups. Removing a stored value does not revoke a leaked credential. [PR #564](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/564). *Metadata 2027-01-02: 0 stars · created 2026-12-31 · last commit 2026-12-31.*
+
 - [AI2ROOT MCP Server](https://github.com/AI2ROOT/ai2root-mcp) - MIT. Read-only client for a hosted vulnerability catalog covering AI infrastructure. Queries go to the provider. The catalog's coverage and update latency need independent assessment. [PR #565](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/565). *Metadata 2027-01-02: 64 stars · created 2027-01-01 · last commit 2027-01-02.*
 
 - [heretic-eval](https://github.com/HereticEvalBench/heretic-eval) - AGPL-3.0. Research CLI comparing refusal behavior, false refusals and capability retention across paired GGUF models. Local inference needs a compatible runtime. Results on a fixed panel are not a general safety assessment. [PR #568](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/568). *Metadata 2027-01-02: 1 star · created 2026-12-31 · last commit 2027-01-01.*
