@@ -38,6 +38,8 @@ Runtime security review: 2026-12-20, eighteen candidates from [Awesome Agent Run
 
 ## Candidates
 
+- [agent-incidenttest](https://github.com/sasiel/agent-incidenttest) - Apache-2.0. Compares Claude Code and Devin permissions with a small set of commands drawn from reported incidents. Static predictions of allow, ask or deny behavior do not test enforcement by a running client. [PR #531](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/531). *Metadata 2027-01-02: 0 stars · created 2026-12-21 · last commit 2026-12-28.*
+
 - [MirageWall](https://github.com/noahsh/miragewall) - MIT. User-space MCP proxy with schema pinning and decoy secrets. A disposable working copy does not isolate system calls or networking. Same-user processes can access local keys or stop the service. [PR #532](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/532). *Metadata 2027-01-02: 0 stars · created 2026-12-28 · last commit 2026-12-28.*
 
 - [LibreSBX](https://github.com/lirazsiri/libresbx) - GPL-3.0-or-later. CLI for running coding agents in local Linux microVMs. The default [Git snapshot](https://github.com/lirazsiri/libresbx/blob/main/README.md#L139-L148) includes untracked and ignored files, potentially including secrets. Outside a Git worktree the project directory is mounted live. [PR #533](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/533). *Metadata 2027-01-02: 8 stars · created 2026-09-20 · last commit 2026-12-29.*
