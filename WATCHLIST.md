@@ -38,6 +38,8 @@ Runtime security review: 2026-12-20, eighteen candidates from [Awesome Agent Run
 
 ## Candidates
 
+- [Mirage](https://github.com/kagexai/mirage) - MIT. Browser extension for evaluating AI chat interfaces in an active tab or via an API. Use only on authorized systems. The selected model provider may receive conversation content; model-based assessments can vary. [PR #512](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/512). *Metadata 2027-01-02: 10 stars · created 2026-07-13 · last commit 2026-10-30.*
+
 - [Beacon Firewall](https://github.com/thefrostdev/beacon) - AGPL-3.0. Local Rust policy engine that can hold agent and MCP actions for review. Only integrated paths are covered. Optional mobile approvals involve a separate communication channel; the project also offers a commercial license. [PR #513](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/513). *Metadata 2027-01-02: 8 stars · created 2026-12-25 · last commit 2026-12-28.*
 
 - [SteerPlane](https://github.com/vijaym2k6/SteerPlane) - MIT. In-process SDK for agent budgets, loop detection and tool permissions. Tool rules check names rather than arguments, and spending limits depend on estimated costs. This is not a sandbox. [PR #514](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/514). *Metadata 2027-01-02: 8 stars · created 2026-07-14 · last commit 2027-01-01.*
