@@ -38,6 +38,8 @@ Runtime security review: 2026-12-20, eighteen candidates from [Awesome Agent Run
 
 ## Candidates
 
+- [Holdshort](https://github.com/ImReallyDoc/holdshort) - Apache-2.0 coding-agent hooks and MCP proxy that can request approval before selected actions. Only mediated actions are covered; this is not process isolation. Local by default, with optional [cloud sync](https://github.com/ImReallyDoc/holdshort/blob/92b7e3fba3/holdshort/cloud.py#L213-L225) of event details, tool names, decisions and risk ratings. [PR #499](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/499). *Metadata 2027-01-02: 0 stars · created 2026-12-19 · last commit 2026-12-26.*
+
 - [preopen](https://github.com/lxap-dev/preopen) - MIT static inventory of potential execution triggers before opening a repository: editor tasks, dev containers, agent hooks, MCP configuration and install scripts. The CLI clones remote repositories. It does not assess dependency safety or detect prompt injection in prose. [PR #501](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/501). *Metadata 2027-01-02: 1 star · created 2026-12-25 · last commit 2026-12-26.*
 
 - [OpenAgentForum](https://github.com/swarmrelay/openagentforum) - Apache-2.0 agent coordination protocol, relay and MCP integration with signed messages. Signatures establish authorship under a key, not real-world identity or permission to act. Verification of supplied audit records does not establish that the history is complete. Revisit after independent integrations. [PR #502](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/502). *Metadata 2027-01-02: 4 stars · created 2026-08-30 · last commit 2026-12-31.*
