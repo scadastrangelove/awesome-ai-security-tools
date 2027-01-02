@@ -38,6 +38,8 @@ Runtime security review: 2026-12-20, eighteen candidates from [Awesome Agent Run
 
 ## Candidates
 
+- [PinFence](https://github.com/NGrey9/pinfence) - MIT. Static checks for suspicious MCP tool descriptions and changes against a saved schema lockfile. A trusted initial snapshot is necessary; matching hashes do not establish publisher identity. [PR #536](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/536). *Metadata 2027-01-02: 0 stars · created 2026-12-29 · last commit 2026-12-30.*
+
 - [GuardTax](https://github.com/AbdelStark/guardtax) - MIT. Research toolkit for measuring how guardrails affect performance on paired tasks. Replay uses saved results; live evaluation sends prompts to the configured model provider. Findings depend on the templates and grading rules. [PR #537](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/537). *Metadata 2027-01-02: 1 star · created 2026-12-28 · last commit 2026-12-29.*
 
 - [llm-prompt-injection-test-pack](https://github.com/Fato07/llm-prompt-injection-test-pack) - MIT. Regression tests comparing paired benign and challenged workflows. The local fixtures exercise known cases, not the general robustness of a deployed agent. Use live checks only with authorization. [PR #538](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/538). *Metadata 2027-01-02: 3 stars · created 2026-11-20 · last commit 2026-12-30.*
