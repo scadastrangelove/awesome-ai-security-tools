@@ -881,6 +881,21 @@
               }
             },
             {
+              "name": "AiEnsured agentest",
+              "repo": "srpadmanabhuni/agentest",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "desc": "Checks recorded agent traces offline for signs of prompt injection in tool outputs, personal data in tool arguments, repeated calls and unsupported success claims.",
+              "note": "**Caveat:** Checks are deterministic and limited to recorded events. Traces may contain sensitive data.",
+              "metrics": {
+                "stars": 142,
+                "updated": "2027-01-02",
+                "snapshot": "2027-01-02"
+              }
+            },
+            {
               "name": "AgentLeak",
               "repo": "yagobski/agentleak",
               "desc": "Audits recorded agent traces for sensitive data in tool calls, memory, inter-agent messages and logs, with masked reports and CI checks.",
